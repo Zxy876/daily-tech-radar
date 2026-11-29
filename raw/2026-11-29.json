@@ -1,0 +1,252 @@
+[
+  {
+    "title": "colbymchenry / codegraph",
+    "url": "https://github.com/colbymchenry/codegraph",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local [170 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "agent",
+      "Claude",
+      "Gemini",
+      "Copilot"
+    ]
+  },
+  {
+    "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+    "url": "https://trost.co/venndetta/",
+    "source": "Hacker News",
+    "published_at": "Sat, 28 Nov 2026 21:47:13 +0000",
+    "description": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out: https://trost.co/venndetta/ Every puzzle comes from a published source (Pew, Gallup, CDC, TRAC, etc.) with the link shown after you answer. The overlaps have to come from real cross-tabs or counts. Scoring is 40 pts for structure (which circles overlap, sit inside each other, or stay apa",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "game",
+      "RAG"
+    ]
+  },
+  {
+    "title": "wshobson / agents",
+    "url": "https://github.com/wshobson/agents",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals. [28 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "agent",
+      "Claude",
+      "Copilot"
+    ]
+  },
+  {
+    "title": "awslabs / cli-agent-orchestrator",
+    "url": "https://github.com/awslabs/cli-agent-orchestrator",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions [16 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "Claude"
+    ]
+  },
+  {
+    "title": "google-labs-code / stitch-skills",
+    "url": "https://github.com/google-labs-code/stitch-skills",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. [293 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "agent",
+      "Claude",
+      "Gemini"
+    ]
+  },
+  {
+    "title": "croffasia / itsaplan",
+    "url": "https://github.com/croffasia/itsaplan",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products. [28 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "self-hosted"
+    ]
+  },
+  {
+    "title": "earendil-works / pi",
+    "url": "https://github.com/earendil-works/pi",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI [233 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM"
+    ]
+  },
+  {
+    "title": "openvinotoolkit / openvino",
+    "url": "https://github.com/openvinotoolkit/openvino",
+    "source": "GitHub Trending",
+    "published_at": null,
+    "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference [113 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "open source",
+      "inference"
+    ]
+  },
+  {
+    "title": "cathrynlavery / diagram-design",
+    "url": "https://github.com/cathrynlavery/diagram-design",
+    "source": "GitHub Trending",
+    "published_at": null,
+    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. [495 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "Claude",
+      "Copilot"
+    ]
+  },
+  {
+    "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
+    "url": "https://bouncemarket.minhanhday.com/",
+    "source": "Hacker News Best",
+    "published_at": "Fri, 27 Nov 2026 15:01:50 +0000",
+    "description": "a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome. There's some AI traders to keep the market moving, but they drop out in any round that has more than five",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "game"
+    ]
+  },
+  {
+    "title": "jingyaogong / minimind",
+    "url": "https://github.com/jingyaogong/minimind",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. [395 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "LLM"
+    ]
+  },
+  {
+    "title": "mvanhorn / last30days-skill",
+    "url": "https://github.com/mvanhorn/last30days-skill",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary [513 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "apache / airflow",
+    "url": "https://github.com/apache/airflow",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows [22 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "workflow"
+    ]
+  },
+  {
+    "title": "SWE-agent / mini-swe-agent",
+    "url": "https://github.com/SWE-agent/mini-swe-agent",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified! [23 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "pytorch / torchtitan",
+    "url": "https://github.com/pytorch/torchtitan",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "A PyTorch native platform for training generative AI models [4 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "generative"
+    ]
+  },
+  {
+    "title": "vllm-project / vllm-ascend",
+    "url": "https://github.com/vllm-project/vllm-ascend",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Community maintained hardware plugin for vLLM on Huawei Ascend [7 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "LLM"
+    ]
+  },
+  {
+    "title": "p-e-w / heretic",
+    "url": "https://github.com/p-e-w/heretic",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more [207 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "language model"
+    ]
+  },
+  {
+    "title": "agentscope-ai / agentscope",
+    "url": "https://github.com/agentscope-ai/agentscope",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Build and run agents you can see, understand and trust. [42 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "google-research / paper-orchestra",
+    "url": "https://github.com/google-research/paper-orchestra",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "PaperOrchestra is a multi-agent framework for automated AI research paper writing. [162 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "toeverything / AFFiNE",
+    "url": "https://github.com/toeverything/AFFiNE",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. [498 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "planning"
+    ]
+  }
+]
