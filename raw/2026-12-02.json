@@ -1,0 +1,281 @@
+[
+  {
+    "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+    "url": "https://arxiv.org/abs/2611.35150",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2611.35150v1 Announce Type: new \nAbstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attacks exploit this dependency. Existing system-level defenses limit these attacks with planning restrictions, information-flow control, tool policies, and human approval. In t",
+    "score": 12.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "autonomous",
+      "prompt",
+      "planning"
+    ]
+  },
+  {
+    "title": "Automated Grading of Handwritten Assessments with Multimodal Large Language Models: Methodology and Empirical Evaluation",
+    "url": "https://arxiv.org/abs/2611.35608",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2611.35608v1 Announce Type: new \nAbstract: While generative AI has led many institutions back to supervised, pen-and-paper exams to ensure academic integrity, grading large cohorts of handwritten scripts remains a severe bottleneck. Manual marking is slow, prone to inter- and intra-rater noise and cognitive biases, and rarely leaves time for individualized formative feedback beyond bare rubric labels. We present and empirically evaluate a stateless multimodal Large Language Model (LLM) gra",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "language model",
+      "multimodal",
+      "generative"
+    ]
+  },
+  {
+    "title": "VGR-Searcher: Enhancing Visually Grounded Reasoning for Multimodal Search Agents",
+    "url": "https://arxiv.org/abs/2611.35691",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2611.35691v1 Announce Type: new \nAbstract: With recent advances in training data synthesis, multimodal deep search agents can integrate interleaved textual and visual evidence to guide subsequent searches and answer complex questions. Yet many questions in existing training datasets require little further visual reasoning once the agent identifies the entity depicted in the image. To encourage visual evidence gathering and multimodal reasoning, we introduce a novel data synthesis pipeline ",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "multimodal",
+      "RAG",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+    "source": "Hacker News",
+    "published_at": "Tue, 01 Dec 2026 16:27:59 +0000",
+    "description": "Article URL: https://www.requesty.ai/blog/claude-5-minute-prompt-cache Comments URL: https://news.ycombinator.com/item?id=50717029 Points: 332 # Comments: 143",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "Claude",
+      "GPT",
+      "prompt"
+    ]
+  },
+  {
+    "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+    "url": "https://arxiv.org/abs/2611.35158",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2611.35158v1 Announce Type: new \nAbstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or remain specific to particular models. In this paper, we evaluate five frontier models on counterfactual letter-string analogies in a scrambled alphabet that covers six transformation tasks at two interval sizes, with 1,200 problems per model configuration. Under the evaluated settings, GPT-5.4 at h",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "GPT",
+      "language model",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+    "url": "https://arxiv.org/abs/2611.35187",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2611.35187v1 Announce Type: new \nAbstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI's GPT-4o. The experiment involves a simulated appeal in an international war crimes case, with two altered variables: the degree to which the defendant is sympathetically portrayed and the consistency of the lower court's decision with precedent. We find that GPT-4o",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "GPT",
+      "language model"
+    ]
+  },
+  {
+    "title": "Prompt Optimization Makes Reward Hacking Legible",
+    "url": "https://arxiv.org/abs/2611.35282",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2611.35282v1 Announce Type: new \nAbstract: Large language models (LLMs) trained with reinforcement learning (RL) often exhibit reward hacking, exploiting unintended loopholes in reward functions in ways that can be difficult to detect and eliminate. We propose using prompt optimization -- methods which increase an LLM's reward by updating its instructions rather than its weights -- to make learned strategies easier to monitor and edit. Applying the GEPA prompt optimizer to environments wit",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "language model",
+      "prompt"
+    ]
+  },
+  {
+    "title": "When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory",
+    "url": "https://arxiv.org/abs/2611.35443",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2611.35443v1 Announce Type: new \nAbstract: Persistent LLM agents reuse intermediate conclusions stored across interactions. When a source fact is corrected, these conclusions may remain active and mislead later answers. Dependency-guided repair traces the source's structural descendants, but does reliable repair require recording the full lineage? We distinguish historical dependency, update sensitivity, and stored-state error, then compare provenance graphs under a fixed repair operator i",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "memory"
+    ]
+  },
+  {
+    "title": "DATUM: A System of Syntactic Kernel and Semantic Wrapper for Trustworthy LLM Spatial Reasoning",
+    "url": "https://arxiv.org/abs/2611.35600",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2611.35600v1 Announce Type: new \nAbstract: AI-generated mathematical proofs can be trusted because formal kernels such as Lean verify them, but spatial reasoning has no such kernel. We present DATUM, which verifies large language model (LLM) spatial reasoning formally as a typed graph. A semantic wrapper transcribes plain-language question and reasoning into typed spatial statements and splits vague wording such as ``north of'' into explicit interpretation branches. A syntactic kernel chec",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "language model",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects",
+    "url": "https://arxiv.org/abs/2611.35635",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2611.35635v1 Announce Type: new \nAbstract: As LLM-based coding agents become increasingly capable of generating visual interactive applications, the bottleneck shifts from code generation to verification. Accordingly, verification moves beyond code-level tests, as many defects surface only through GUI interactions. This underscores the need for \\emph{GUI traversal testing}, which explores applications through their GUIs and reports defective behaviors. With strong visual reasoning ability,",
+    "score": 8.0,
+    "keywords_matched": [
+      "agent",
+      "LLM",
+      "code generation",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "LongBusBench: Benchmarking LLM Agents for Long-Horizon Bus Control",
+    "url": "https://arxiv.org/abs/2611.35645",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2611.35645v1 Announce Type: new \nAbstract: Large language model (LLM) agents are increasingly capable of multi-step decision-making, yet their ability to sustain long-horizon control in real-world dynamic systems has received limited study. In public transit, control actions have delayed and interacting consequences: for example, bus holding changes vehicle headways and passenger queues, thereby altering the conditions encountered by subsequent vehicles and the future validity of past expe",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "language model"
+    ]
+  },
+  {
+    "title": "From Watching to Playing: Auto-Playing Video Games with a Self-Constructed Code World Model",
+    "url": "https://arxiv.org/abs/2611.35702",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2611.35702v1 Announce Type: new \nAbstract: Vision-language model (VLM) agents can play video games by selecting actions from successive screenshots, but calling a VLM at each decision step incurs prohibitive time and token costs. Compiling a VLM's game knowledge into reusable code would amortize these costs, yet raw visual gameplay entangles autonomous physics with player actions, obscuring the transition dynamics a compiled model needs. To address both challenges, we present PlaySmith, an",
+    "score": 8.0,
+    "keywords_matched": [
+      "agent",
+      "game",
+      "language model",
+      "autonomous"
+    ]
+  },
+  {
+    "title": "TIMA: Test-Time Internalization for Agentic Memory",
+    "url": "https://arxiv.org/abs/2611.35707",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2611.35707v1 Announce Type: new \nAbstract: Agentic memory is critical for accumulating and reusing experience in LLM agents across long interaction horizons and related tasks. While latent-memory approaches offer a compact representation of such experience without incurring additional context overhead, existing methods are designed to encode transient in-context states or rely on pre-trained modules that remain fixed at test time to inject experiential representations. Consequently, an eff",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "memory"
+    ]
+  },
+  {
+    "title": "CommitQuant: Commitment-Aware Quantization for Multimodal Diffusion Language Models",
+    "url": "https://arxiv.org/abs/2611.35760",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2611.35760v1 Announce Type: new \nAbstract: Multimodal diffusion language models (MDLMs) incur substantial inference costs from long visual contexts and iterative denoising. Low-bit quantization can reduce inference costs, but its errors can alter position--token decisions (i.e., commitments), thereby changing subsequent denoising states. Loss gradients used to estimate modality sensitivity in autoregressive multimodal quantization are insufficient to guarantee the stability of these commit",
+    "score": 8.0,
+    "keywords_matched": [
+      "diffusion",
+      "language model",
+      "multimodal",
+      "inference"
+    ]
+  },
+  {
+    "title": "colbymchenry / codegraph",
+    "url": "https://github.com/colbymchenry/codegraph",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local [104 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "agent",
+      "Claude",
+      "Gemini",
+      "Copilot"
+    ]
+  },
+  {
+    "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+    "url": "https://arxiv.org/abs/2611.35156",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2611.35156v1 Announce Type: new \nAbstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the pooled question-bootstrap exact-match gaps are +3.76 [+2.81, +4.76] on the four-set multi-hop QA average and +3.45 [+2.17, +4.78] on BC+, which passes our preregistered EM bars. It is not a mechanism p",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "RAG"
+    ]
+  },
+  {
+    "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
+    "url": "https://arxiv.org/abs/2611.35233",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2611.35233v1 Announce Type: new \nAbstract: Constructing helper assertions is a major challenge in scaling formal verification (FV) to complex RTL designs. Target properties can remain unresolved even if running the engine for months, and recent LLM-based approaches have had limited success on large designs. We study this challenge through proof graphs that capture dependencies among target properties and helper assertions. Our analysis identifies three recurring failure modes of LLM agents",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM"
+    ]
+  },
+  {
+    "title": "Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes",
+    "url": "https://arxiv.org/abs/2611.35363",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2611.35363v1 Announce Type: new \nAbstract: With the rise in aging populations and single-person households, privacy-preserving smart-home behavior monitoring is increasingly essential for daily living analysis and home-care applications. Smart-home sensors continuously record daily activities; however, these data are typically stored as low-level event logs, which are not directly interpretable as meaningful behavioral patterns. This paper presents a knowledge graph (KG)-guided local large",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM"
+    ]
+  },
+  {
+    "title": "TIDIER: Text-to-Image Alignment via Knowledge- Guided Hate Detection, InterprEtation, and Repair",
+    "url": "https://arxiv.org/abs/2611.35485",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2611.35485v1 Announce Type: new \nAbstract: Text-to-Image diffusion models are widely deployed but remain unsafe, generating hateful stereotypes, demographic bias, and dehumanizingcompositions under both adversarial and benign prompts. Existing safety methods rely on endpoint filtering or global trajectory steering overunstructured signals, leading to over-censorship, poor generalization, and failure on compositional harms. We instead introduce the Semantic Safety Margin (SSM), a structured",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "diffusion",
+      "prompt"
+    ]
+  },
+  {
+    "title": "Fine-MFA: Towards Fine-grained Failure Attribution for Multimodal Agents",
+    "url": "https://arxiv.org/abs/2611.35768",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2611.35768v1 Announce Type: new \nAbstract: Understanding why multimodal agents fail is essential for improving their reliability in complex interactive environments. However, existing failure attribution studies largely focus on locating and classifying errors, overlooking the multimodal evidence underlying failures and how errors propagate through subsequent interactions. This limits the verifiability of failure diagnoses and leaves their utility for downstream recovery unclear. To bridge",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "multimodal"
+    ]
+  }
+]
