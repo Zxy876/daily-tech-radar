@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-04",
+  "candidates": [
+    {
+      "title": "On Tool Use and Selection Under Ambiguity",
+      "url": "https://arxiv.org/abs/2612.03203",
+      "source": "arXiv cs.AI",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.03203v1 Announce Type: new \nAbstract: Large Language Models (LLMs) saturate tool-use benchmarks, and everyday use is now commonplace. However, some practical frustrations remain: For tools with sparse documentation or undocumented tacit knowledge, performance lags. We hypothesize that models fully leverage the provided tool documentation, and that gaps in performance, even in difficult environments, correspond exactly to the missing information. Using simple data-retrieval settings, w",
+      "score": 12.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model",
+        "RAG",
+        "tool use",
+        "retrieval"
+      ]
+    },
+    {
+      "title": "Federated LLM Personalization: from Fine-Tuning to Non-Parametric Agent Adaptation",
+      "url": "https://arxiv.org/abs/2612.03187",
+      "source": "arXiv cs.AI",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.03187v1 Announce Type: new \nAbstract: Personalizing large language models (LLMs) requires adapting them to the tasks, domains, and preferences of different users and institutions. Federated learning enables collaborative adaptation without pooling local training data, but a shared solution may not meet these different requirements. This survey examines how collaborative knowledge is incorporated into client-specific adaptations. We first review parameter-based fine-tuning under homoge",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "language model",
+        "fine-tuning"
+      ]
+    },
+    {
+      "title": "DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring",
+      "url": "https://arxiv.org/abs/2612.03206",
+      "source": "arXiv cs.AI",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.03206v1 Announce Type: new \nAbstract: The overconfidence of Large Language Model (LLM) agents poses a critical challenge to their reliable deployment for complex, high-stakes tasks. Current confidence estimation methods predominantly treat agent execution as a flat, time-ordered sequence. This oversimplification fundamentally fails to capture the complex logical dependencies, branching paths, error propagation, and tool interactions inherent in agentic reasoning. To address this, we i",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "language model",
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Predicting End-to-End Fine-Tuning Time for Generative Language Models",
+      "url": "https://arxiv.org/abs/2612.02766",
+      "source": "arXiv cs.LG",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.02766v1 Announce Type: new \nAbstract: As organizations increasingly adopt the AI Factory paradigm, in which GPU-accelerated environments serve as production infrastructure for fine-tuning generative language models (GLMs), including large language models (LLMs) and small language models (SLMs), unpredictable training duration becomes an operational bottleneck. Under GPU scarcity and prohibitive compute costs, accurate estimation of end-to-end training time becomes critical for efficie",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model",
+        "fine-tuning",
+        "generative"
+      ]
+    },
+    {
+      "title": "Language as a First-Class Citizen in Multimodal Representation Learning",
+      "url": "https://arxiv.org/abs/2612.02712",
+      "source": "arXiv cs.AI",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.02712v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) have become the default framework for connecting perception to language, yet perception remains tied to the language model it was trained with. Most systems, from adapter-based models to natively multimodal ones, still train their encoders jointly with one specific LLM, forcing retraining whenever a new language backbone arrives and breaking down for data-scarce modalities. Projecting frozen off-the-shelf e",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model",
+        "multimodal"
+      ]
+    },
+    {
+      "title": "Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context",
+      "url": "https://arxiv.org/abs/2612.02844",
+      "source": "arXiv cs.AI",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.02844v1 Announce Type: new \nAbstract: LLMs are regularly evaluated on static benchmarks or within evaluation harnesses that give them agentic capabilities. However, these evaluation methodologies try to be as context agnostic as possible. Due to this, the results of those benchmarks do not necessarily transfer over to production contexts. Nuances, specific failure modes, and multilingual usage are lost in those evaluations. We evaluate prompt-based guardrails in humanitarian, financia",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "prompt"
+      ]
+    },
+    {
+      "title": "Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval",
+      "url": "https://arxiv.org/abs/2612.02850",
+      "source": "arXiv cs.AI",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.02850v1 Announce Type: new \nAbstract: We present Nemotron 3 Embed and Nemotron 3.5 Embed and Rerank, a family of open-weight retrieval models spanning multilingual text retrieval, visual document retrieval, and reranking. The family provides embedding and reranking models at 8B and 1B scales. Nemotron 3 Embed establishes multilingual text representations through backbone adaptation and retrieval training. Nemotron 3.5 Embed extends these models to document images while preserving thei",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "multimodal",
+        "embedding",
+        "retrieval"
+      ]
+    },
+    {
+      "title": "LLM-Compiled Wiki versus RAG for Classroom Question Answering",
+      "url": "https://arxiv.org/abs/2612.02851",
+      "source": "arXiv cs.AI",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.02851v1 Announce Type: new \nAbstract: LLMs are increasingly deployed as course-specific tutors, but their usefulness depends on grounding in vetted course materials that change during the semester. Our prior work built a multimodal retrieval-augmented generation, or RAG, system for a machine learning course, DS3001 Foundations of Machine Learning, and found that retrieval improved grounding but that fixed retrieval strategies were suboptimal, since performance depended on question spe",
+      "score": 8.0,
+      "keywords_matched": [
+        "LLM",
+        "multimodal",
+        "RAG",
+        "retrieval"
+      ]
+    },
+    {
+      "title": "$\\rho$-bench: Evaluating Goal-Directed Initiative in Role-Based Agents",
+      "url": "https://arxiv.org/abs/2612.03181",
+      "source": "arXiv cs.AI",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.03181v1 Announce Type: new \nAbstract: As language agents become more capable, do they also become better at deciding what is worth doing? We introduce $\\rho$-bench, a benchmark of goal-directed initiative with 150 task families across three business domains. Five interaction conditions vary the available information, objective explicitness, and opportunity or permission to proceed. Across seven models, Claude Opus 5-5 leads natural role fulfillment (45.1% success), followed by DeepSee",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "Claude"
+      ]
+    },
+    {
+      "title": "MLP Cache: A Post-Hoc Memory-Compute Trade-off for Transformer Inference",
+      "url": "https://arxiv.org/abs/2612.02874",
+      "source": "arXiv cs.LG",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.02874v1 Announce Type: new \nAbstract: MLPs impose substantial inference cost in Transformers by applying a full, high-capacity transformation to every token. Deployed workloads revisit recurring regions of the MLP input space, which creates an opportunity for compute reuse beyond exact-match caching. We introduce MLP Cache, a post-hoc cache that stores compact local predictors of a frozen MLP without retraining the backbone. The central challenge is to allocate limited memory across r",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "transformer",
+        "inference",
+        "memory"
+      ]
+    },
+    {
+      "title": "PolicyPolish: LLM-Guided Weight Editing of Reinforcement Learning Policies for Dynamic RMSA in Elastic Optical Networks",
+      "url": "https://arxiv.org/abs/2612.02938",
+      "source": "arXiv cs.LG",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.02938v1 Announce Type: new \nAbstract: We propose PolicyPolish, in which an LLM improves a trained reinforcement-learning RMSA policy by editing its weights, guided by a few simulation runs. On NSFNET and JPN48, it reduces the blocking probability of Graph Transformer policies by up to 43% without retraining.",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "simulation",
+        "transformer"
+      ]
+    },
+    {
+      "title": "colbymchenry / codegraph",
+      "url": "https://github.com/colbymchenry/codegraph",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local [83 stars today]",
+      "score": 8.0,
+      "keywords_matched": [
+        "agent",
+        "Claude",
+        "Gemini",
+        "Copilot"
+      ]
+    },
+    {
+      "title": "Language models as blind estimators of real-world health data",
+      "url": "https://arxiv.org/abs/2612.02538",
+      "source": "arXiv cs.AI",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.02538v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly asked for quantitative health facts, but most benchmarks test recall of published numbers. We tested whether LLMs can estimate figures that real-world health data show but no one has published, and whether they know how uncertain they are. We wrote 150 quantitative questions about NHANES 2017-March 2020, MIMIC-IV v2.2 and the All of Us Research Program, each screened against the literature, and compute",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model"
+      ]
+    },
+    {
+      "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+      "url": "https://arxiv.org/abs/2612.02543",
+      "source": "arXiv cs.AI",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.02543v1 Announce Type: new \nAbstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never performed. We make this measurement failure explicit through the per-problem verification gap (answer-only accuracy minus graded solution correctness) and introduce a simple, low-cost multi-stage filtering ",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+      "url": "https://arxiv.org/abs/2612.02758",
+      "source": "arXiv cs.AI",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.02758v1 Announce Type: new \nAbstract: Small Language Models (SLMs) are a natural component for on-device Computer-Using Agents (CUAs), keeping data local, working offline, and avoiding per-token cloud costs. Standard pass/fail benchmarks, measured on datacenter GPUs, say little about whether such agents can actually run on client hardware. We characterize the UI-TARS CUA family on OSWorld across two hardware tiers, from H100 servers to a workstation PC, using a telemetry harness that ",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "language model"
+      ]
+    },
+    {
+      "title": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
+      "url": "https://arxiv.org/abs/2612.02770",
+      "source": "arXiv cs.AI",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.02770v1 Announce Type: new \nAbstract: Agentic discovery systems choose experiments and revise hypotheses, making it difficult to tell whether a claim was tested on evidence that influenced its formulation. While e-processes allow sequential testing, optional stopping, replication, and online claims, their guarantees require each test and error level to be fixed before its outcome is revealed, an order not enforced in agent workflows. We introduce EvidenceTree, an auditable confirmatio",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "workflow"
+      ]
+    },
+    {
+      "title": "Teacher Replay: Effective and Verifiable Auditing of Prompt Use in Distilled Language Models",
+      "url": "https://arxiv.org/abs/2612.02822",
+      "source": "arXiv cs.AI",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.02822v1 Announce Type: new \nAbstract: Open-weight chat models are increasingly post-trained on prompts collected from real users, with responses regenerated by a public teacher model and the prompt tokens masked out of the training loss. Those who contributed the prompts may want to verify whether a released model was trained on them, a question of accountability that the developer need not answer. This is hard: the prompt was not a training target, and the owner never sees the traine",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "language model",
+        "prompt"
+      ]
+    },
+    {
+      "title": "Q-Map Fusion: Recovering Shared World Models from Frozen Value Functions",
+      "url": "https://arxiv.org/abs/2612.02901",
+      "source": "arXiv cs.AI",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.02901v1 Announce Type: new \nAbstract: Value functions in reinforcement learning are tied to specific rewards and termination rules, yet tasks within the same environment share the underlying transition dynamics. We study how value functions learned separately across tasks can be consolidated after training to support planning for new objectives. Building on Bellman inversion, we treat frozen Q-functions as complementary linear measurements of the unknown transition law and propose Q-M",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "planning"
+      ]
+    },
+    {
+      "title": "Neuro-Symbolic Verification and Refinement for LLM-Based Optimisation Modelling",
+      "url": "https://arxiv.org/abs/2612.02965",
+      "source": "arXiv cs.AI",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.02965v1 Announce Type: new \nAbstract: Optimisation supports decision-making across diverse domains, yet translating real-world problems into mathematical models remains expertise-intensive. Large language models (LLMs) offer opportunities to automate this process, but verifying model correctness remains challenging. Manually verifying an entire mathematical model requires significant optimisation expertise, while automated verification often relies on ground-truth models or optimal ob",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model"
+      ]
+    },
+    {
+      "title": "AMSAgent: An End-to-End Framework for Blood-Culture Review and Antimicrobial Stewardship",
+      "url": "https://arxiv.org/abs/2612.03028",
+      "source": "arXiv cs.AI",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.03028v1 Announce Type: new \nAbstract: Review of positive blood cultures for treatment advice and antimicrobial stewardship (AMS) requires clinicians to combine microbiology findings with longitudinal patient records and clinical guidance. Existing clinical LLM applications often address individual questions rather than the complete review workflow. We present AMSAgent, an end-to-end framework that adapts heterogeneous clinical data and supports blood-culture review through either task",
+      "score": 6.0,
+      "keywords_matched": [
+        "agent",
+        "LLM",
+        "workflow"
+      ]
+    }
+  ],
+  "raw_markdown": "# 疯狂发明家技术雷达 - 2026-12-04\n\n> ⚠️ AI 分析失败：HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)\n\n## 今日候选内容（原始抓取，未经 AI 分析）\n\n### On Tool Use and Selection Under Ambiguity\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.03203\n- 摘要：arXiv:2612.03203v1 Announce Type: new \nAbstract: Large Language Models (LLMs) saturate tool-use benchmarks, and everyday use is now commonplace. However, some practical frustrations remain: For tools with sparse documentation or undocumented tacit kn\n- 关键词：AI, LLM, language model, RAG, tool use, retrieval\n\n### Federated LLM Personalization: from Fine-Tuning to Non-Parametric Agent Adaptation\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.03187\n- 摘要：arXiv:2612.03187v1 Announce Type: new \nAbstract: Personalizing large language models (LLMs) requires adapting them to the tasks, domains, and preferences of different users and institutions. Federated learning enables collaborative adaptation without\n- 关键词：AI, agent, LLM, language model, fine-tuning\n\n### DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.03206\n- 摘要：arXiv:2612.03206v1 Announce Type: new \nAbstract: The overconfidence of Large Language Model (LLM) agents poses a critical challenge to their reliable deployment for complex, high-stakes tasks. Current confidence estimation methods predominantly treat\n- 关键词：AI, agent, LLM, language model, reasoning\n\n### Predicting End-to-End Fine-Tuning Time for Generative Language Models\n- 来源：arXiv cs.LG\n- 链接：https://arxiv.org/abs/2612.02766\n- 摘要：arXiv:2612.02766v1 Announce Type: new \nAbstract: As organizations increasingly adopt the AI Factory paradigm, in which GPU-accelerated environments serve as production infrastructure for fine-tuning generative language models (GLMs), including large \n- 关键词：AI, LLM, language model, fine-tuning, generative\n\n### Language as a First-Class Citizen in Multimodal Representation Learning\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.02712\n- 摘要：arXiv:2612.02712v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) have become the default framework for connecting perception to language, yet perception remains tied to the language model it was trained with. Most systems, fr\n- 关键词：AI, LLM, language model, multimodal\n\n### Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.02844\n- 摘要：arXiv:2612.02844v1 Announce Type: new \nAbstract: LLMs are regularly evaluated on static benchmarks or within evaluation harnesses that give them agentic capabilities. However, these evaluation methodologies try to be as context agnostic as possible. \n- 关键词：AI, agent, LLM, prompt\n\n### Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.02850\n- 摘要：arXiv:2612.02850v1 Announce Type: new \nAbstract: We present Nemotron 3 Embed and Nemotron 3.5 Embed and Rerank, a family of open-weight retrieval models spanning multilingual text retrieval, visual document retrieval, and reranking. The family provid\n- 关键词：AI, multimodal, embedding, retrieval\n\n### LLM-Compiled Wiki versus RAG for Classroom Question Answering\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.02851\n- 摘要：arXiv:2612.02851v1 Announce Type: new \nAbstract: LLMs are increasingly deployed as course-specific tutors, but their usefulness depends on grounding in vetted course materials that change during the semester. Our prior work built a multimodal retriev\n- 关键词：LLM, multimodal, RAG, retrieval\n\n### $\\rho$-bench: Evaluating Goal-Directed Initiative in Role-Based Agents\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.03181\n- 摘要：arXiv:2612.03181v1 Announce Type: new \nAbstract: As language agents become more capable, do they also become better at deciding what is worth doing? We introduce $\\rho$-bench, a benchmark of goal-directed initiative with 150 task families across thre\n- 关键词：AI, agent, LLM, Claude\n\n### MLP Cache: A Post-Hoc Memory-Compute Trade-off for Transformer Inference\n- 来源：arXiv cs.LG\n- 链接：https://arxiv.org/abs/2612.02874\n- 摘要：arXiv:2612.02874v1 Announce Type: new \nAbstract: MLPs impose substantial inference cost in Transformers by applying a full, high-capacity transformation to every token. Deployed workloads revisit recurring regions of the MLP input space, which create\n- 关键词：AI, transformer, inference, memory\n\n### PolicyPolish: LLM-Guided Weight Editing of Reinforcement Learning Policies for Dynamic RMSA in Elastic Optical Networks\n- 来源：arXiv cs.LG\n- 链接：https://arxiv.org/abs/2612.02938\n- 摘要：arXiv:2612.02938v1 Announce Type: new \nAbstract: We propose PolicyPolish, in which an LLM improves a trained reinforcement-learning RMSA policy by editing its weights, guided by a few simulation runs. On NSFNET and JPN48, it reduces the blocking prob\n- 关键词：AI, LLM, simulation, transformer\n\n### colbymchenry / codegraph\n- 来源：GitHub Trending TypeScript\n- 链接：https://github.com/colbymchenry/codegraph\n- 摘要：Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local [83 stars today]\n- 关键词：agent, Claude, Gemini, Copilot\n\n### Language models as blind estimators of real-world health data\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.02538\n- 摘要：arXiv:2612.02538v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly asked for quantitative health facts, but most benchmarks test recall of published numbers. We tested whether LLMs can estimate figures that real-world heal\n- 关键词：AI, LLM, language model\n\n### Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.02543\n- 摘要：arXiv:2612.02543v1 Announce Type: new \nAbstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation\n- 关键词：AI, LLM, reasoning\n\n### Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.02758\n- 摘要：arXiv:2612.02758v1 Announce Type: new \nAbstract: Small Language Models (SLMs) are a natural component for on-device Computer-Using Agents (CUAs), keeping data local, working offline, and avoiding per-token cloud costs. Standard pass/fail benchmarks, \n- 关键词：AI, agent, language model\n\n---\n\n> 请配置 `GEMINI_API_KEY` 后重新运行以获取完整分析。",
+  "gemini_success": false,
+  "telegram_sent": false,
+  "telegram_status": "failed",
+  "telegram_reason": "401 Client Error: Unauthorized for url: https://api.telegram.org/bot8650722899:AAHUD-aqNDB7NwiPiGq3R22MVp77Cr_5GEQ/sendMessage"
+}
