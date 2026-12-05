@@ -1,0 +1,286 @@
+[
+  {
+    "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
+    "url": "https://arxiv.org/abs/2612.04831",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.04831v1 Announce Type: new \nAbstract: Long-horizon enterprise AI agents must preserve evolving facts, implicit preferences, and policy revisions across extended multi-session histories. Existing agent memory pipelines often invoke LLMs and dense embeddings at write time to extract facts or rewrite summaries, adding per-turn inference costs, endpoint coupling, and provenance loss.\n  We present LongMemOS, a single-executable Rust deterministic memory operating system with a zero-LLM, ze",
+    "score": 12.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "embedding",
+      "inference",
+      "memory"
+    ]
+  },
+  {
+    "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+    "url": "https://arxiv.org/abs/2612.04441",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.04441v1 Announce Type: new \nAbstract: At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML) platform. Its skills encode reusable task procedures, which must continually adapt to evolving tools, resources, and user requirements in production. Existing skill optimization methods assume clean task cases, directly actionable feedback, and a fixed evaluation set, none of which production provides. In t",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "workflow",
+      "language model"
+    ]
+  },
+  {
+    "title": "Agentic Aerospace Engineering Design Case Study Using GenAI Workbench",
+    "url": "https://arxiv.org/abs/2612.04639",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.04639v1 Announce Type: new \nAbstract: Large language model (LLM) agents that revise engineering designs are evaluated against simulators, yet scores rarely state the task demand measured or the budget spent. This paper presents the GenAI Workbench (GAIW), in which planner, generator, critic, and runner roles carry out three separately scored tasks on rocket designs, namely unaided apogee prediction, design generation, and repair of a seeded stability failure, with all simulation deleg",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "simulation",
+      "language model"
+    ]
+  },
+  {
+    "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
+    "url": "https://arxiv.org/abs/2612.04775",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.04775v1 Announce Type: new \nAbstract: Large Language Model (LLM) based simulated patients can scale psychiatric interview research and training, but many lack stable psychological mechanisms across turns. We present PsyCogSim, a multi-agent synthetic psychiatric interview system that uses a cognitive behavioral therapy (CBT)-informed cognitive model. The cognitive model guides emotional appraisal, disclosure, avoidance, defensiveness, coping, and interpersonal sensitivity. We generate",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "simulation",
+      "language model"
+    ]
+  },
+  {
+    "title": "EDGAR: Experience- and Graph-Guided Recovery for Agentic Reasoning",
+    "url": "https://arxiv.org/abs/2612.05065",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.05065v1 Announce Type: new \nAbstract: LLM agents perform web and tool tasks through dependent actions, where an early error can redirect subsequent execution. Recovering requires deciding what to revise, what to retain, and how to continue within the remaining budget. We present EDGAR (Experience- and Graph-guided Agent Recovery), a framework for adaptive recovery with a frozen language model. Successful and failed training episodes guide a verifier in diagnosing the current trajector",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "language model",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "How to Create a Benchmark: Benchmark Best Practices in the Agentic Era",
+    "url": "https://arxiv.org/abs/2612.05127",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.05127v1 Announce Type: new \nAbstract: Frontier AI systems have moved from single-turn instruction following and self-contained reasoning to autonomous, tool-using agents, and are beginning to approach self-evolving workflows. This transition has changed what evaluation must measure. Empirical audits show frequent construct-, task-, and outcome-validity flaws across widely used agent benchmarks, including brittle or incomplete verifiers, exploitable execution harnesses, data contaminat",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "workflow",
+      "autonomous",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games",
+    "url": "https://arxiv.org/abs/2612.05164",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.05164v1 Announce Type: new \nAbstract: Advancements in multimodal large language models (MLLMs) have sparked growing interest in their ability to perform long-horizon agentic tasks, with an increasing demand for rigorous evaluation of frontier agents over extended interactions. In this context, video games continue to serve as evaluation platforms due to their inherently diverse challenges, dynamic environments, and measurable outcomes. However, existing game benchmarks often rely on s",
+    "score": 10.0,
+    "keywords_matched": [
+      "agent",
+      "LLM",
+      "game",
+      "language model",
+      "multimodal"
+    ]
+  },
+  {
+    "title": "Shubhamsaboo / awesome-llm-apps",
+    "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. [143 stars today]",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "open source",
+      "RAG"
+    ]
+  },
+  {
+    "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+    "url": "https://arxiv.org/abs/2612.04470",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.04470v1 Announce Type: new \nAbstract: AI agents often run in restricted sessions where some tools must stay off, like a temporary chat without memory or a read-only mode. Banning an attached tool in the prompt often causes models to refuse harmless requests or call it anyway. Silently hiding the tool leaves the model unaware of the limit, so it may confidently promise actions it cannot perform. We introduce TagOut, a training-free defense that enforces a single allowed-tool list at ru",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "prompt",
+      "memory"
+    ]
+  },
+  {
+    "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+    "url": "https://arxiv.org/abs/2612.04538",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.04538v1 Announce Type: new \nAbstract: LLM-based agents are being deployed in banking workflows that can act on customer accounts, from payments and disputes to mortgage servicing and fee management. Whether an action may proceed autonomously depends on applicable regulations, bank policies, requester authority, and account-specific facts. Existing benchmarks score compliance over whole tasks, focus on adversarial requests, or rely on labels from LLM annotators. They do not directly me",
+    "score": 8.0,
+    "keywords_matched": [
+      "agent",
+      "LLM",
+      "workflow",
+      "autonomous"
+    ]
+  },
+  {
+    "title": "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents",
+    "url": "https://arxiv.org/abs/2612.04688",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.04688v1 Announce Type: new \nAbstract: LLM agents can turn the algorithm from a research paper into working code. Existing paper-to-code systems generate a separate standalone repository for each algorithm, while researchers collect and run algorithms inside a shared framework for consistent evaluation and maintenance. Implementing a paper inside such a framework requires reusing the base components that the framework shares across algorithms and placing each algorithm-specific behavio",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "code generation"
+    ]
+  },
+  {
+    "title": "Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance",
+    "url": "https://arxiv.org/abs/2612.04824",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.04824v1 Announce Type: new \nAbstract: Long-running LLM agent systems reuse the same specialized subagents again and again, so a supervisor's trust in each of them is state that carries forward. Yet when a recommendation is rejected, the supervisor usually learns only that the agent was wrong. The same wrong answer can come from missing context, a failed tool, a task routed to the wrong specialist, or a genuine reasoning weakness, and each cause implies a different future. We propose a",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "Qure-VL: Long-Tail Automated Radiology Report Generation",
+    "url": "https://arxiv.org/abs/2612.04873",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.04873v1 Announce Type: new \nAbstract: Automated chest radiograph reporting requires broad finding coverage and control over missed and unsupported abnormalities. We present Qure-VL, a compact vision-language model built on Qwen3.5-2B, for reporting across more than 100 finding concepts with explicit finding-level decision control. A three-stage curriculum beginning with 10.62 million training conversations integrates full-ontology JSON, RadThought long-form reasoning, hierarchical kno",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "language model",
+      "RAG",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation",
+    "url": "https://arxiv.org/abs/2612.04978",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.04978v1 Announce Type: new \nAbstract: Coding agents, while powerful, exhibit the tendency to produce voluminous code artifacts that lead to a lack of trust and reliability. Formal verification methods mitigate this by enforcing that the agent's code satisfy a set of predetermined \"contracts\", where the code must pass a proof-of-correctness check to be admissible. In the limit, any language model with full support will produce a verified solution given unbounded time. Thus, time-to-sol",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "language model",
+      "memory"
+    ]
+  },
+  {
+    "title": "RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations",
+    "url": "https://arxiv.org/abs/2612.05184",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.05184v1 Announce Type: new \nAbstract: The advancement of Large Language Models (LLMs) into higher-level reasoning domains has rendered traditional heuristic evaluators insufficient for long-form open-ended responses, precipitating the widespread adoption of rubric-based benchmarks. While these frameworks utilize expert-curated criteria and LLM-as-a-judge to assess open-ended generation, the intrinsic robustness of these evaluation harnesses to fundamental validity assessments remains ",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "language model",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "I quit big tech to build with AI",
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "source": "Hacker News Best",
+    "published_at": "Fri, 04 Dec 2026 00:55:48 +0000",
+    "description": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsolete",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM"
+    ]
+  },
+  {
+    "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+    "url": "https://arxiv.org/abs/2612.04571",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.04571v1 Announce Type: new \nAbstract: An LLM agent can report success even when a database update, shell command, or online purchase falls short of the user's request. We introduce TURF (Trajectory Uncertainty via Risk Fusion), a training-free method for ranking the failure risk of aggregated task results. TURF combines two complementary signals from repeated tool-use rollouts of the same task: dispersion across observable execution outcomes and semantic disagreement among final respo",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM"
+    ]
+  },
+  {
+    "title": "Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit",
+    "url": "https://arxiv.org/abs/2612.04593",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.04593v1 Announce Type: new \nAbstract: This position paper argues that: \"scholarly communication should transition from static PDFs to Scientific World Models (SWMs).\" Recent advances in foundation models have significantly improved the ability of machine learning (ML) systems to process and generate scientific text, enabling new paradigms in artificial intelligence (AI) for science, literature understanding, and retrieval-augmented reasoning. In parallel, knowledge graphs (KGs) and on",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "reasoning",
+      "retrieval"
+    ]
+  },
+  {
+    "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+    "url": "https://arxiv.org/abs/2612.04598",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.04598v1 Announce Type: new \nAbstract: Realtime voice agents increasingly support appointment scheduling, grocery orders, and event planning. Reliable deployment requires accurate listening, grounded tool use, state tracking, knowledge base access, and recovery from user corrections. Existing benchmarks often score final database state or per-call tool accuracy, obscuring cascading errors. We introduce AudioAgentBench, a fixed-trace benchmark with six multi-turn tasks, 221 turns of pre",
+    "score": 6.0,
+    "keywords_matched": [
+      "agent",
+      "tool use",
+      "planning"
+    ]
+  },
+  {
+    "title": "MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data",
+    "url": "https://arxiv.org/abs/2612.04820",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.04820v1 Announce Type: new \nAbstract: Wearable devices provide rich temporal data on Physical Activity (PA), yet translating this into actionable recommendations of healthier behaviours remains a challenging problem. Most existing approaches rely on aggregated metrics (e.g. daily step counts) that fail to identify opportunity windows within a user's daily routine. Furthermore, current approaches rarely integrate dietary intake, user context and practical constraints into the analysis.",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "language model"
+    ]
+  }
+]
