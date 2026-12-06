@@ -1,0 +1,251 @@
+[
+  {
+    "title": "trailhq / Trail-Code",
+    "url": "https://github.com/trailhq/Trail-Code",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off. [18 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "Claude",
+      "memory"
+    ]
+  },
+  {
+    "title": "langfuse / langfuse",
+    "url": "https://github.com/langfuse/langfuse",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud. [24 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "open source",
+      "prompt"
+    ]
+  },
+  {
+    "title": "I quit big tech to build with AI",
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "source": "Hacker News Best",
+    "published_at": "Fri, 04 Dec 2026 00:55:48 +0000",
+    "description": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsolete",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM"
+    ]
+  },
+  {
+    "title": "unslothai / unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. [181 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "diffusion"
+    ]
+  },
+  {
+    "title": "ethanplusai / sellbird",
+    "url": "https://github.com/ethanplusai/sellbird",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies. [182 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "Claude",
+      "GPT"
+    ]
+  },
+  {
+    "title": "AgriciDaniel / claude-obsidian",
+    "url": "https://github.com/AgriciDaniel/claude-obsidian",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open-source Notion alternative. Based on Karpathy's LLM Wiki pattern. [30 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "Claude"
+    ]
+  },
+  {
+    "title": "google-labs-code / stitch-skills",
+    "url": "https://github.com/google-labs-code/stitch-skills",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. [261 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "agent",
+      "Claude",
+      "Gemini"
+    ]
+  },
+  {
+    "title": "The bitter lesson for agent memory",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "source": "Hacker News",
+    "published_at": "Sun, 06 Dec 2026 00:06:28 +0000",
+    "description": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 49 # Comments: 6",
+    "score": 4.0,
+    "keywords_matched": [
+      "agent",
+      "memory"
+    ]
+  },
+  {
+    "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+    "url": "https://d20bench.com",
+    "source": "Hacker News",
+    "published_at": "Sat, 05 Dec 2026 21:38:56 +0000",
+    "description": "Article URL: https://d20bench.com Comments URL: https://news.ycombinator.com/item?id=50778122 Points: 16 # Comments: 1",
+    "score": 4.0,
+    "keywords_matched": [
+      "LLM",
+      "game"
+    ]
+  },
+  {
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "url": "https://mistral.ai/products/vibe/",
+    "source": "Hacker News Best",
+    "published_at": "Sat, 05 Dec 2026 15:38:36 +0000",
+    "description": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 304 # Comments: 115",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "Claude still falls for old jailbreak exploits",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "source": "Hacker News Best",
+    "published_at": "Fri, 04 Dec 2026 18:03:19 +0000",
+    "description": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 402 # Comments: 236",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "Claude"
+    ]
+  },
+  {
+    "title": "Intellectual Debt After Generative AI",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "source": "Hacker News Best",
+    "published_at": "Fri, 04 Dec 2026 07:24:44 +0000",
+    "description": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 686 # Comments: 465",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "generative"
+    ]
+  },
+  {
+    "title": "karpathy / autoresearch",
+    "url": "https://github.com/karpathy/autoresearch",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "AI agents running research on single-GPU nanochat training automatically [277 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "lightseekorg / tokenspeed",
+    "url": "https://github.com/lightseekorg/tokenspeed",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "TokenSpeed is a speed-of-light LLM inference engine. [9 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "LLM",
+      "inference"
+    ]
+  },
+  {
+    "title": "Jakeschincariol / instagram-agent-skill",
+    "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT. [159 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "agent",
+      "Claude"
+    ]
+  },
+  {
+    "title": "Infisical / infisical",
+    "url": "https://github.com/Infisical/infisical",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. [499 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "flyhero / antumi",
+    "url": "https://github.com/flyhero/antumi",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate. [51 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "agent",
+      "Claude"
+    ]
+  },
+  {
+    "title": "GTAI-1 / flow-mcp",
+    "url": "https://github.com/GTAI-1/flow-mcp",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "Drive Google Flow from Claude, Codex or a local control panel, on Mac or Windows — using your Google AI subscription credits instead of the pay-per-use video API. No browser extension. [35 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "Claude"
+    ]
+  },
+  {
+    "title": "stablyai / orca",
+    "url": "https://github.com/stablyai/orca",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. [1,858 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "Claude"
+    ]
+  },
+  {
+    "title": "Vincentwei1021 / video-shotcraft",
+    "url": "https://github.com/Vincentwei1021/video-shotcraft",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export. [225 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "Claude"
+    ]
+  }
+]

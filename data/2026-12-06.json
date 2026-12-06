@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-06",
+  "candidates": [
+    {
+      "title": "trailhq / Trail-Code",
+      "url": "https://github.com/trailhq/Trail-Code",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off. [18 stars today]",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "Claude",
+        "memory"
+      ]
+    },
+    {
+      "title": "langfuse / langfuse",
+      "url": "https://github.com/langfuse/langfuse",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud. [24 stars today]",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "open source",
+        "prompt"
+      ]
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "source": "Hacker News Best",
+      "published_at": "Fri, 04 Dec 2026 00:55:48 +0000",
+      "description": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsolete",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM"
+      ]
+    },
+    {
+      "title": "unslothai / unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. [181 stars today]",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "diffusion"
+      ]
+    },
+    {
+      "title": "ethanplusai / sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies. [182 stars today]",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "Claude",
+        "GPT"
+      ]
+    },
+    {
+      "title": "AgriciDaniel / claude-obsidian",
+      "url": "https://github.com/AgriciDaniel/claude-obsidian",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open-source Notion alternative. Based on Karpathy's LLM Wiki pattern. [30 stars today]",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "Claude"
+      ]
+    },
+    {
+      "title": "google-labs-code / stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. [261 stars today]",
+      "score": 6.0,
+      "keywords_matched": [
+        "agent",
+        "Claude",
+        "Gemini"
+      ]
+    },
+    {
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "Hacker News",
+      "published_at": "Sun, 06 Dec 2026 00:06:28 +0000",
+      "description": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 49 # Comments: 6",
+      "score": 4.0,
+      "keywords_matched": [
+        "agent",
+        "memory"
+      ]
+    },
+    {
+      "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+      "url": "https://d20bench.com",
+      "source": "Hacker News",
+      "published_at": "Sat, 05 Dec 2026 21:38:56 +0000",
+      "description": "Article URL: https://d20bench.com Comments URL: https://news.ycombinator.com/item?id=50778122 Points: 16 # Comments: 1",
+      "score": 4.0,
+      "keywords_matched": [
+        "LLM",
+        "game"
+      ]
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "source": "Hacker News Best",
+      "published_at": "Sat, 05 Dec 2026 15:38:36 +0000",
+      "description": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 304 # Comments: 115",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "source": "Hacker News Best",
+      "published_at": "Fri, 04 Dec 2026 18:03:19 +0000",
+      "description": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 402 # Comments: 236",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "Claude"
+      ]
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "source": "Hacker News Best",
+      "published_at": "Fri, 04 Dec 2026 07:24:44 +0000",
+      "description": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 686 # Comments: 465",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "generative"
+      ]
+    },
+    {
+      "title": "karpathy / autoresearch",
+      "url": "https://github.com/karpathy/autoresearch",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "AI agents running research on single-GPU nanochat training automatically [277 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "lightseekorg / tokenspeed",
+      "url": "https://github.com/lightseekorg/tokenspeed",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "TokenSpeed is a speed-of-light LLM inference engine. [9 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "LLM",
+        "inference"
+      ]
+    },
+    {
+      "title": "Jakeschincariol / instagram-agent-skill",
+      "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT. [159 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "agent",
+        "Claude"
+      ]
+    },
+    {
+      "title": "Infisical / infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. [499 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "flyhero / antumi",
+      "url": "https://github.com/flyhero/antumi",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate. [51 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "agent",
+        "Claude"
+      ]
+    },
+    {
+      "title": "GTAI-1 / flow-mcp",
+      "url": "https://github.com/GTAI-1/flow-mcp",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "Drive Google Flow from Claude, Codex or a local control panel, on Mac or Windows — using your Google AI subscription credits instead of the pay-per-use video API. No browser extension. [35 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "Claude"
+      ]
+    },
+    {
+      "title": "stablyai / orca",
+      "url": "https://github.com/stablyai/orca",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. [1,858 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "Claude"
+      ]
+    },
+    {
+      "title": "Vincentwei1021 / video-shotcraft",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export. [225 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "Claude"
+      ]
+    }
+  ],
+  "raw_markdown": "# 疯狂发明家技术雷达 - 2026-12-06\n\n## 1. I quit big tech to build with AI (DrawSolve 物理引擎实践)\n- **来源**：Hacker News Best\n- **链接**：https://drawsolve.com/blog/building-with-ai\n- **一句话解释**：23 年硬件经验的工程师单挑 30 万行代码，用 Coding Agent 搭建符号残差方程 $R(x)=0$，配合独立确定性求解器打造物理引擎。\n- **它为什么重要**：它示范了 **“神经-符号彻底解耦”** 的终极工业实践。不要让 LLM 去暴力算数值，而是让 LLM 充当“公式翻译官”（将物理概念转化为代数残差规范），让确定性求解器去闭环求解。\n- **技术趋势标签**：Spec-Driven / 神经符号计算 / Coding Agent / 物理仿真\n- **可复用模式**：`LLM 抽象建模（生成 Spec/方程） -> 确定性运行时执行（数学/物理求解） -> 报错或残差反哺给 LLM 微调`。\n- **疯狂发明家灵感**：\n  1. *一个小实验*：让 Claude 把自然语言（如“一个悬臂梁吊着两只猫”）转化为 5 行 SymPy 残差方程，用 Python Scipy 实时解出平衡位置并画出 ASCII 简图。\n  2. *一个中型项目*：**“Text-to-Contraption”**。在网页端用 LLM 将文字需求转化为 2D 物理连杆机构（Linkage Spec），通过确定性刚体求解器模拟，如果机构卡死，求解器吐出奇异矩阵，Agent 自动改连杆长度直到跑通。\n  3. *一个艺术/游戏/叙事方向*：**叙事因果物理化**。把小说世界观的“道德与因果律”写成残差方程。NPC 的每一次欲望和行为都是变量，世界引擎通过求解方程组来判定哪个角色必须“崩溃”以达到世界稳态。\n- **对我项目的启发**：做生成式系统或 Minecraft 生态时，绝不要让 LLM 直接生成世界方块坐标；让它生成约束规则（如“水源距离农田不能超过 4 格”的逻辑 Spec），由确定性程序去铺设世界。\n- **今天是否值得深入研究**：是\n- **建议行动**：收藏并精读其架构设计博文。\n\n---\n\n## 2. Vincentwei1021 / video-shotcraft\n- **来源**：GitHub Trending TypeScript\n- **链接**：https://github.com/Vincentwei1021/video-shotcraft\n- **一句话解释**：为 Claude Code/Codex 量身定制的 Remotion 视频技能库，通过 124 种镜头配方卡和音乐节奏点生成可编辑的代码级宣传片。\n- **它为什么重要**：视频生成的范式正在从“不可控的扩散模型（Runway/Sora）”分流出一条更工程化的道路——**“代码即视频”（Code-as-Video）**。它将设计美学拆解为离散的 Spec（镜头类型、缓动曲线、卡点音频），由 Agent 组装 React 代码。\n- **技术趋势标签**：Creative Coding / Remotion / Agent Skill / 声明式设计\n- **可复用模式**：`设计资产原子化（Recipe Cards） -> LLM 编排时序（Timeline Spec） -> 声明式渲染引擎（React/Canvas）`。\n- **疯狂发明家灵感**：\n  1. *一个小实验*：抽离出它的 3 个镜头配方，写一个 prompt 让 Claude 自动解析一段 git commit 历史，生成一个 15 秒炫酷项目迭代视频。\n  2. *一个中型项目*：**交互式生成式音乐可视台**。输入一段 MIDI 或 MP3，通过 Web Audio API 抓取节拍点，Agent 现场编写 Remotion/Three.js 着色器，实时输出带有动态排版和分镜的 MV。\n  3. *一个艺术/游戏/叙事方向*：**自动化游戏精彩集锦导演**。把 Minecraft 或游戏日志（如击杀、建造、探索事件）转成剧本 Spec，Agent 自动调用游戏回放摄像机并配合音乐节拍剪出史诗级预告片。\n- **对我项目的启发**：艺术/设计工具不必做庞大的 GUI，把设计法则写成 Agent Skills（如同设计模式手册），让 Agent 操作代码画布，是人机协作最爽快的方式。\n- **今天是否值得深入研究**：是\n- **建议行动**：做demo（克隆仓库，跑通一个 Remotion 镜头配方）。\n\n---\n\n## 3. karpathy / autoresearch\n- **来源**：GitHub Trending Python\n- **链接**：https://github.com/karpathy/autoresearch\n- **一句话解释**：Karpathy 开源的自运行 Agent，在单张 GPU 上全自动开展小模型训练、实验调优与科研迭代。\n- **它为什么重要**：它把科研从“人肉看 TensorBoard”变成了完全无人值守的闭环。Agent 既是假设提出者，也是代码编写者，还是实验评估者。这种极小闭环架构是所有“自进化生成系统”的模板。\n- **技术趋势标签**：Autonomous Agent / 自我迭代 / 自动化实验\n- **可复用模式**：`提出假说 -> 注入代码变更 -> 执行单次小规模 Run -> 指标解析（Parse Metric） -> 决定保留或回滚 -> 重复`。\n- **疯狂发明家灵感**：\n  1. *一个小实验*：让一个本地脚本驱动 Claude 自动调节一个 Processing/P5.js 生成式艺术算法的数学参数，目标是最大化“图像信息熵与色彩对比度评分”，跑 10 轮看它自己演化出什么画作。\n  2. *一个中型项目*：**自动关卡平衡 Agent**。在自制小游戏里，Agent 自行修改关卡地形 Spec 并让 Bot 去玩，根据通关时间和操作复杂度自动调优难度曲线，输出“刚刚好有趣”的游戏地图。\n  3. *一个艺术/游戏/叙事方向*：**无人值守世界观繁衍机**。Agent 自动推进一个虚拟部落的文明规则，每轮模拟资源消耗与战争，如果文明灭亡则回滚规则并记录一段“失落的历史神话”，全自动演化出一本千年编年史。\n- **对我项目的启发**：Agent 不应只做单次问答工具，必须给予它“运行环境”和“反馈闭环”，让它有自我否定、回滚代码的能力。\n- **今天是否值得深入研究**：是\n- **建议行动**：试用（读其核心实验调度 loop 的几百行代码）。\n\n---\n\n## 4. Show HN: D20 Bench (LLM 作为 TRPG Game Master 的代码化评测)\n- **来源**：Hacker News\n- **链接**：https://d20bench.com\n- **一句话解释**：第一个用确定性代码而非人工主观来评分 LLM 担任 D&D 5E 地下城主能力的评测基准。\n- **它为什么重要**：过去游戏叙事 LLM 最大的痛点是“幻觉和无法严格遵守机制”（比如凭空让玩家瞬移、无视掷骰结果）。D20 Bench 证明了：**叙事系统必须被规则引擎检验**。游戏机制是不可妥协的硬约束，LLM 负责表演，代码负责裁判。\n- **技术趋势标签**：Game Systems / TRPG / LLM Evaluation / 规则驱动叙事\n- **可复用模式**：`叙事自由度（LLM 输出描述） + 状态机拦截（代码解析行动与资源消耗） + 自动合规检查`。\n- **疯狂发明家灵感**：\n  1. *一个小实验*：写一个微型脚本，拦截 LLM 的文本输出，用正则提取所有“角色动作”，扔进一个简易的状态机，只要非法（如行动力不足）立刻打回重写。\n  2. *一个中型项目*：**Spec-Driven TRPG 引擎**。把 D&D 规则完全写成 TypeScript 接口，LLM 只准输出格式化的 JSON Action，前端根据 Action 驱动 2D 棋盘走子和战斗结算，文本渲染只用于“气氛烘托”。\n  3. *一个艺术/游戏/叙事方向*：**叙事漏洞逃生游戏**。玩家扮演一个发现世界逻辑漏洞的角色，通过故意触发规则悖论来“破防”由 LLM 扮演的独裁守则神明。\n- **对我项目的启发**：做游戏与 AI 结合时，永远不要依赖 LLM 自带的数学和规则记忆；把游戏规则写成硬编码系统，让 LLM 成为规则系统与自然语言之间的 Adapter。\n- **今天是否值得深入研究**：否（理念极佳，看一眼架构思想即可，无需花时间跑它的基准代码）\n- **建议行动**：收藏（作为游戏系统设计的理论参考）。\n\n---\n\n## 5. AgriciDaniel / claude-obsidian\n- **来源**：GitHub Trending Python\n- **链接**：https://github.com/AgriciDaniel/claude-obsidian\n- **一句话解释**：基于 Karpathy 的 LLM-Wiki 模式，用 Claude Code 自动整理、交叉链接纯 Markdown 文件的自组织知识图谱。\n- **它为什么重要**：抛弃了复杂的向量数据库和黑盒 RAG，回归“最纯粹的纯文本互联”。它将知识库当成一个不断生长的 Wiki 代码库，Agent 充当维基百科管理员，进行跨文件引用、概念去重与自组织。\n- **技术趋势标签**：PKM / Karpathy LLM-Wiki / Markdown Graph / 自动化工作流\n- **可复用模式**：`原子文件（Markdown） -> Agent 扫描上下文图谱 -> 建立双向链接 -> 自动生成索引汇总页`。\n- **疯狂发明家灵感**：\n  1. *一个小实验*：用命令行让 Claude 扫描你过去一周随手记的 10 个灵感 txt，自动建立相互之间的 `[[wikilink]]` 并生成一个 `Index.md`。\n  2. *一个中型项目*：**自生长的世界设定集（Lore Graph）**。构建一个奇幻世界设定库，你随手写一句“北境有一种吃月光的鹿”，Agent 自动在“生物”、“气候”、“北境经济”等多个 markdown 文件中更新连带影响。\n  3. *一个艺术/游戏/叙事方向*：**网状交互小说生成器**。利用双向链接让 Agent 将一段非线性故事切片成 50 个互联的 Markdown 节点，导出为一个无需后端的静态交互式网页小说。\n- **对我项目的启发**：不要被重型 Agent 框架绑架，最简单的纯文本系统（Plain Text + Git）往往是构建长期外部记忆和世界观最稳健的载体。\n- **今天是否值得深入研究**：是\n- **建议行动**：试用。\n\n---\n\n## 今日模式总结\n\n1. **神经-符号解耦（Neural-Symbolic Split）**：\n   从物理引擎构建（DrawSolve）到 DND 裁判（D20 Bench），一致的趋势是：**LLM 负责符号化、语义转化与接口生成，确定性代码（求解器/规则引擎）负责逻辑运算与真实性兜底**。\n2. **代码即创意规范（Spec-Driven Creative Coding）**：\n   视频（Video-Shotcraft）和艺术创作不再靠不可控的黑盒 Prompt，而是把美学资产模块化为代码积木（Remotion 组件/TSX），让 Agent 在代码层面排版与调度。\n3. **闭环自治探索（Autonomous Loop）**：\n   如 Autoresearch 所示，让 Agent 自行生成变异、运行实验、解析结果、回滚或保留，构建无人值守的自我迭代机器。\n\n---\n\n## 今日可做小实验\n\n### 项目名：Text-to-Physics-Balance（文字力学天平）\n- **目标**：验证“神经-符号解耦”：用语言描述一个机关，LLM 输出 Matter.js 物理配置 Spec，并在浏览器中跑出确定性平衡动画。\n- **输入**：自然语言，例如：“一个支点在中间的杠杆，左边放一个大质量方块，右边需要放三个小球才能保持水平”。\n- **输出**：一个自动生成的 HTML 单文件，内嵌 Matter.js 物理引擎，实时渲染物理世界的掉落与天平摆动。\n- **技术栈**：Claude API / Claude Code + Matter.js（2D物理引擎） + 单文件 HTML/JS。\n- **第一步怎么做**：\n  打开终端或 Claude Code，输入以下 Prompt：\n  > “写一个单文件 HTML，引入 Matter.js。要求定义一个统一的 JSON Spec 格式来描述刚体（坐标、形状、质量、约束铰链）。然后编写一个函数 `renderScene(spec)`。根据这个规范，请为我构建场景：‘一个居中的跷跷板，左侧掉落 10kg 方块，右侧吊着 2 个小球’。直接给出完整 HTML 代码并在浏览器中打开预览。”",
+  "gemini_success": true,
+  "telegram_sent": false,
+  "telegram_status": "failed",
+  "telegram_reason": "401 Client Error: Unauthorized for url: https://api.telegram.org/bot8650722899:AAHUD-aqNDB7NwiPiGq3R22MVp77Cr_5GEQ/sendMessage"
+}
