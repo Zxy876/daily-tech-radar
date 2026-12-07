@@ -1,0 +1,244 @@
+[
+  {
+    "title": "cheaper-inference / OmniRoute",
+    "url": "https://github.com/cheaper-inference/OmniRoute",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "~11.7B free tokens a month. 412 providers, 59 with free access. 278 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot. [221 stars today]",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "Claude",
+      "Copilot",
+      "open source",
+      "inference"
+    ]
+  },
+  {
+    "title": "unslothai / unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. [476 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "diffusion"
+    ]
+  },
+  {
+    "title": "ethanplusai / sellbird",
+    "url": "https://github.com/ethanplusai/sellbird",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies. [242 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "Claude",
+      "GPT"
+    ]
+  },
+  {
+    "title": "PurpleDoubleD / locally-uncensored",
+    "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. [81 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "open source"
+    ]
+  },
+  {
+    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "url": "https://twitter.com/game00dev/status/2129709935953076495",
+    "source": "Hacker News",
+    "published_at": "Sun, 06 Dec 2026 22:53:09 +0000",
+    "description": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 92 # Comments: 26",
+    "score": 4.0,
+    "keywords_matched": [
+      "Claude",
+      "game"
+    ]
+  },
+  {
+    "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+    "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+    "source": "Hacker News",
+    "published_at": "Sun, 06 Dec 2026 22:32:45 +0000",
+    "description": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 76 # Comments: 28",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "prompt"
+    ]
+  },
+  {
+    "title": "Learnings from running an LLM honeypot network",
+    "url": "https://vectoral.com/blog/llm-honeypot-network",
+    "source": "Hacker News",
+    "published_at": "Sun, 06 Dec 2026 20:02:17 +0000",
+    "description": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 64 # Comments: 12",
+    "score": 4.0,
+    "keywords_matched": [
+      "LLM",
+      "vector"
+    ]
+  },
+  {
+    "title": "The bitter lesson for agent memory",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "source": "Hacker News Best",
+    "published_at": "Sun, 06 Dec 2026 00:06:28 +0000",
+    "description": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 554 # Comments: 174",
+    "score": 4.0,
+    "keywords_matched": [
+      "agent",
+      "memory"
+    ]
+  },
+  {
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "url": "https://mistral.ai/products/vibe/",
+    "source": "Hacker News Best",
+    "published_at": "Sat, 05 Dec 2026 15:38:36 +0000",
+    "description": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 481 # Comments: 161",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "ashishpatel26 / 500-AI-Agents-Projects",
+    "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more. [77 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "karpathy / autoresearch",
+    "url": "https://github.com/karpathy/autoresearch",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "AI agents running research on single-GPU nanochat training automatically [139 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "nickrunning / wechat-selkies",
+    "url": "https://github.com/nickrunning/wechat-selkies",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "基于Selkies的Linux网页版微信/QQ，支持AI Agent Skills操作微信，支持本地中文输入法，支持AMD64和ARM64。 [33 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "Infisical / infisical",
+    "url": "https://github.com/Infisical/infisical",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. [702 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "CodebuffAI / freebuff",
+    "url": "https://github.com/CodebuffAI/freebuff",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "The free coding agent [42 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "krillinai / OpenCreator",
+    "url": "https://github.com/krillinai/OpenCreator",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc. [97 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "Niko1221 / Strata",
+    "url": "https://github.com/Niko1221/Strata",
+    "source": "GitHub Trending",
+    "published_at": null,
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. [1,170 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "inference"
+    ]
+  },
+  {
+    "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+    "url": "https://github.com/matu6968/open-mt7601u-fw",
+    "source": "Hacker News",
+    "published_at": "Sun, 06 Dec 2026 21:33:36 +0000",
+    "description": "Article URL: https://github.com/matu6968/open-mt7601u-fw Comments URL: https://news.ycombinator.com/item?id=50788025 Points: 74 # Comments: 14",
+    "score": 2.0,
+    "keywords_matched": [
+      "open source"
+    ]
+  },
+  {
+    "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+    "url": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
+    "source": "Hacker News",
+    "published_at": "Sun, 06 Dec 2026 21:29:40 +0000",
+    "description": "Article URL: http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html Comments URL: https://news.ycombinator.com/item?id=50787980 Points: 19 # Comments: 4",
+    "score": 2.0,
+    "keywords_matched": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+    "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+    "source": "Hacker News",
+    "published_at": "Sun, 06 Dec 2026 21:26:22 +0000",
+    "description": "Article URL: https://ashutoshai.com/showcase/guides/local-family-medical-companion Comments URL: https://news.ycombinator.com/item?id=50787943 Points: 59 # Comments: 24",
+    "score": 2.0,
+    "keywords_matched": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Making open-source models reliable research assistants for mathematicians",
+    "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+    "source": "Hacker News",
+    "published_at": "Sun, 06 Dec 2026 16:04:41 +0000",
+    "description": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 761 # Comments: 282",
+    "score": 2.0,
+    "keywords_matched": [
+      "AI"
+    ]
+  }
+]
