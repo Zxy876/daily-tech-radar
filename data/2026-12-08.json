@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-08",
+  "candidates": [
+    {
+      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+      "url": "https://arxiv.org/abs/2612.06351",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.06351v1 Announce Type: new \nAbstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect, even when source and target populations differ in their covariates and causal mechanisms. Large language models (LLMs) can interpret text and perform mathematical reasoning, but those abilities alon",
+      "score": 16.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "language model",
+        "RAG",
+        "inference",
+        "reasoning",
+        "narrative"
+      ]
+    },
+    {
+      "title": "ruvnet / ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated [135 stars today]",
+      "score": 16.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "Claude",
+        "workflow",
+        "autonomous",
+        "RAG",
+        "vector",
+        "memory"
+      ]
+    },
+    {
+      "title": "Laal: An Architecture for Causally-Grounded Generative Agent Simulation",
+      "url": "https://arxiv.org/abs/2612.06607",
+      "source": "arXiv cs.LG",
+      "published_at": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.06607v1 Announce Type: new \nAbstract: We introduce Laal, an architecture that couples validated system dynamics (SD) models with large language model (LLM) generative agents through a bidirectional interface. Laal is the implementation of an LLM-SD hybrid architecture in which SD model state constrains what agents perceive and which actions are feasible, while aggregated agent behavior drives SD flows, with information exchanged in both directions at every simulation time step. The ar",
+      "score": 12.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "simulation",
+        "language model",
+        "generative"
+      ]
+    },
+    {
+      "title": "yamadashy / repomix",
+      "url": "https://github.com/yamadashy/repomix",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more. [55 stars today]",
+      "score": 12.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "Claude",
+        "Gemini",
+        "GPT",
+        "language model"
+      ]
+    },
+    {
+      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.06375",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.06375v1 Announce Type: new \nAbstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Relevant evidence may span temporally distant interactions, yet existing methods often decouple associative memory organization from fine-grained evidence retrieval and therefore miss related information. Inspired by hippocampus-neocortex interactions in human memory, we propose Nomi-Mem, a sparse-dens",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "memory",
+        "retrieval"
+      ]
+    },
+    {
+      "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
+      "url": "https://arxiv.org/abs/2612.06387",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.06387v1 Announce Type: new \nAbstract: Large language models (LLMs) are used in a growing number of applications and systems, and they increasingly work on their own as agents rather than as assistants that a person checks at each step. As their use expands into more domains, task misalignment can affect a growing range of critical systems, decisions, and actions. Meta-prompting methods improve alignment and performance by optimizing a target instruction set, the prompt or agent skill ",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "language model",
+        "prompt"
+      ]
+    },
+    {
+      "title": "Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology",
+      "url": "https://arxiv.org/abs/2612.06564",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.06564v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly evaluated as clinical reasoners, but studies comparing them with Bayesian decision models and domain-specific foundation models are lacking. We propose BRYCE, a small Bayesian network that integrates multimodal clinical modalities through modality-specific foundation models. We compare BRYCE with MedGemma in an agentic setup, where they are evaluated on two costly decisions in oncology: adjuvant pembro",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "language model",
+        "multimodal"
+      ]
+    },
+    {
+      "title": "Mitigating the Fairness Steering Tax by Complementing Prompting with Adaptive Activation Steering",
+      "url": "https://arxiv.org/abs/2612.06759",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.06759v1 Announce Type: new \nAbstract: Prompt-based and representation-based steering offer effective means of controlling large language model (LLM) behavior at inference time, yet their complementary use remains relatively underexplored. We investigate this integration in the context of fairness intervention, where prompting can introduce a fairness steering tax: intervention-induced over-correction that degrades model utility at inference time. To this end, we propose PRISM (Probe-a",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model",
+        "inference",
+        "prompt"
+      ]
+    },
+    {
+      "title": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.06827",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.06827v1 Announce Type: new \nAbstract: Large language model agents rely on external memory to sustain tasks across interactions. Changing a source record, however, may leave information in summaries, plans, or task outputs, creating a tension between memory control and task continuity. We present an experimental framework and a 600-scenario benchmark covering three history types and four operations: deletion, invalidation, supersession, and isolation. It includes 1,900 normal tasks and",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "language model",
+        "memory"
+      ]
+    },
+    {
+      "title": "Reasoning on Demand for Production Multi-Agent Assistants",
+      "url": "https://arxiv.org/abs/2612.06883",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.06883v1 Announce Type: new \nAbstract: A multi-agent assistant must repeatedly decide which agent acts next. Continuous reasoning (ReAct) makes this decision with an LLM at every step, which is flexible but costly; upfront planning makes it once, which is cheap but commits to a plan before the runtime is observed. We study this trade-off in a deployed assistant for programmatic advertising, whose specialist agents retrieve campaign data, answer from documentation, and propose changes t",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "reasoning",
+        "planning"
+      ]
+    },
+    {
+      "title": "PTT-Lab: A Platform for Multi-Granularity Personalized Turing Tests",
+      "url": "https://arxiv.org/abs/2612.06886",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.06886v1 Announce Type: new \nAbstract: As large language models (LLMs) increasingly serve as personalized assistants and agents, their ability to faithfully simulate specific individuals becomes an important yet difficult-to-evaluate capability. We introduce the Personalized Turing Test (PTT), a human-centered evaluation mechanism for assessing individual social simulation, in which authentic materials and AI-generated simulations of a named individual are distinguished through blinded",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "simulation",
+        "language model"
+      ]
+    },
+    {
+      "title": "cheaper-inference / OmniRoute",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot. [232 stars today]",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "Claude",
+        "Copilot",
+        "open source",
+        "inference"
+      ]
+    },
+    {
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "url": "https://arxiv.org/abs/2612.06334",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.06334v1 Announce Type: new \nAbstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex and failures can arise from prompts, tools, routing logic, workflow structure, or code. We introduce Structured Workflow Optimization (SWO), an evaluation-driven framework for itera",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "workflow",
+        "prompt"
+      ]
+    },
+    {
+      "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+      "url": "https://arxiv.org/abs/2612.06384",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.06384v1 Announce Type: new \nAbstract: Large language models (LLMs) are widely used as judges, yet controlling their error rates in online settings remains challenging. Existing selective judging methods offer statistical error guarantees but typically require pre-deployment calibration data, which may be unavailable in online scenarios, whereas JEV-based cascading leverages informative native confidence scores to reduce reliance on such data but lacks explicit error control. To addres",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model",
+        "RAG"
+      ]
+    },
+    {
+      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+      "url": "https://arxiv.org/abs/2612.06385",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.06385v1 Announce Type: new \nAbstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising decision rules in LLM agents. It acquires outcomes where admissible edits disagree and saves their consensus with the original policy as a fallback. We characterize what diagnostic queries can identify and bound accuracy ",
+      "score": 8.0,
+      "keywords_matched": [
+        "agent",
+        "LLM",
+        "workflow",
+        "language model"
+      ]
+    },
+    {
+      "title": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
+      "url": "https://arxiv.org/abs/2612.06726",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.06726v1 Announce Type: new \nAbstract: Single demonstrations show that an LLM agent can repair a language model by editing its weights, but not how often this works or how far a result can be trusted. We introduce AWE-bench, a benchmark in which an editor LLM edits Qwen3.5-0.8B through a sandboxed Python kernel and a forward-pass tool, without gradients. A run succeeds only if its edit closes at least three quarters of the gap to a reference edit, passes the task's preservation gates, ",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "language model"
+      ]
+    },
+    {
+      "title": "Unified Continuous Diffusion for Multimodal Modeling",
+      "url": "https://arxiv.org/abs/2612.06732",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.06732v1 Announce Type: new \nAbstract: Recent unified multimodal models (UMMs) unify the modalities but not how they are generated: they model language with autoregressive next-token prediction and vision with continuous diffusion, two distinct objectives that can compete during joint training. Advances in continuous diffusion language models have recently made it practical to generate text much like images, by denoising continuous text latents in parallel. We study \\textbf{Unified Con",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "diffusion",
+        "language model",
+        "multimodal"
+      ]
+    },
+    {
+      "title": "Robots in the City: Persona-Based Perceptions of Street Safety with Robots across Place, Time, and Function",
+      "url": "https://arxiv.org/abs/2611.05954",
+      "source": "arXiv cs.HC",
+      "published_at": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2611.05954v2 Announce Type: replace \nAbstract: Pedestrians increasingly encounter robots in urban public spaces without interacting with them, but how robots change the perceived safety of a street remains unclear. We examine how robot presence and type affect perceived safety across urban contexts. We generate 18 images of Seoul streets that vary in time of day, road class, and robot condition (no robot, a delivery robot, or a humanoid). Two multimodal large language models (MLLMs), Qwen3",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model",
+        "multimodal"
+      ]
+    },
+    {
+      "title": "Scaling Parallel Spiking Language Models on WikiText-2: Benchmarking StateLeaky and Two Higher-Order Extensions",
+      "url": "https://arxiv.org/abs/2612.06446",
+      "source": "arXiv cs.LG",
+      "published_at": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.06446v1 Announce Type: new \nAbstract: Spiking neural networks (SNNs) promise sparse, event-driven computation, but training them on language has been limited by sequential backpropagation through time. StateLeaky, a reset-free leaky integrate-and-fire layer that trains as a parallel convolution, removes this bottleneck. We benchmark it on WikiText-2 against parameter-matched Transformer and GRU baselines, and we add two parallelizable extensions: ComplexStateLeaky, which uses oscillat",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "transformer",
+        "neural",
+        "language model"
+      ]
+    },
+    {
+      "title": "Bridging the Training-Inference Gap in Steady-State Solar Wind Neural Surrogates",
+      "url": "https://arxiv.org/abs/2612.06461",
+      "source": "arXiv cs.LG",
+      "published_at": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.06461v1 Announce Type: new \nAbstract: Machine learning surrogates offer a computationally efficient alternative to physics-based solar wind simulations. However, autoregressive models can accumulate errors because their predictions become inputs to subsequent steps. In this work, we investigate push-forward training for an autoregressive Spherical Fourier Neural Operator (SFNO) that propagates steady-state solar wind radial velocity from $30\\,R_{\\odot}$ to $\\approx 1$ AU. Unlike teach",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "simulation",
+        "neural",
+        "inference"
+      ]
+    }
+  ],
+  "raw_markdown": "# 疯狂发明家技术雷达 - 2026-12-08\n\n> ⚠️ AI 分析失败：HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)\n\n## 今日候选内容（原始抓取，未经 AI 分析）\n\n### TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.06351\n- 摘要：arXiv:2612.06351v1 Announce Type: new \nAbstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in i\n- 关键词：AI, agent, LLM, language model, RAG, inference, reasoning, narrative\n\n### ruvnet / ruflo\n- 来源：GitHub Trending TypeScript\n- 链接：https://github.com/ruvnet/ruflo\n- 摘要：🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Co\n- 关键词：AI, agent, Claude, workflow, autonomous, RAG, vector, memory\n\n### Laal: An Architecture for Causally-Grounded Generative Agent Simulation\n- 来源：arXiv cs.LG\n- 链接：https://arxiv.org/abs/2612.06607\n- 摘要：arXiv:2612.06607v1 Announce Type: new \nAbstract: We introduce Laal, an architecture that couples validated system dynamics (SD) models with large language model (LLM) generative agents through a bidirectional interface. Laal is the implementation of \n- 关键词：AI, agent, LLM, simulation, language model, generative\n\n### yamadashy / repomix\n- 来源：GitHub Trending TypeScript\n- 链接：https://github.com/yamadashy/repomix\n- 摘要：📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemm\n- 关键词：AI, LLM, Claude, Gemini, GPT, language model\n\n### Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.06375\n- 摘要：arXiv:2612.06375v1 Announce Type: new \nAbstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Relevant evidence may span temporally distant interac\n- 关键词：AI, agent, LLM, memory, retrieval\n\n### Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.06387\n- 摘要：arXiv:2612.06387v1 Announce Type: new \nAbstract: Large language models (LLMs) are used in a growing number of applications and systems, and they increasingly work on their own as agents rather than as assistants that a person checks at each step. As \n- 关键词：AI, agent, LLM, language model, prompt\n\n### Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.06564\n- 摘要：arXiv:2612.06564v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly evaluated as clinical reasoners, but studies comparing them with Bayesian decision models and domain-specific foundation models are lacking. We propose BRY\n- 关键词：AI, agent, LLM, language model, multimodal\n\n### Mitigating the Fairness Steering Tax by Complementing Prompting with Adaptive Activation Steering\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.06759\n- 摘要：arXiv:2612.06759v1 Announce Type: new \nAbstract: Prompt-based and representation-based steering offer effective means of controlling large language model (LLM) behavior at inference time, yet their complementary use remains relatively underexplored. \n- 关键词：AI, LLM, language model, inference, prompt\n\n### Beyond Source Records: Benchmarking Memory Control in LLM Agents\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.06827\n- 摘要：arXiv:2612.06827v1 Announce Type: new \nAbstract: Large language model agents rely on external memory to sustain tasks across interactions. Changing a source record, however, may leave information in summaries, plans, or task outputs, creating a tensi\n- 关键词：AI, agent, LLM, language model, memory\n\n### Reasoning on Demand for Production Multi-Agent Assistants\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.06883\n- 摘要：arXiv:2612.06883v1 Announce Type: new \nAbstract: A multi-agent assistant must repeatedly decide which agent acts next. Continuous reasoning (ReAct) makes this decision with an LLM at every step, which is flexible but costly; upfront planning makes it\n- 关键词：AI, agent, LLM, reasoning, planning\n\n### PTT-Lab: A Platform for Multi-Granularity Personalized Turing Tests\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.06886\n- 摘要：arXiv:2612.06886v1 Announce Type: new \nAbstract: As large language models (LLMs) increasingly serve as personalized assistants and agents, their ability to faithfully simulate specific individuals becomes an important yet difficult-to-evaluate capabi\n- 关键词：AI, agent, LLM, simulation, language model\n\n### cheaper-inference / OmniRoute\n- 来源：GitHub Trending TypeScript\n- 链接：https://github.com/cheaper-inference/OmniRoute\n- 摘要：~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Code\n- 关键词：AI, Claude, Copilot, open source, inference\n\n### SWO: Structured Workflow Optimization for Self-Improving AI Agents\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.06334\n- 摘要：arXiv:2612.06334v1 Announce Type: new \nAbstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. Thi\n- 关键词：AI, agent, workflow, prompt\n\n### From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.06384\n- 摘要：arXiv:2612.06384v1 Announce Type: new \nAbstract: Large language models (LLMs) are widely used as judges, yet controlling their error rates in online settings remains challenging. Existing selective judging methods offer statistical error guarantees b\n- 关键词：AI, LLM, language model, RAG\n\n### HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.06385\n- 摘要：arXiv:2612.06385v1 Announce Type: new \nAbstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHI\n- 关键词：agent, LLM, workflow, language model\n\n---\n\n> 请配置 `GEMINI_API_KEY` 后重新运行以获取完整分析。",
+  "gemini_success": false,
+  "telegram_sent": false,
+  "telegram_status": "failed",
+  "telegram_reason": "401 Client Error: Unauthorized for url: https://api.telegram.org/bot8650722899:AAHUD-aqNDB7NwiPiGq3R22MVp77Cr_5GEQ/sendMessage"
+}
