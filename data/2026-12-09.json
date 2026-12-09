@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-09",
+  "candidates": [
+    {
+      "title": "ruvnet / ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated [129 stars today]",
+      "score": 16.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "Claude",
+        "workflow",
+        "autonomous",
+        "RAG",
+        "vector",
+        "memory"
+      ]
+    },
+    {
+      "title": "yamadashy / repomix",
+      "url": "https://github.com/yamadashy/repomix",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more. [31 stars today]",
+      "score": 12.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "Claude",
+        "Gemini",
+        "GPT",
+        "language model"
+      ]
+    },
+    {
+      "title": "sickn33 / agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. [136 stars today]",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "Claude",
+        "Gemini"
+      ]
+    },
+    {
+      "title": "Copilot Fusion",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source": "Hacker News",
+      "published_at": "Tue, 08 Dec 2026 17:50:55 +0000",
+      "description": "Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/ Comments URL: https://news.ycombinator.com/item?id=50811663 Points: 151 # Comments: 95",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "Copilot"
+      ]
+    },
+    {
+      "title": "unslothai / unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. [465 stars today]",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "diffusion"
+      ]
+    },
+    {
+      "title": "vllm-project / vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs [100 stars today]",
+      "score": 6.0,
+      "keywords_matched": [
+        "LLM",
+        "inference",
+        "memory"
+      ]
+    },
+    {
+      "title": "jackwener / OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives. [575 stars today]",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "Claude"
+      ]
+    },
+    {
+      "title": "langbot-app / LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow [282 stars today]",
+      "score": 5.0,
+      "keywords_matched": [
+        "agent",
+        "Claude",
+        "Gemini",
+        "GPT"
+      ]
+    },
+    {
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "Hacker News",
+      "published_at": "Tue, 08 Dec 2026 17:03:55 +0000",
+      "description": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Comments URL: https://news.ycombinator.com/item?id=50810966 Points: 813 # Comments: 399",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "Gemini"
+      ]
+    },
+    {
+      "title": "Ask HN: I'm burned out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "source": "Hacker News",
+      "published_at": "Tue, 08 Dec 2026 14:25:02 +0000",
+      "description": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career. It feels that I can't keep up. There is too much to do, too much changing, too many ideas that I want to explore and work out. Attention feels so incredibly dispersed, and at the same time, it feels that my ability to creat",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "ZhuLinsen / daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs. [249 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "LLM"
+      ]
+    },
+    {
+      "title": "expo / skills",
+      "url": "https://github.com/expo/skills",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "A collection of AI agent skills for working with Expo projects and Expo Application Services [11 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "Panniantong / Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. [748 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "nrwl / nx",
+      "url": "https://github.com/nrwl/nx",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "The Monorepo Platform that amplifies both developers and AI agents. Nx optimizes your builds, scales your CI, and fixes failed PRs automatically. Ship in half the time. [10 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "vercel / ai",
+      "url": "https://github.com/vercel/ai",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents [15 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "Infisical / infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. [418 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "source": "Hacker News",
+      "published_at": "Tue, 08 Dec 2026 20:39:37 +0000",
+      "description": "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/ Comments URL: https://news.ycombinator.com/item?id=50814250 Points: 52 # Comments: 15",
+      "score": 2.0,
+      "keywords_matched": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "source": "Hacker News",
+      "published_at": "Tue, 08 Dec 2026 17:19:39 +0000",
+      "description": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis Comments URL: https://news.ycombinator.com/item?id=50811208 Points: 108 # Comments: 59",
+      "score": 2.0,
+      "keywords_matched": [
+        "Claude"
+      ]
+    },
+    {
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "source": "Hacker News",
+      "published_at": "Tue, 08 Dec 2026 17:00:16 +0000",
+      "description": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 288 # Comments: 109",
+      "score": 2.0,
+      "keywords_matched": [
+        "AI"
+      ]
+    },
+    {
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "source": "Hacker News",
+      "published_at": "Tue, 08 Dec 2026 14:48:53 +0000",
+      "description": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 636 # Comments: 469",
+      "score": 2.0,
+      "keywords_matched": [
+        "Claude"
+      ]
+    }
+  ],
+  "raw_markdown": "# 疯狂发明家技术雷达 - 2026-12-09\n\n> ⚠️ AI 分析失败：HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)\n\n## 今日候选内容（原始抓取，未经 AI 分析）\n\n### ruvnet / ruflo\n- 来源：GitHub Trending TypeScript\n- 链接：https://github.com/ruvnet/ruflo\n- 摘要：🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Co\n- 关键词：AI, agent, Claude, workflow, autonomous, RAG, vector, memory\n\n### yamadashy / repomix\n- 来源：GitHub Trending TypeScript\n- 链接：https://github.com/yamadashy/repomix\n- 摘要：📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemm\n- 关键词：AI, LLM, Claude, Gemini, GPT, language model\n\n### sickn33 / agentic-awesome-skills\n- 来源：GitHub Trending Python\n- 链接：https://github.com/sickn33/agentic-awesome-skills\n- 摘要：3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. [136 stars today]\n- 关键词：AI, agent, Claude, Gemini\n\n### Copilot Fusion\n- 来源：Hacker News\n- 链接：https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/\n- 摘要：Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/ Comments URL: https://news.ycombinator.com/item?id=50811663 Points: 151 # Comments: 95\n- 关键词：AI, agent, Copilot\n\n### unslothai / unsloth\n- 来源：GitHub Trending Python\n- 链接：https://github.com/unslothai/unsloth\n- 摘要：Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. [465 stars today]\n- 关键词：AI, LLM, diffusion\n\n### vllm-project / vllm\n- 来源：GitHub Trending Python\n- 链接：https://github.com/vllm-project/vllm\n- 摘要：A high-throughput and memory-efficient inference and serving engine for LLMs [100 stars today]\n- 关键词：LLM, inference, memory\n\n### jackwener / OpenCLI\n- 来源：GitHub Trending\n- 链接：https://github.com/jackwener/OpenCLI\n- 摘要：Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives. [575 stars today]\n- 关键词：AI, agent, Claude\n\n### langbot-app / LangBot\n- 来源：GitHub Trending Python\n- 链接：https://github.com/langbot-app/LangBot\n- 摘要：Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langf\n- 关键词：agent, Claude, Gemini, GPT\n\n### Nano Banana 3\n- 来源：Hacker News\n- 链接：https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\n- 摘要：Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Comments URL: https://news.ycombinator.com/item?id=50810966 Points: 813 # Comments: 399\n- 关键词：AI, Gemini\n\n### Ask HN: I'm burned out\n- 来源：Hacker News\n- 链接：https://news.ycombinator.com/item?id=50808749\n- 摘要：I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burn\n- 关键词：AI, agent\n\n### ZhuLinsen / daily_stock_analysis\n- 来源：GitHub Trending Python\n- 链接：https://github.com/ZhuLinsen/daily_stock_analysis\n- 摘要：LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs. [249 stars today]\n- 关键词：AI, LLM\n\n### expo / skills\n- 来源：GitHub Trending Python\n- 链接：https://github.com/expo/skills\n- 摘要：A collection of AI agent skills for working with Expo projects and Expo Application Services [11 stars today]\n- 关键词：AI, agent\n\n### Panniantong / Agent-Reach\n- 来源：GitHub Trending Python\n- 链接：https://github.com/Panniantong/Agent-Reach\n- 摘要：Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. [748 stars today]\n- 关键词：AI, agent\n\n### nrwl / nx\n- 来源：GitHub Trending TypeScript\n- 链接：https://github.com/nrwl/nx\n- 摘要：The Monorepo Platform that amplifies both developers and AI agents. Nx optimizes your builds, scales your CI, and fixes failed PRs automatically. Ship in half the time. [10 stars today]\n- 关键词：AI, agent\n\n### vercel / ai\n- 来源：GitHub Trending TypeScript\n- 链接：https://github.com/vercel/ai\n- 摘要：The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents [15 stars today]\n- 关键词：AI, agent\n\n---\n\n> 请配置 `GEMINI_API_KEY` 后重新运行以获取完整分析。",
+  "gemini_success": false,
+  "telegram_sent": false,
+  "telegram_status": "failed",
+  "telegram_reason": "401 Client Error: Unauthorized for url: https://api.telegram.org/bot8650722899:AAHUD-aqNDB7NwiPiGq3R22MVp77Cr_5GEQ/sendMessage"
+}
