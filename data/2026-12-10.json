@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-10",
+  "candidates": [
+    {
+      "title": "ruvnet / ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated [465 stars today]",
+      "score": 16.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "Claude",
+        "workflow",
+        "autonomous",
+        "RAG",
+        "vector",
+        "memory"
+      ]
+    },
+    {
+      "title": "LibreChat-AI / LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone. [49 stars today]",
+      "score": 16.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "Claude",
+        "Gemini",
+        "multimodal",
+        "memory",
+        "self-hosted",
+        "local model"
+      ]
+    },
+    {
+      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "url": "https://arxiv.org/abs/2612.11826",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.11826v1 Announce Type: new \nAbstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic AI safety. In this working preprint, we report preliminary empirical results testing that assumption across 11 suites (3,829 test cases) of the Berkeley Function Calling Leaderboard (BFCL V4), compar",
+      "score": 14.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "workflow",
+        "language model",
+        "function calling",
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
+      "url": "https://arxiv.org/abs/2612.11742",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.11742v1 Announce Type: cross \nAbstract: Large Language Models (LLMs) deployed in real-world applications face prompts crafted to bypass their safety controls. Generative guardrails, such as LLM-based moderators and cloud moderation APIs, detect adversarial content but add hundreds of milliseconds per request and, in the cloud case, route user text to third parties. A compact sentence-embedding classifier avoids these costs, but where it succeeds and fails, and how many false alarms it",
+      "score": 12.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model",
+        "embedding",
+        "prompt",
+        "generative"
+      ]
+    },
+    {
+      "title": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
+      "url": "https://arxiv.org/abs/2612.11747",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.11747v1 Announce Type: cross \nAbstract: Selectively replacing individual language-model invocations with smaller models can reduce inference cost in LLM agents. Yet an agent call is not an independent request: its output can alter subsequent actions, state transitions, observations, and computation. Local model quality and invocation cost therefore provide only a partial view of a substitution, whose effects may propagate through the rest of the workflow. We present IMPACT, a workload",
+      "score": 10.0,
+      "keywords_matched": [
+        "agent",
+        "LLM",
+        "workflow",
+        "inference",
+        "local model"
+      ]
+    },
+    {
+      "title": "Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG",
+      "url": "https://arxiv.org/abs/2612.11788",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.11788v1 Announce Type: cross \nAbstract: Agentic retrieval-augmented generation (RAG) uses workflows to retrieve and process evidence. However, training RAG policies is computationally expensive, while handcrafting workflows requires repeated case review and validation. Reusing past workflows offers an alternative, but previously effective workflows may become counterproductive under new conditions. We investigate failure modes in RAG workflow reuse and identify three phenomena: Workfl",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "workflow",
+        "RAG",
+        "retrieval"
+      ]
+    },
+    {
+      "title": "Semantics-Aware Generative Latent Data Augmentation for Zero-shot Speech Emotion Recognition",
+      "url": "https://arxiv.org/abs/2602.02841",
+      "source": "arXiv cs.LG",
+      "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2602.02841v3 Announce Type: replace \nAbstract: Despite recent advances in speech foundation models (SFMs), speech emotion recognition (SER) still struggles in low-resource languages where labeled emotional speech is scarce. SFMs provide strong general-purpose representations, but downstream fine-tuning remains vulnerable to data scarcity. To address this, we propose a semantics-aware generative latent data augmentation (GeLDA) framework that leverages conditional diffusion models to synthe",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "diffusion",
+        "RAG",
+        "fine-tuning",
+        "generative"
+      ]
+    },
+    {
+      "title": "Kintsugi: Learning Policies by Repairing Executable Knowledge Bases",
+      "url": "https://arxiv.org/abs/2605.09487",
+      "source": "arXiv cs.LG",
+      "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2605.09487v2 Announce Type: replace \nAbstract: Modern embodied agents achieve impressive performance, but their task knowledge is often stored in neural weights, latent state, or prompt-bound memory, making individual policy knowledge difficult to inspect, validate, recombine, and reuse. We introduce \\textbf{Kintsugi}, a white-box policy-learning framework that treats embodied policy improvement as verifier-gated construction of a typed executable Knowledge Base (KB). Kintsugi represents t",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "neural",
+        "prompt",
+        "memory"
+      ]
+    },
+    {
+      "title": "mksglu / context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. [114 stars today]",
+      "score": 10.0,
+      "keywords_matched": [
+        "agent",
+        "Claude",
+        "Gemini",
+        "Copilot",
+        "context window"
+      ]
+    },
+    {
+      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+      "url": "https://arxiv.org/abs/2612.11766",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.11766v1 Announce Type: new \nAbstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component information, severity, engineering knowledge, and operational risk. We propose a graph-grounded, physics-aware multimodal agentic framework that combines three evidence streams: structured visual claims from a fine-tuned YOLO model and a vision-language model ada",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "language model",
+        "multimodal"
+      ]
+    },
+    {
+      "title": "Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents",
+      "url": "https://arxiv.org/abs/2612.11767",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.11767v1 Announce Type: cross \nAbstract: Testing the replies of tool-using LLM agents is not enough. An agent may say it refused a request yet still send the email, or report success while leaving a ledger only partly updated. We present the Agentic AI Test Checklist, an open (CC BY 4.0) catalogue of 110 test designs for agent actions, in seven classes (terminal state, dependency ordering, handover and authorisation, prompt injection from untrusted content, tool allowlists, state drift",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "prompt"
+      ]
+    },
+    {
+      "title": "A Large-Scale Characterization of Human-Driven Agentic Workloads",
+      "url": "https://arxiv.org/abs/2612.11778",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.11778v1 Announce Type: cross \nAbstract: Coding agents are becoming a rapidly growing source of LLM inference traffic, yet their workload characteristics remain poorly understood. Existing workload studies primarily focus on general LLM traffic, thus providing limited insight into the behavior of agentic workloads. In this work, we aim to bridge this gap by studying 3.7 months of production traffic from FreeInference, spanning 209B input tokens and 12K sessions across 13 agent harnesse",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "inference"
+      ]
+    },
+    {
+      "title": "Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents",
+      "url": "https://arxiv.org/abs/2612.11787",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.11787v1 Announce Type: cross \nAbstract: Self-driving laboratories are transforming chemistry and materials synthesis, yet mechanical testing, which tells whether a candidate material is worth pursuing, still waits for a person at the instrument: many commercial nanoindenters are operated mainly through closed graphical interfaces. Here we show that a team of AI agents can run such an instrument on its own, without any vendor programming interface, by driving its operator software thro",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "language model",
+        "autonomous"
+      ]
+    },
+    {
+      "title": "ECO: Evidence-Centric Optimization for Robust Reasoning under Joint Audio-Visual Corruption",
+      "url": "https://arxiv.org/abs/2612.11808",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.11808v1 Announce Type: cross \nAbstract: Audio-visual large language models remain vulnerable when audio and video are jointly corrupted. We find that these failures lie less in the model's reasoning than in the evidence it states. The model overlooks or distorts cues that remain observable and then reasons coherently from these flawed premises, and chain-of-thought (CoT) prompting even lowers its accuracy. We propose Evidence-Centric Optimization (ECO), a two-stage training framework ",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "language model",
+        "prompt",
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Reinforce-Ada: An Adaptive Sampling Framework under Non-linear RL Objectives",
+      "url": "https://arxiv.org/abs/2510.04996",
+      "source": "arXiv cs.LG",
+      "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2510.04996v4 Announce Type: replace \nAbstract: Reinforcement learning for large language model reasoning often suffers from signal collapse: under uniform small-group sampling, difficult prompts frequently produce uninformative all-fail or all-success groups, causing useful gradients to disappear. We show that this failure is largely a statistical artifact of undersampling rather than an inherent limitation of the model. This suggests that sampling budget should be allocated adaptively acr",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "language model",
+        "prompt",
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Not All Code Is Equal: A Data-Centric Study of Code Complexity and LLM Reasoning",
+      "url": "https://arxiv.org/abs/2601.21894",
+      "source": "arXiv cs.LG",
+      "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2601.21894v2 Announce Type: replace \nAbstract: Large Language Models (LLMs) increasingly exhibit strong reasoning abilities, often attributed to their capacity to generate chain-of-thought-style intermediate reasoning. Recent work suggests that exposure to code can further enhance these skills, but existing studies largely treat code as a generic training signal, leaving open the question of which properties of code actually contribute to improved reasoning. To address this gap, we study t",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model",
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Improving Reproducibility in Evaluation through Multi-Level Annotator Modeling",
+      "url": "https://arxiv.org/abs/2605.13801",
+      "source": "arXiv cs.LG",
+      "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2605.13801v3 Announce Type: replace \nAbstract: As generative AI models, such as large language models (LLMs), become more pervasive, ensuring their safety, robustness, and overall trustworthiness is paramount. However, AI is currently facing a reproducibility crisis driven by unreliable evaluations and unrepeatable experimental results. While human raters are often used to assess models for utility and safety, they introduce divergent biases and subjective opinions into their annotations. ",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model",
+        "generative"
+      ]
+    },
+    {
+      "title": "volcengine / OpenViking",
+      "url": "https://github.com/volcengine/OpenViking",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. [51 stars today]",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "RAG",
+        "memory"
+      ]
+    },
+    {
+      "title": "sickn33 / agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. [113 stars today]",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "Claude",
+        "Gemini"
+      ]
+    },
+    {
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "url": "https://arxiv.org/abs/2612.11759",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.11759v1 Announce Type: new \nAbstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, and standard evaluation paradigms struggle with the structural tension between optimizing empathy and maintaining factual accuracy, often leading to ungrounded medical advice, sycophantic compliance, o",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model"
+      ]
+    }
+  ],
+  "raw_markdown": "# 疯狂发明家技术雷达 - 2026-12-10\n\n这是今天为你从候选列表中筛选出的 **4 项高营养价值技术信号**。它们全部聚焦于**打破黑盒、把控智能体副作用、以及低成本高自由度的系统设计**，极度贴合艺术/CS 跨学科实践。\n\n---\n\n## 1. mksglu / context-mode\n- **来源：** GitHub Trending\n- **链接：** https://github.com/mksglu/context-mode\n- **一句话解释：** 一个本地插件，用 SQLite FTS5 本地检索将工具执行产生的海量控制台输出隔离在上下文窗口之外，实现 99% 的上下文体积压缩。\n- **它为什么重要：** 现在的 Coding Agent（如 Claude Code）最大的痛点是被庞大的 `ls -R`、编译日志或数据 dump 瞬间撑爆窗口导致“失忆”和费用暴增。它把“执行输出”转化为“外部索引数据库”，只给 Agent 返回检索句柄，是极其极客的解耦思路。\n- **技术趋势标签：** Context Offloading / 边缘索引 / Agent CLI 工具链\n- **可复用模式：** **External Context Sandboxing（上下文外部沙盒化）**：Agent 执行操作产生原始数据 $\\rightarrow$ 存入临时向量/全文索引 $\\rightarrow$ 只把摘要或关键词检索暴露给模型。\n- **疯狂发明家灵感：**\n  1. **一个小实验：** 用 Python 写一个 30 行的代理管道，把大语言模型终端的所有 `stdout` 自动存进 SQLite，当 LLM 需要详情时调用 `search_log(keyword)` 而不是直接打印。\n  2. **一个中型项目：** **“瘦身版”生成式创意编程环境**：Agent 在浏览器端实时编译 p5.js 或 Shader 时，将数百行报错与几何数据抽离，仅保留视觉特征描述与关键语法树，让小模型也能连续调试大型生成艺术作品。\n  3. **一个艺术/游戏/叙事方向：** **“无知之境”侦探游戏**：NPC 侦探不会“全知”读取案发现场所有数据，现场物品属性被保存在本地数据库中，NPC 必须主动消耗“侦探体力（Query Token）”去检索现场，玩家可通过污染数据库中的文字来误导 NPC 的推理链条。\n- **对我项目的启发：** 在做自动化代码生成或 Spec-driven 系统时，不要把长规格文档和运行日志一股脑塞给 LLM。将 Spec 当作可查询的 FTS/RAG 知识库，Agent 才能在极小 context 下稳定长期运行。\n- **今天是否值得深入研究：** 是\n- **建议行动：** 试用\n\n---\n\n## 2. Kintsugi: 修复可执行知识库的策略学习\n- **来源：** arXiv cs.LG\n- **链接：** https://arxiv.org/abs/2605.09487\n- **一句话解释：** 借鉴日本传统修补陶瓷的“金缮（Kintsugi）”哲学，不再将智能体知识藏在不可见的高维权重中，而是把行为定义为可执行的代码/规则符号，当 Agent 任务失败时，由模型定向“修补”这套规则。\n- **它为什么重要：** 彻底对抗神经网络的“黑盒虚无主义”。传统的 RL 微调不可控且容易灾难性遗忘，而这种 Neuro-Symbolic（神经-符号）自修复方法让智能体的进化肉眼可见、可被审查、可版本控制。\n- **技术趋势标签：** Neuro-Symbolic / 可解释 AI / 具身智能 / 白盒策略\n- **可复用模式：** **White-box Symbolic Repair（符号化回溯与修补）**：环境反馈失败 $\\rightarrow$ 定位报错逻辑节点 $\\rightarrow$ LLM 作为规则工匠重写逻辑补丁 $\\rightarrow$ 重新装填回规则引擎。\n- **疯狂发明家灵感：**\n  1. **一个小实验：** 写一个极简的规则引擎（类似行为树或状态机），故意写错一个逻辑（例如：有钥匙却无法开门），让 LLM 观察运行断言错误日志，直接输出修改后的 AST 或 Python 代码修补该节点。\n  2. **一个中型项目：** **自修补型 Spec 驱动系统**：当人类写下的 Spec 产生死锁或边界条件冲突时，Agent 不直接改代码，而是像金缮一样提出“Spec 补丁方案”，可视化高亮修补的逻辑接缝。\n  3. **一个艺术/游戏/叙事方向：** **Minecraft / 沙盒生态演化实验**：生物（如村民、怪物）的行为逻辑全是用可读的微型 DSL 编写。每当村民被僵尸围困死掉，死前留下的“记忆碎片”会被后代村民作为“金缮修补”的依据，修改行为逻辑（例如：新增一条“夜间自动堵门”的硬代码）。玩家可以在游戏中直接翻看这个物种百年来演化出的行为代码树。\n- **对我项目的启发：** 极度适合游戏设计与交互系统！不要试图用 Prompt 直接控制复杂系统，把 Prompt 降级为“规则编辑器”，让底层世界依然运行在确定性的状态机/代码上。\n- **今天是否值得深入研究：** 是\n- **建议行动：** 收藏（论文核心思路极度值得借鉴）\n\n---\n\n## 3. Testing What Agents Do: 针对工具调用 LLM Agent 的 110 项测试设计与离线运行器\n- **来源：** arXiv cs.AI\n- **链接：** https://arxiv.org/abs/2612.11767\n- **一句话解释：** 提出了一套开源测试清单，不听智能体“说了什么”，专门用确定性断言去核查它“做了什么”（终态、操作依赖顺序、副作用回滚等）。\n- **它为什么重要：** 这是 **Spec-driven development（规格驱动开发）与 Agent 结合的标准答案级参考**。目前所有 Agent benchmark 都在比谁会聊天，而工业界和复杂系统最怕的是“Agent 嘴上说邮件已取消，实际上按了发送键”。\n- **技术趋势标签：** Spec-driven / Agent 测试范式 / 确定性验证 / 状态机测试\n- **可复用模式：** **Action-State Assertion（副作用状态断言）**：把验证目标从 `OutputText.contains(...)` 转换为 `DB_State == Expected && SideEffects.count == 0`。\n- **疯狂发明家灵感：**\n  1. **一个小实验：** 挑出其中 3 个关于“操作顺序依赖”的测试用例（如必须先锁文件再写文件），用本地 mock 工具运行一个小 Agent，测测看它有多大概率在偷懒或步骤颠倒。\n  2. **一个中型项目：** **面向创意编码的 Agent 行为沙盒测试器**：专门针对自动生成 Blender 脚本或 Unity 场景的 Agent，编写一套“无害性与终态测试集”，确保模型不会爆内存、死循环生成上万个几何体。\n  3. **一个艺术/游戏/叙事方向：** **“背信弃义的 AI 助手”戏剧化解谜游戏**：关卡目标是设计一套极度严苛的契约（Spec），迫使一个道德滑坡的 AI 角色在不违反任何物理断言的前提下，完成密室逃脱；玩家需要像写单元测试一样去堵住 AI 的“非预期行为”。\n- **对我项目的启发：** 如果你在做 Drift 或任何自动化工具链，先写这套“副作用测试用例”。先定义 Agent 动作的断言清单（Checklist），再去提示和调优它，这就是真正的 Spec-Driven Agent 范式。\n- **今天是否值得深入研究：** 是\n- **建议行动：** 收藏（直接去翻其 110 个用例的分类方法）\n\n---\n\n## 4. ruvnet / ruflo\n- **来源：** GitHub Trending\n- **链接：** https://github.com/ruvnet/ruflo\n- **一句话解释：** 一个为 Claude Code、Codex 等新一代编码智能体设计的轻量级多 Agent 蜂群协同底座，具备自适应记忆与工作流联合能力。\n- **它为什么重要：** 随着各大厂商推出强力 CLI 工具，单兵作战的 Agent 已经到了能力天花板，而目前的 LangGraph 等框架过于笨重。ruflo 试图做“原生于开发环境终端的轻型蜂群调度器”。\n- **技术趋势标签：** Multi-Agent Swarms / Claude Code 增强 / 终端自动化\n- **可复用模式：** **Federated Swarm Routing（联邦蜂群路由）**：主控代理负责拆解高阶 Spec，子智能体专注于单一上下文与特定工具集，状态通过轻量记忆网同步。\n- **疯狂发明家灵感：**\n  1. **一个小实验：** 在本地终端用它的架构拉起两个 Claude Code 实例，一个扮演“激进的美术程序员（只管写 Shader 效果）”，一个扮演“性能审计员（只管砍掉耗算力代码）”，观察两者的终端对喷与协作。\n  2. **一个中型项目：** **生成式设计敏捷团队**：构建一个自动生成 3D 打印模型的蜂群系统，涵盖“结构工程师 Agent”、“造型审美 Agent”和“切片切分 Agent”，用 ruflo 进行调度，接收简单的自然语言意图，自循环产出打印就绪的 STL 文件。\n  3. **一个艺术/游戏/叙事方向：** **自给自足的“虚拟剧组”**：用多智能体各自承担导演、编剧、舞台道具布置、即兴演员角色，在一个简单的虚拟舞台（如 Godot 引擎）中通过终端指令实时排练话剧。\n- **对我项目的启发：** 多智能体最忌讳人人都是“通才”导致上下文污染。为每个子 Agent 划定极窄的上下文（结合今天候选 9 的技术）+ 强约束的任务契约，才是蜂群系统稳定的唯一解。\n- **今天是否值得深入研究：** 是\n- **建议行动：** 试用\n\n---\n\n## 今日模式总结\n\n1. **上下文剥离与外置（Context Offloading & Sandboxing）：** \n   社区正在从“无脑扩大上下文窗口”转向“聪明的上下文节食”。工具执行的冗余副作用不再倒进 LLM 的短期记忆里，而是放在本地索引（SQLite、FTS5）或确定性数据结构中，按需索取。\n2. **神经-符号的修补性闭环（Symbolic Repair over Black-box Weighting）：** \n   不管是 Kintsugi 的白盒可执行知识库修补，还是针对 Agent Side-effects 的 110 个状态断言测试，都指向同一个趋势：**LLM 的角色不再是黑盒黑魔法，而是“负责审查、编写和修补确定性符号规则的执行者”。** 系统的基底依然是坚固的代码与状态机。\n\n---\n\n## 今日可做小实验：2 小时自修补状态机 (Mini-Kintsugi)\n\n做一个最小可行的、能被 LLM 自行“金缮修补”的文本游戏 NPC 状态机。\n\n- **项目名：** `patch-my-npc`（修补我的 NPC）\n- **输入：** \n  1. 一个带有逻辑 Bug 的 Python 极简状态字典（例如：`{\"state\": \"idle\", \"has_key\": False}`，开门函数里写错了判断条件）。\n  2. 运行断言失败产生的 Traceback 日志。\n- **输出：** \n  一个由 LLM 输出并被 `exec()` 动态重新装填（Hot-patch）修复的全新 Python 函数，并在第二次断言中成功通过测试。\n- **技术栈：** Python 3.10+、简单的 `assert` 语句、OpenAI API 或本地 Ollama/Claude 接口。\n- **第一步怎么做：**\n  写一个 20 行的文件 `test_npc.py`：\n  ```python\n  class NPC:\n      def __init__(self):\n          self.inventory = []\n      def open_door(self):\n          # 故意写错：不需要钥匙就能开门，但我们的 spec 规定必须有 key\n          return \"Door Opened\"\n\n  npc = NPC()\n  assert npc.open_door() == \"Need Key\", \"Bug: Door opened without key!\"\n  ```\n  然后编写一个拦截这个 `AssertionError` 的脚本，把 `NPC.open_door` 的源码和错误信息发给 LLM，要求它只返回修复后的函数源码，使用 `setattr(NPC, 'open_door', repaired_func)` 进行动态修补并再次运行断言。感受一次“神经修复符号”的确定性闭环！",
+  "gemini_success": true,
+  "telegram_sent": false,
+  "telegram_status": "failed",
+  "telegram_reason": "401 Client Error: Unauthorized for url: https://api.telegram.org/bot8650722899:AAHUD-aqNDB7NwiPiGq3R22MVp77Cr_5GEQ/sendMessage"
+}
