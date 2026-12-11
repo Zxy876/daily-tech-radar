@@ -1,0 +1,294 @@
+[
+  {
+    "title": "ruvnet / ruflo",
+    "url": "https://github.com/ruvnet/ruflo",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated [316 stars today]",
+    "score": 16.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "Claude",
+      "workflow",
+      "autonomous",
+      "RAG",
+      "vector",
+      "memory"
+    ]
+  },
+  {
+    "title": "GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding",
+    "url": "https://arxiv.org/abs/2612.14382",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.14382v1 Announce Type: new \nAbstract: Retrieval-Augmented Generation (RAG) has emerged as a powerful paradigm for enhancing the factual accuracy and interpretability of Large Language Models (LLMs). However, existing RAG frameworks predominantly focus on unimodal (text-only) retrieval, failing to fully exploit the implicit and relational features of multimodal data. To address this limitation, we propose GM-RAG, a novel Cross-Modal Retrieval-Augmented Generation Framework with Knowled",
+    "score": 14.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "language model",
+      "multimodal",
+      "RAG",
+      "embedding",
+      "retrieval"
+    ]
+  },
+  {
+    "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+    "url": "https://arxiv.org/abs/2612.14093",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.14093v1 Announce Type: new \nAbstract: Long-lived agent memory fails after indexing, not only during retrieval: sources go stale or get retracted, shared entities bridge conflicting eras, flat entity graphs lose thematic structure, and schemas drift unchecked. Destructive overwrites erase historical recall, while SQL DELETE breaks least-privilege audit databases.\n  post-graph-rag (v1.23-v1.27) adds three strictly additive lifecycle layers inside one PostgreSQL database. Continuous-time",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "RAG",
+      "memory",
+      "retrieval"
+    ]
+  },
+  {
+    "title": "TESS: Template-Enhanced Speculative Sampling for High-Performance LLM Inference",
+    "url": "https://arxiv.org/abs/2612.14213",
+    "source": "arXiv cs.LG",
+    "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.14213v1 Announce Type: new \nAbstract: The autoregressive decoding process of large language models leads to high costs and slow inference speeds. Speculative sampling is a common way to speed up these models, but many current methods require training a separate draft model and using extra GPU memory. These requirements make it hard to quickly deploy models in many specific industries.\n  In this paper, we propose TESS (Template-Enhanced Speculative Sampling), an approach that speeds up",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "language model",
+      "inference",
+      "memory"
+    ]
+  },
+  {
+    "title": "Shubhamsaboo / awesome-llm-apps",
+    "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. [123 stars today]",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "open source",
+      "RAG"
+    ]
+  },
+  {
+    "title": "mksglu / context-mode",
+    "url": "https://github.com/mksglu/context-mode",
+    "source": "GitHub Trending",
+    "published_at": null,
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. [438 stars today]",
+    "score": 10.0,
+    "keywords_matched": [
+      "agent",
+      "Claude",
+      "Gemini",
+      "Copilot",
+      "context window"
+    ]
+  },
+  {
+    "title": "langbot-app / LangBot",
+    "url": "https://github.com/langbot-app/LangBot",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica [832 stars today]",
+    "score": 9.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "Claude",
+      "Gemini",
+      "workflow",
+      "GPT"
+    ]
+  },
+  {
+    "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+    "url": "https://arxiv.org/abs/2612.14029",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.14029v1 Announce Type: new \nAbstract: As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or helping proliferate controlled substances. Existing evaluations of scientific agents are inadequate in either incomplete risk taxonomies, unrealistic environments, or weak adversaries. To bridge this gap, we introduce DecodingTrust-Lab (DT-Lab), a unified red-t",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "language model"
+    ]
+  },
+  {
+    "title": "ATLAS: Agentic Template-Centric Log Search for Interactive Root Cause Analysis",
+    "url": "https://arxiv.org/abs/2612.14245",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.14245v1 Announce Type: new \nAbstract: System logs provide critical observability into modern software environments, yet extracting actionable insights is increasingly impeded by the rigidity of standard retrieval methods. Engineers are currently forced to rely on keyword-driven searches that lack semantic flexibility, making debugging workflows vulnerable to log evolution and ineffective when diagnosing unprecedented failure modes. We present ATLAS, an agentic, template-centric log se",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "workflow",
+      "retrieval"
+    ]
+  },
+  {
+    "title": "Graph-grounded LLM Agent for Self-evolving Analog Testbench Generation",
+    "url": "https://arxiv.org/abs/2612.14480",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.14480v1 Announce Type: new \nAbstract: Automated analog testbench generation remains a critical bottleneck in circuit verification, as existing approaches struggle to reconcile generation flexibility with verification completeness. We propose a graph-grounded large language model agent for self-evolving analog testbench generation. The framework constructs a hierarchical graph representation that integrates circuit structure and verification semantics, and formulates testbench generati",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "language model"
+    ]
+  },
+  {
+    "title": "Residual Thinking Injection: Rethinking Soft Token Signals for LLM Reasoning Enhancement",
+    "url": "https://arxiv.org/abs/2612.14564",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.14564v1 Announce Type: new \nAbstract: Autoregressive decoding collapses the soft next-token distribution into a single hard token at every step, irreversibly discarding the model's uncertainty about alternative continuations. Recent training-free methods such as Soft Thinking re-inject this signal by replacing the \\emph{input embedding} with a soft mixture $\\esoft$ and use an entropy-based stopping rule. We center the mixture on the emitted embedding to obtain the \\emph{uncertainty di",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "embedding",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "GeoHyper: A Geometry-Constrained Hypernetwork for Context-Conditioned LoRA Generation in Multimodal Jailbreak Defense",
+    "url": "https://arxiv.org/abs/2612.14611",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.14611v1 Announce Type: new \nAbstract: Despite advances in safety alignment, Vision-Language Models (VLMs) frequently fail to generalize across structurally diverse and evasive attack scenarios. While recent defenses use independently derived safety-reference signals to guide inference-time decisions, they remain vulnerable to diverse jailbreaks. We first conduct an empirical study and discover that complex multimodal attack-context variations significantly weaken the safety-reference ",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "language model",
+      "multimodal",
+      "inference"
+    ]
+  },
+  {
+    "title": "A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems",
+    "url": "https://arxiv.org/abs/2612.14007",
+    "source": "arXiv cs.LG",
+    "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.14007v1 Announce Type: new \nAbstract: The memory mechanisms of large language model (LLM)-based agents enable cross-episode self-improvement, expanding their ability to automate the end-to-end process of machine learning (ML) research and development (R&D). However, existing ML engineer agents typically promote or demote hypotheses in memory based on the final outcome of the episode in which they are tested. Such outcome-based memory updates are highly confounded: a negative outcome m",
+    "score": 8.0,
+    "keywords_matched": [
+      "agent",
+      "LLM",
+      "language model",
+      "memory"
+    ]
+  },
+  {
+    "title": "Optimizing Tutor LLMs for Pedagogy While Maintaining Student Engagement",
+    "url": "https://arxiv.org/abs/2612.14193",
+    "source": "arXiv cs.LG",
+    "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.14193v1 Announce Type: new \nAbstract: Large language models for education are optimized to follow effective pedagogy: they scaffold student learning and help students evaluate and self-correct their reasoning, without giving direct answers. These tutors are typically trained with supervised learning and reinforcement learning against a simulated student that is an assistant LLM. Such simulated students are always enthusiastic and respond at every turn, unlike real students. As a resul",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "language model",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+    "url": "https://arxiv.org/abs/2612.14239",
+    "source": "arXiv cs.LG",
+    "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.14239v1 Announce Type: new \nAbstract: Small language models rarely run production decisions because they trail large models without fine-tuning. Yet parameter count mainly limits knowledge and single-pass depth limits multi-step reasoning. For classification, tagging and reranking, a 0.8B model's pretrained features already suffice and need only supervision. We present Knack (Qwen3.5-0.8B), which learns online while serving inputs with no human labels. System 1 fetches 50 candidates f",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "language model",
+      "fine-tuning",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "Variance-Aware Sequence Policy Optimization",
+    "url": "https://arxiv.org/abs/2612.14253",
+    "source": "arXiv cs.LG",
+    "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.14253v1 Announce Type: new \nAbstract: Eliciting complex visual reasoning capabilities in VLMs via Reinforcement Learning is uniquely challenging due to the extreme heterogeneity of multimodal prompts. Existing policy optimization algorithms such as DAPO and GSPO fundamentally rely on static mechanisms to constrain policy updates. We identify this as a critical \\textit{Static Dilemma}: applying the exact same clipping range across all prompts completely ignores the drastic variations i",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "multimodal",
+      "prompt",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "google / artemis",
+    "url": "https://github.com/google/artemis",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code. It also achieves 99%+ success rate on AndroidWorld Benchmark. [109 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "Claude",
+      "workflow",
+      "automation"
+    ]
+  },
+  {
+    "title": "Graphify-Labs / graphify",
+    "url": "https://github.com/Graphify-Labs/graphify",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store. [453 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "Claude",
+      "Gemini",
+      "vector"
+    ]
+  },
+  {
+    "title": "anthropics / claude-code",
+    "url": "https://github.com/anthropics/claude-code",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. [201 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "Claude",
+      "workflow"
+    ]
+  },
+  {
+    "title": "Aldebaran: Algorithm-system Co-design via Micro-cluster Balancing and Adaptive Query Searching for Retrieval-Augmented Generation",
+    "url": "https://arxiv.org/abs/2612.13965",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.13965v1 Announce Type: new \nAbstract: The proliferation of Retrieval-Augmented Generation (RAG) systems has driven distributed vector datastores to unprecedented scales, where retrieval latency and throughput become critical bottlenecks. Prior work has shown that partitioning datastores and routing queries to relevant shards can reduce retrieval overheads, but leaves significant performance on the table due to load imbalance across partitions and fixed search parameters that waste com",
+    "score": 6.0,
+    "keywords_matched": [
+      "RAG",
+      "vector",
+      "retrieval"
+    ]
+  }
+]
