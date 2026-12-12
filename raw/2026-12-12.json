@@ -1,0 +1,293 @@
+[
+  {
+    "title": "Can Weight-Space Programming Misalign LLMs?",
+    "url": "https://arxiv.org/abs/2612.15908",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.15908v1 Announce Type: new \nAbstract: Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign that model. A frontier model acting as the \"programmer\" (GPT-6-Astra) edited Qwen2.5-Instruct models of 1.5B, 3B and 7B parameters, in four independent searches per model. It chose what to test and when to stop within a",
+    "score": 12.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "GPT",
+      "neural",
+      "language model"
+    ]
+  },
+  {
+    "title": "Agentic Skill Attribution via Causal Graph Discovery",
+    "url": "https://arxiv.org/abs/2612.15898",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.15898v1 Announce Type: new \nAbstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the agent's input context as needed. However, recent benchmarks reveal that even carefully crafted skill documents can contain redundant or harmful chunks that degrade task performance. This motivates the problem of agentic ",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "language model",
+      "procedural"
+    ]
+  },
+  {
+    "title": "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters",
+    "url": "https://arxiv.org/abs/2612.16120",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.16120v1 Announce Type: new \nAbstract: Timely estimates of epidemiological parameters, such as serial interval and reproduction number, are critical for informing public health decisions, particularly during disease outbreaks. However, systematic reviews used to synthesize these parameters remain labor-intensive and time-consuming. Here, we developed EpiParamAgent, a large language model (LLM)-based agent that automates the systematic review workflow from a user-specified Boolean query",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "workflow",
+      "language model"
+    ]
+  },
+  {
+    "title": "State-Grouped Task Memory and Repeated Reads in LLM Agents for Batch Verification",
+    "url": "https://arxiv.org/abs/2612.16239",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.16239v1 Announce Type: new \nAbstract: When a language-model agent clears recent tool history, it may reread candidate pages it already scanned. We compare checklists with entries in ID order and state counts to checklists with the same facts under state headings. In 96 Claude Haiku 5.5 continuations on 12 synthetic invoice and ticket batches, we scripted shared scan prefixes and cleared history after two or four pages. Grouping reduced mean exact rereads of cleared pages over the next",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "Claude",
+      "memory"
+    ]
+  },
+  {
+    "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+    "url": "https://arxiv.org/abs/2612.16400",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.16400v1 Announce Type: new \nAbstract: LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execution. However, directly adding retrieved skills to the context, as in conventional RAG, can lead agents to follow unnecessary or infeasible procedures. We introduce B-MEM, to our knowledge the first framework that grounds skill use ",
+    "score": 10.0,
+    "keywords_matched": [
+      "agent",
+      "LLM",
+      "RAG",
+      "inference",
+      "procedural"
+    ]
+  },
+  {
+    "title": "ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost",
+    "url": "https://arxiv.org/abs/2612.15802",
+    "source": "arXiv cs.LG",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.15802v1 Announce Type: new \nAbstract: Ultra-high-strength steels are essential for defense and aerospace applications, but their high material costs limit broader use. Redesigning existing alloys for lower cost while retaining mechanical performance typically requires iterative experimentation and costly simulations. Machine learning has increasingly been applied to property prediction, inverse design, and agentic workflows, but these capabilities are largely developed separately, wit",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "workflow",
+      "simulation"
+    ]
+  },
+  {
+    "title": "usemoss / moss",
+    "url": "https://github.com/usemoss/moss",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API. [547 stars today]",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "inference",
+      "retrieval"
+    ]
+  },
+  {
+    "title": "mksglu / context-mode",
+    "url": "https://github.com/mksglu/context-mode",
+    "source": "GitHub Trending",
+    "published_at": null,
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. [468 stars today]",
+    "score": 10.0,
+    "keywords_matched": [
+      "agent",
+      "Claude",
+      "Gemini",
+      "Copilot",
+      "context window"
+    ]
+  },
+  {
+    "title": "langbot-app / LangBot",
+    "url": "https://github.com/langbot-app/LangBot",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica [1,556 stars today]",
+    "score": 9.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "Claude",
+      "Gemini",
+      "workflow",
+      "GPT"
+    ]
+  },
+  {
+    "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+    "url": "https://arxiv.org/abs/2612.15896",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.15896v1 Announce Type: new \nAbstract: Multi-agent debate (MAD) has emerged as a powerful paradigm for enhancing the reasoning capabilities of large language models. However, existing methods mainly rely on heuristic aggregation, implicitly assuming that majority agreement indicates correctness. This assumption fails to hold in majority-incorrect scenarios, where most agents initially support an incorrect answer, suppressing minority reasoning and driving premature convergence to incor",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "language model",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation",
+    "url": "https://arxiv.org/abs/2612.15929",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.15929v1 Announce Type: new \nAbstract: Industrial-scale recommendation systems commonly employ multi-stage ranking architectures, progressing from coarse retrieval to fine-grained scoring. However, as the candidate corpus expands, driven by automated creation and generative content, these systems face three compounding challenges: (1) Scalability, where candidate growth outpaces compute and latency budgets, forcing aggressive early-stage truncation that reduces ranking coverage and lim",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "RAG",
+      "retrieval",
+      "generative"
+    ]
+  },
+  {
+    "title": "HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing",
+    "url": "https://arxiv.org/abs/2612.16328",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.16328v1 Announce Type: new \nAbstract: Continual self-improvement requires agents to use accumulated experience on subsequent tasks, yet failures may arise from limited executor capability or from inadequate planning, tool use, and execution control in the harness. We introduce HarnessWeaver, a two-timescale framework for continual self-improvement through task-conditioned model routing and harness composition without training model parameters. At task time, the Weaver uses accumulated",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "tool use",
+      "planning"
+    ]
+  },
+  {
+    "title": "From Monolithic Optimization to Deterministic Governance: The Main Driver and Trust Guarantee for Stably Exceeding Experts in Agentic GraphRAG",
+    "url": "https://arxiv.org/abs/2612.16401",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.16401v1 Announce Type: new \nAbstract: The non-determinism of large language models is the fundamental obstacle to deploying them in high-precision domains such as finance, law, medicine, and education, and no sampling parameter can remove it from inside a monolithic model. What these domains need is not a probably correct answer but a deterministic one that is deliverable, auditable, and accountable. On a tax-regulation knowledge graph, this paper builds a light tier with a single age",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "language model",
+      "RAG"
+    ]
+  },
+  {
+    "title": "Open-Ended Autonomous Model Research for Recommendation Systems",
+    "url": "https://arxiv.org/abs/2612.16576",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.16576v1 Announce Type: new \nAbstract: We present RECTHRY (Recommendation Three-tier Hypothesis-driven Research system), an autonomous agent for open-ended model development in recommender systems. Most LLM research agents are driven by scalar search signals that dictate whether search is progressing and what to explore next. Yet recommender-model trials are costly, and a score conflates the underlying idea with its implementation, training configuration, and evaluation noise: a low sc",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "autonomous"
+    ]
+  },
+  {
+    "title": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked",
+    "url": "https://arxiv.org/abs/2612.16607",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.16607v1 Announce Type: new \nAbstract: Multi-agent systems built on large language models are increasingly given tasks that require coordination, but coordination becomes collusion when it is secretive, benefits the agents at a third party's expense, and was never intended by the designer; existing evaluations measure outcomes and rarely score the oversight already present. We use four small games as instruments, each isolating one mechanism: a pricing game with a public board, a stega",
+    "score": 8.0,
+    "keywords_matched": [
+      "agent",
+      "LLM",
+      "game",
+      "language model"
+    ]
+  },
+  {
+    "title": "MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking",
+    "url": "https://arxiv.org/abs/2612.16618",
+    "source": "arXiv cs.AI",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.16618v1 Announce Type: new \nAbstract: Multi-hop question answering requires large language models (LLMs) to combine evidence distributed across long contexts. Existing approaches face an accuracy-efficiency dilemma. (1) Efficient static rerankers often yield lower QA accuracy because their evidence focus cannot adapt as intermediate facts are resolved. (2) By contrast, interleaved retrieval-reasoning approaches provide this adaptivity through repeated reasoning generation, but incur s",
+    "score": 8.0,
+    "keywords_matched": [
+      "LLM",
+      "language model",
+      "reasoning",
+      "retrieval"
+    ]
+  },
+  {
+    "title": "Beyond Speedups: Capability, Correctness, and Coverage in Agentic Kernel Generation",
+    "url": "https://arxiv.org/abs/2612.15895",
+    "source": "arXiv cs.LG",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.15895v1 Announce Type: new \nAbstract: Large language model (LLM) agents can now generate high-performance kernels for GPUs and other accelerators, reporting ever-larger speedups over reference baselines. We argue that these speedups are an unreliable measure of progress. Baseline performance varies widely, so a speedup conveys little without knowing how strong the baseline is. Furthermore, a fast kernel may be quietly wrong, or fast only on the specific shape it was tuned for. Drawing",
+    "score": 8.0,
+    "keywords_matched": [
+      "agent",
+      "LLM",
+      "language model",
+      "RAG"
+    ]
+  },
+  {
+    "title": "Accelerating QSAR Modeling with Human-AI Collaboration: A Case Study from a Computational Blind Challenge",
+    "url": "https://arxiv.org/abs/2612.15914",
+    "source": "arXiv cs.LG",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.15914v1 Announce Type: new \nAbstract: Large language models (LLMs) enable agents that can accelerate research in formally verifiable domains, but their utility in empirical or noisy settings such as drug discovery remains less well characterized. We examine this question through our participation in the activity track of the OpenADMET Pregnane X Receptor (PXR) Blind Challenge, which required predicting PXR induction potency ($pEC_{50}$) from given molecular structures. Over an approxi",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "language model"
+    ]
+  },
+  {
+    "title": "LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine",
+    "url": "https://arxiv.org/abs/2612.15928",
+    "source": "arXiv cs.LG",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.15928v1 Announce Type: new \nAbstract: Below two bits per weight, distilled language models keep most of their knowledge but lose long-chain reasoning: a $1.30$ GB ternary Qwen3.5-4B retains $86\\%$ of the bf16 core score but only $29\\%$ of its AIME score. Looping layers adds computation without adding bits, yet strong looped models are pretrained as loops from scratch. We present LoopBit, which converts a dense checkpoint into a low-bit looped model by distillation, with no looped pret",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "language model",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "Your Research Loop Is Measuring Noise: Accept Rules for Autonomous Experimentation",
+    "url": "https://arxiv.org/abs/2612.15967",
+    "source": "arXiv cs.LG",
+    "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.15967v1 Announce Type: new \nAbstract: Autonomous research loops now run unattended: an agent proposes a change, trains, compares against the incumbent, and keeps the change if the number improved. Deployed loops such as Karpathy's autoresearch decide on a single run. Whether that is sound depends on one ratio, $\\rho$, between the effect the loop is hunting and the standard deviation of re-executing the same code. We measure it for a published LLM distillation-and-quantization pipeline",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "autonomous"
+    ]
+  }
+]
