@@ -1,0 +1,265 @@
+[
+  {
+    "title": "mksglu / context-mode",
+    "url": "https://github.com/mksglu/context-mode",
+    "source": "GitHub Trending",
+    "published_at": null,
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. [1,274 stars today]",
+    "score": 10.0,
+    "keywords_matched": [
+      "agent",
+      "Claude",
+      "Gemini",
+      "Copilot",
+      "context window"
+    ]
+  },
+  {
+    "title": "langbot-app / LangBot",
+    "url": "https://github.com/langbot-app/LangBot",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica [927 stars today]",
+    "score": 9.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "Claude",
+      "Gemini",
+      "workflow",
+      "GPT"
+    ]
+  },
+  {
+    "title": "KKKKhazix / khazix-skills",
+    "url": "https://github.com/KKKKhazix/khazix-skills",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents [320 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "Claude",
+      "RAG"
+    ]
+  },
+  {
+    "title": "anthropics / claude-code",
+    "url": "https://github.com/anthropics/claude-code",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. [106 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "Claude",
+      "workflow"
+    ]
+  },
+  {
+    "title": "lidge-jun / opencodex",
+    "url": "https://github.com/lidge-jun/opencodex",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code [25 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "Claude",
+      "Gemini"
+    ]
+  },
+  {
+    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "source": "Hacker News Best",
+    "published_at": "Fri, 11 Dec 2026 21:12:51 +0000",
+    "description": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 499 # Comments: 228",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "Claude",
+      "GPT"
+    ]
+  },
+  {
+    "title": "hindsightai / hindsight",
+    "url": "https://github.com/hindsightai/hindsight",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Hindsight: Agent Memory That Learns [1,058 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "memory"
+    ]
+  },
+  {
+    "title": "Ar9av / obsidian-wiki",
+    "url": "https://github.com/Ar9av/obsidian-wiki",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents [20 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "memory"
+    ]
+  },
+  {
+    "title": "ComposioHQ / awesome-claude-skills",
+    "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows [74 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "Claude",
+      "workflow"
+    ]
+  },
+  {
+    "title": "CopilotKit / OpenBot",
+    "url": "https://github.com/CopilotKit/OpenBot",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool. [229 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "Copilot"
+    ]
+  },
+  {
+    "title": "genspark-ai / genoffice",
+    "url": "https://github.com/genspark-ai/genoffice",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux. [186 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "Claude"
+    ]
+  },
+  {
+    "title": "spin311 / epic-free-games-claim",
+    "url": "https://github.com/spin311/epic-free-games-claim",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0). [372 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "game",
+      "open source"
+    ]
+  },
+  {
+    "title": "awslabs / aidlc-workflows",
+    "url": "https://github.com/awslabs/aidlc-workflows",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents [13 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "workflow"
+    ]
+  },
+  {
+    "title": "PurpleDoubleD / locally-uncensored",
+    "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. [200 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "open source"
+    ]
+  },
+  {
+    "title": "BaaRai / ARTEX",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "source": "GitHub Trending",
+    "published_at": null,
+    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. [1,090 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "autonomous",
+      "self-hosted"
+    ]
+  },
+  {
+    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+    "source": "Hacker News Best",
+    "published_at": "Fri, 11 Dec 2026 12:28:05 +0000",
+    "description": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856 Comments URL: https://news.ycombinator.com/item?id=50852005 Points: 2075 # Comments: 1005",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "LLM"
+    ]
+  },
+  {
+    "title": "Is your son an open source AI hacker?",
+    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+    "source": "Hacker News Best",
+    "published_at": "Fri, 11 Dec 2026 05:00:21 +0000",
+    "description": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 1144 # Comments: 200",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "open source"
+    ]
+  },
+  {
+    "title": "forcedotcom / sf-skills",
+    "url": "https://github.com/forcedotcom/sf-skills",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. [143 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "MervinPraison / PraisonAI",
+    "url": "https://github.com/MervinPraison/PraisonAI",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline. [203 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "NVIDIA / Megatron-LM",
+    "url": "https://github.com/NVIDIA/Megatron-LM",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Framework for distributed pre-training and post-training of generative AI models. [14 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "generative"
+    ]
+  }
+]
