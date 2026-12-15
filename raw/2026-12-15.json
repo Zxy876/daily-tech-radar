@@ -1,0 +1,286 @@
+[
+  {
+    "title": "LLMs as Automated Trading Strategy Generators",
+    "url": "https://arxiv.org/abs/2612.17405",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.17405v1 Announce Type: new \nAbstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and summary statistics extracted from historical data by LLM-generated code, delegate",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "prompt",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+    "url": "https://arxiv.org/abs/2612.17452",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.17452v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In particular, it is difficult to determine whether a model's verbalized reasoning about a modality reflects genuine dependence on information from that modality. To address this gap, we introduce a Partial Information Decomposition (PID) framework for charac",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "language model",
+      "multimodal",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers",
+    "url": "https://arxiv.org/abs/2612.17823",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.17823v1 Announce Type: new \nAbstract: Weight-Space Programming (WSP) is a new method in which a large language model (LLM) reads the weights of a trained network and edits them directly, without gradients or a training loop. This study applies WSP to the input representation of text classifiers. The test case is the identification of silent security patches. Through the open framework Scalpel, an LLM agent (claude-fable-5-2) gets read and write access to the weights of 12 trained secu",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "Claude",
+      "language model"
+    ]
+  },
+  {
+    "title": "Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures",
+    "url": "https://arxiv.org/abs/2612.17576",
+    "source": "arXiv cs.LG",
+    "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.17576v1 Announce Type: new \nAbstract: Diffusion models have emerged as central pillars in structural biology and computational chemistry, underpinning state-of-the-art pipelines for \\emph{de novo} 3D molecular design and structure-based generative modeling. While many generative systems rely on $SE(3)$-equivariant graph neural networks for molecular generation, recent Latent Diffusion Model (LDM) architectures have demonstrated that unconstrained, Transformer-based networks operating ",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "transformer",
+      "diffusion",
+      "neural",
+      "generative"
+    ]
+  },
+  {
+    "title": "CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation",
+    "url": "https://arxiv.org/abs/2612.17860",
+    "source": "arXiv cs.LG",
+    "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.17860v1 Announce Type: new \nAbstract: Agentic medication recommendation with small language models requires system support to execute actions reliably and use evidence effectively. We develop CHARMED, an EHR-based pipeline combining small-model planning and selection with deterministic execution control and candidate compression. On MIMIC-IV, the strong harness raises Qwen3-1.7B candidate recall from 0.9105 to 0.9565 and reduces invalid-action terminations from 243 to zero. Direct rec",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "language model",
+      "planning",
+      "retrieval"
+    ]
+  },
+  {
+    "title": "Shubhamsaboo / awesome-llm-apps",
+    "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. [134 stars today]",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "open source",
+      "RAG"
+    ]
+  },
+  {
+    "title": "mksglu / context-mode",
+    "url": "https://github.com/mksglu/context-mode",
+    "source": "GitHub Trending",
+    "published_at": null,
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. [1,527 stars today]",
+    "score": 10.0,
+    "keywords_matched": [
+      "agent",
+      "Claude",
+      "Gemini",
+      "Copilot",
+      "context window"
+    ]
+  },
+  {
+    "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+    "url": "https://arxiv.org/abs/2612.17453",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.17453v1 Announce Type: new \nAbstract: Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows. Existing memory methods often prioritize visual observations and speech transcripts, underrepresenting richer auditory cues. Fragmented context, persistent interpretation errors, and perceptual information loss further limit memory reliability. We introduce OmniMemory, a training-free framework that builds evolving",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "RAG",
+      "context window",
+      "memory"
+    ]
+  },
+  {
+    "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+    "url": "https://arxiv.org/abs/2612.17495",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.17495v1 Announce Type: new \nAbstract: Training tool-use agents built on large language models (LLMs) requires executable environments. Recent work scales the number of synthesized environments and tools but overlooks world complexity, the amount of state and rules in each environment. As a result, these environments are far simpler than the real services they imitate. To close this gap, we propose scaling world complexity, which raises two challenges. First, source documentation such ",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "language model"
+    ]
+  },
+  {
+    "title": "PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems",
+    "url": "https://arxiv.org/abs/2612.17799",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.17799v1 Announce Type: new \nAbstract: LLM agents solve complex tasks through multi-step decision processes, including intermediate reasoning and interactions with tools or environments, before producing a final answer or terminal state. Existing uncertainty quantification methods primarily measure uncertainty at the token, action, or trajectory level. Such uncertainty need not reflect uncertainty in the final outcome: behaviorally different trajectories may be outcome-equivalent, whil",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "When Local Progress Misleads: Reachability Judgment and Premature Completion in Tool-Calling Language Models",
+    "url": "https://arxiv.org/abs/2612.17897",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.17897v1 Announce Type: new \nAbstract: On real-world tasks, large language models (LLMs) often invoke external tools to perform operations within a broader workflow or to retrieve information beyond their parametric knowledge, extending their capabilities without frequent parameter updates. A central question in this setting is whether models can use interaction histories and context to make reachability judgments when a task cannot be completed with the available tools. To investigate",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "workflow",
+      "language model"
+    ]
+  },
+  {
+    "title": "RetroGraft: Verifier-Guided Multi-Scale Repair for LLM-Based Retrosynthesis Planning",
+    "url": "https://arxiv.org/abs/2612.17986",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.17986v1 Announce Type: new \nAbstract: Multistep retrosynthesis planning aims to identify feasible synthesis routes from target molecules to commercially available starting materials. Despite recent progress in planning with large language models (LLMs), direct route generation with general-purpose LLMs remains challenging because limited chemical grounding can yield impractical reactions or unresolved non-stock leaves. Executable verification separates reaction failures from stock-com",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "language model",
+      "planning"
+    ]
+  },
+  {
+    "title": "SplitFT: Device-Server Pipeline Parallelism for Heterogeneity-Aware Split Federated Fine-Tuning",
+    "url": "https://arxiv.org/abs/2612.17989",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.17989v1 Announce Type: new \nAbstract: The resource and privacy constraints of edge devices make split federated fine-tuning a promising approach for adapting large language models (LLMs) to downstream tasks. In conventional approaches, devices perform forward propagation and upload features to the server, which completes the remaining forward/backward propagation and returns gradients for the device's next backward pass. This forward-backward dependency serializes device and server ex",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "language model",
+      "fine-tuning"
+    ]
+  },
+  {
+    "title": "Policy Placement and Evidence Access in Multi-Agent EHR Workflows",
+    "url": "https://arxiv.org/abs/2612.17996",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.17996v1 Announce Type: new \nAbstract: Multi-agent electronic health record (EHR) systems often split chart reading, ordering, and review among agents, so the agent applying a write policy may lack the evidence needed. Using MedAgentBench, we evaluate a multi-agent pipeline with Claude Haiku 5.5 on 60 duplicate-medication tasks, 60 duplicate-HbA1c tasks, and 150 benchmark write tasks. We vary which agents receive the policy and what information is passed to the writer and verifier. In ",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "Claude",
+      "workflow"
+    ]
+  },
+  {
+    "title": "P4Ms: Privacy Measurements for Multistage and Multimodal Models",
+    "url": "https://arxiv.org/abs/2612.17696",
+    "source": "arXiv cs.LG",
+    "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.17696v1 Announce Type: new \nAbstract: Large Multimodal Models (LMMs) are commonly trained in several distinct stages, integrating data from diverse modalities. While privacy risks are well studied for unimodal, pre-trained Large Language Models (LLMs), there is a lack of similar analyses for the complex multistage, multimodal training pipelines of modern LMMs. To bridge this gap, we introduce Privacy Measurements for Multistage and Multimodal Models (P4Ms), a benchmark dataset with sy",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "language model",
+      "multimodal"
+    ]
+  },
+  {
+    "title": "Manifold Recrystallization: Phase Transitions, Geometric Barriers, and Capability Survival in Large Language Models",
+    "url": "https://arxiv.org/abs/2612.17909",
+    "source": "arXiv cs.LG",
+    "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.17909v1 Announce Type: new \nAbstract: Large language models acquire broad reasoning, knowledge, and safety capabilities during pre-training and are routinely adapted via supervised fine-tuning. However, beneath smoothly decreasing target loss, clean off-policy fine-tuning often triggers abrupt, irreversible drops in safety or math reasoning that persist even after 50,000 samples. Across Qwen2.5, Phi-3.5, and Llama-3.1 from 0.5B to 8B parameters under constant learning rates, we show t",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "language model",
+      "fine-tuning",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "VectifyAI / PageIndex",
+    "url": "https://github.com/VectifyAI/PageIndex",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG [77 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "RAG",
+      "vector",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+    "url": "https://arxiv.org/abs/2612.17422",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.17422v1 Announce Type: new \nAbstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experiment with Qwen3-14B, we compare a base model and a domain-supervised fine-tuned (SFT) model with and without RAG. With RAG enabled, their strict answer correctness rates are 83% and 80%, respectively, w",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "RAG",
+      "retrieval"
+    ]
+  },
+  {
+    "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+    "url": "https://arxiv.org/abs/2612.17637",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.17637v1 Announce Type: new \nAbstract: AI agents increasingly call tools that modify external services. Training, evaluation, and planning often need to execute such calls speculatively: observing their consequences without exposing their side effects. Because live writes can be irreversible, current practice replaces real tools with mocks, which lack live state and drift from real service behavior.\n  We present ToolVisor, which makes live write tools safe for speculative execution by ",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "planning"
+    ]
+  },
+  {
+    "title": "Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles",
+    "url": "https://arxiv.org/abs/2612.17689",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.17689v1 Announce Type: new \nAbstract: Accurate 3D RNA structural models are vital for understanding biological function and designing RNA-targeting therapeutics. However, traditional biophysical approaches such as X-ray crystallography, NMR, and cryo-EM remain technically challenging and time-consuming, leaving the Protein Data Bank (PDB) with ~2,000 RNA structures compared to nearly 200,000 proteins. This severe data scarcity renders direct, end-to-end deep learning models (such as A",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "autonomous"
+    ]
+  }
+]

@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-15",
+  "candidates": [
+    {
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "url": "https://arxiv.org/abs/2612.17405",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.17405v1 Announce Type: new \nAbstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and summary statistics extracted from historical data by LLM-generated code, delegate",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "prompt",
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+      "url": "https://arxiv.org/abs/2612.17452",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.17452v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In particular, it is difficult to determine whether a model's verbalized reasoning about a modality reflects genuine dependence on information from that modality. To address this gap, we introduce a Partial Information Decomposition (PID) framework for charac",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model",
+        "multimodal",
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers",
+      "url": "https://arxiv.org/abs/2612.17823",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.17823v1 Announce Type: new \nAbstract: Weight-Space Programming (WSP) is a new method in which a large language model (LLM) reads the weights of a trained network and edits them directly, without gradients or a training loop. This study applies WSP to the input representation of text classifiers. The test case is the identification of silent security patches. Through the open framework Scalpel, an LLM agent (claude-fable-5-2) gets read and write access to the weights of 12 trained secu",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "Claude",
+        "language model"
+      ]
+    },
+    {
+      "title": "Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures",
+      "url": "https://arxiv.org/abs/2612.17576",
+      "source": "arXiv cs.LG",
+      "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.17576v1 Announce Type: new \nAbstract: Diffusion models have emerged as central pillars in structural biology and computational chemistry, underpinning state-of-the-art pipelines for \\emph{de novo} 3D molecular design and structure-based generative modeling. While many generative systems rely on $SE(3)$-equivariant graph neural networks for molecular generation, recent Latent Diffusion Model (LDM) architectures have demonstrated that unconstrained, Transformer-based networks operating ",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "transformer",
+        "diffusion",
+        "neural",
+        "generative"
+      ]
+    },
+    {
+      "title": "CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation",
+      "url": "https://arxiv.org/abs/2612.17860",
+      "source": "arXiv cs.LG",
+      "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.17860v1 Announce Type: new \nAbstract: Agentic medication recommendation with small language models requires system support to execute actions reliably and use evidence effectively. We develop CHARMED, an EHR-based pipeline combining small-model planning and selection with deterministic execution control and candidate compression. On MIMIC-IV, the strong harness raises Qwen3-1.7B candidate recall from 0.9105 to 0.9565 and reduces invalid-action terminations from 243 to zero. Direct rec",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "language model",
+        "planning",
+        "retrieval"
+      ]
+    },
+    {
+      "title": "Shubhamsaboo / awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. [134 stars today]",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "open source",
+        "RAG"
+      ]
+    },
+    {
+      "title": "mksglu / context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. [1,527 stars today]",
+      "score": 10.0,
+      "keywords_matched": [
+        "agent",
+        "Claude",
+        "Gemini",
+        "Copilot",
+        "context window"
+      ]
+    },
+    {
+      "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+      "url": "https://arxiv.org/abs/2612.17453",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.17453v1 Announce Type: new \nAbstract: Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows. Existing memory methods often prioritize visual observations and speech transcripts, underrepresenting richer auditory cues. Fragmented context, persistent interpretation errors, and perceptual information loss further limit memory reliability. We introduce OmniMemory, a training-free framework that builds evolving",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "RAG",
+        "context window",
+        "memory"
+      ]
+    },
+    {
+      "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+      "url": "https://arxiv.org/abs/2612.17495",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.17495v1 Announce Type: new \nAbstract: Training tool-use agents built on large language models (LLMs) requires executable environments. Recent work scales the number of synthesized environments and tools but overlooks world complexity, the amount of state and rules in each environment. As a result, these environments are far simpler than the real services they imitate. To close this gap, we propose scaling world complexity, which raises two challenges. First, source documentation such ",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "language model"
+      ]
+    },
+    {
+      "title": "PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems",
+      "url": "https://arxiv.org/abs/2612.17799",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.17799v1 Announce Type: new \nAbstract: LLM agents solve complex tasks through multi-step decision processes, including intermediate reasoning and interactions with tools or environments, before producing a final answer or terminal state. Existing uncertainty quantification methods primarily measure uncertainty at the token, action, or trajectory level. Such uncertainty need not reflect uncertainty in the final outcome: behaviorally different trajectories may be outcome-equivalent, whil",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "reasoning"
+      ]
+    },
+    {
+      "title": "When Local Progress Misleads: Reachability Judgment and Premature Completion in Tool-Calling Language Models",
+      "url": "https://arxiv.org/abs/2612.17897",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.17897v1 Announce Type: new \nAbstract: On real-world tasks, large language models (LLMs) often invoke external tools to perform operations within a broader workflow or to retrieve information beyond their parametric knowledge, extending their capabilities without frequent parameter updates. A central question in this setting is whether models can use interaction histories and context to make reachability judgments when a task cannot be completed with the available tools. To investigate",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "workflow",
+        "language model"
+      ]
+    },
+    {
+      "title": "RetroGraft: Verifier-Guided Multi-Scale Repair for LLM-Based Retrosynthesis Planning",
+      "url": "https://arxiv.org/abs/2612.17986",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.17986v1 Announce Type: new \nAbstract: Multistep retrosynthesis planning aims to identify feasible synthesis routes from target molecules to commercially available starting materials. Despite recent progress in planning with large language models (LLMs), direct route generation with general-purpose LLMs remains challenging because limited chemical grounding can yield impractical reactions or unresolved non-stock leaves. Executable verification separates reaction failures from stock-com",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model",
+        "planning"
+      ]
+    },
+    {
+      "title": "SplitFT: Device-Server Pipeline Parallelism for Heterogeneity-Aware Split Federated Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.17989",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.17989v1 Announce Type: new \nAbstract: The resource and privacy constraints of edge devices make split federated fine-tuning a promising approach for adapting large language models (LLMs) to downstream tasks. In conventional approaches, devices perform forward propagation and upload features to the server, which completes the remaining forward/backward propagation and returns gradients for the device's next backward pass. This forward-backward dependency serializes device and server ex",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model",
+        "fine-tuning"
+      ]
+    },
+    {
+      "title": "Policy Placement and Evidence Access in Multi-Agent EHR Workflows",
+      "url": "https://arxiv.org/abs/2612.17996",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.17996v1 Announce Type: new \nAbstract: Multi-agent electronic health record (EHR) systems often split chart reading, ordering, and review among agents, so the agent applying a write policy may lack the evidence needed. Using MedAgentBench, we evaluate a multi-agent pipeline with Claude Haiku 5.5 on 60 duplicate-medication tasks, 60 duplicate-HbA1c tasks, and 150 benchmark write tasks. We vary which agents receive the policy and what information is passed to the writer and verifier. In ",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "Claude",
+        "workflow"
+      ]
+    },
+    {
+      "title": "P4Ms: Privacy Measurements for Multistage and Multimodal Models",
+      "url": "https://arxiv.org/abs/2612.17696",
+      "source": "arXiv cs.LG",
+      "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.17696v1 Announce Type: new \nAbstract: Large Multimodal Models (LMMs) are commonly trained in several distinct stages, integrating data from diverse modalities. While privacy risks are well studied for unimodal, pre-trained Large Language Models (LLMs), there is a lack of similar analyses for the complex multistage, multimodal training pipelines of modern LMMs. To bridge this gap, we introduce Privacy Measurements for Multistage and Multimodal Models (P4Ms), a benchmark dataset with sy",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model",
+        "multimodal"
+      ]
+    },
+    {
+      "title": "Manifold Recrystallization: Phase Transitions, Geometric Barriers, and Capability Survival in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.17909",
+      "source": "arXiv cs.LG",
+      "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.17909v1 Announce Type: new \nAbstract: Large language models acquire broad reasoning, knowledge, and safety capabilities during pre-training and are routinely adapted via supervised fine-tuning. However, beneath smoothly decreasing target loss, clean off-policy fine-tuning often triggers abrupt, irreversible drops in safety or math reasoning that persist even after 50,000 samples. Across Qwen2.5, Phi-3.5, and Llama-3.1 from 0.5B to 8B parameters under constant learning rates, we show t",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "language model",
+        "fine-tuning",
+        "reasoning"
+      ]
+    },
+    {
+      "title": "VectifyAI / PageIndex",
+      "url": "https://github.com/VectifyAI/PageIndex",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG [77 stars today]",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "RAG",
+        "vector",
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "url": "https://arxiv.org/abs/2612.17422",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.17422v1 Announce Type: new \nAbstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experiment with Qwen3-14B, we compare a base model and a domain-supervised fine-tuned (SFT) model with and without RAG. With RAG enabled, their strict answer correctness rates are 83% and 80%, respectively, w",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "RAG",
+        "retrieval"
+      ]
+    },
+    {
+      "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+      "url": "https://arxiv.org/abs/2612.17637",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.17637v1 Announce Type: new \nAbstract: AI agents increasingly call tools that modify external services. Training, evaluation, and planning often need to execute such calls speculatively: observing their consequences without exposing their side effects. Because live writes can be irreversible, current practice replaces real tools with mocks, which lack live state and drift from real service behavior.\n  We present ToolVisor, which makes live write tools safe for speculative execution by ",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "planning"
+      ]
+    },
+    {
+      "title": "Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles",
+      "url": "https://arxiv.org/abs/2612.17689",
+      "source": "arXiv cs.AI",
+      "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.17689v1 Announce Type: new \nAbstract: Accurate 3D RNA structural models are vital for understanding biological function and designing RNA-targeting therapeutics. However, traditional biophysical approaches such as X-ray crystallography, NMR, and cryo-EM remain technically challenging and time-consuming, leaving the Protein Data Bank (PDB) with ~2,000 RNA structures compared to nearly 200,000 proteins. This severe data scarcity renders direct, end-to-end deep learning models (such as A",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "autonomous"
+      ]
+    }
+  ],
+  "raw_markdown": "# 疯狂发明家技术雷达 - 2026-12-15\n\n为你筛选出今日最具启发性的 4 个技术/研究项目。这次没有无聊的常规调优，全是**Agent系统设计、状态虚拟化、世界环境生成以及疯狂的“模型直接改权重”**实验。\n\n---\n\n## 1. ToolVisor: 智能体“分支快照与推测执行”的接口虚拟化\n- **来源**：arXiv cs.AI (候选 19)\n- **链接**：https://arxiv.org/abs/2612.17637\n- **一句话解释**：为 AI Agent 的外部工具调用加上类似“虚拟机快照”的虚拟化层，让 Agent 能在真实状态上做分支推测、尝试动作并观测后果，而不会污染真实环境。\n- **它为什么重要**：解决当前 Agent 开发最大的痛点之一——Agent 想要试错规划，要么必须用简陋且会漂移的 mock，要么就会在真实世界造成不可逆副作用。\n- **技术趋势标签**：#Agent系统 #推测执行 #状态机虚拟化 #UndoRedo\n- **可复用模式**：**CoW（Copy-on-Write）工具代理层**。在环境和 Agent 之间加一层透明代理，拦截所有写操作并写入推测分支，读操作合并读取真实状态与推测缓存。\n- **疯狂发明家灵感**：\n  1. **一个小实验**：写一个代理 Python 文件系统模块（Proxy OS），Agent 可以在其中随意 `rm -rf` 或修改代码并运行测试，通过内存分支决定是否执行 `commit`。\n  2. **一个中型项目**：**“Agent 时间机器 IDE”**——让编码 Agent 同时在 3 个分支推测重构代码，生成可视化的 Git 预测时间线树，用户一键批准分支。\n  3. **一个艺术/游戏/叙事方向**：在类 Minecraft 或沙盒游戏中，NPC 拥有“预知未来”的技能。当 NPC 思考时，游戏状态分叉出幽灵沙盒，它在幻象中实验建筑/破坏行为，最终在真实世界只落下一道“完美操作”。\n- **对我项目的启发**：对 spec-driven 或复杂 agent 工作流来说，“安全地试错”比“一次生成正确”更可靠。可以为自己的本地工具链设计一套通用快照协议。\n- **今天是否值得深入研究**：是\n- **建议行动**：做demo\n\n---\n\n## 2. Weight-Space Programming (WSP): 让 LLM 直接做“权重脑外科手术”\n- **来源**：arXiv cs.AI (候选 3)\n- **链接**：https://arxiv.org/abs/2612.17823\n- **一句话解释**：LLM 不走反向传播或梯度更新，而是直接“阅读”小神经网络的权重参数，并像写代码一样直接硬改特定权重矩阵来注入新知识。\n- **它为什么重要**：颠覆了传统机器学习对训练流程的认知。梯度下降是盲目的数学优化，而 LLM 表现出对连续权重空间的**语义理解与直接缝合能力**。\n- **技术趋势标签**：#WeightSpaceProgramming #模型手术 #CreativeAI #怪异实验\n- **可复用模式**：**参数符号化翻译与重写**。把连续权重降维/序列化为结构化文本，让推理模型定位并“打补丁”，跳过昂贵的训练循环。\n- **疯狂发明家灵感**：\n  1. **一个小实验**：拿一个极小的人工生命/神经元细胞自动机（Neural Cellular Automata），导出其 3x3 卷积核，让 LLM 通过文字描述直接修改这几组浮点数，观察生成画面的突变。\n  2. **一个中型项目**：**“无训练声音合成器补丁包”**——用微型 MLP 控制音频合成器参数，LLM 通过读取当前层权重并做矩阵重写，实现实时的声音风格瞬间跃迁。\n  3. **一个艺术/游戏/叙事方向**：赛博朋克游戏机制——黑客玩家操纵一个 LLM Agent，它不靠打字说服 NPC，而是直接在 NPC 的决策网络权重里“写入病毒数字”，让游戏 NPC 的行为产生肉眼可见的神经抽搐或认知错乱。\n- **对我项目的启发**：非常符合“极客+艺术”的特质。未来生成系统的控制接口可能不再是 prompt，而是直接跨越模型边界去干预微型模型的参数空间。\n- **今天是否值得深入研究**：是\n- **建议行动**：收藏（精读其权重表示与定位方法）\n\n---\n\n## 3. MetaEnv: 自动化合成具备“高规则复杂度”的虚拟世界\n- **来源**：arXiv cs.AI (候选 9)\n- **链接**：https://arxiv.org/abs/2612.17495\n- **一句话解释**：以往合成的 Agent 测试环境太单薄，MetaEnv 提出了一套自动扩展环境“世界复杂度”（规则数、状态依赖链、因果层级）的合成框架。\n- **它为什么重要**：生成几个工具 API 很简单，但生成一个像现实世界/复杂游戏那样“牵一发动全身”的状态机非常难。这为 Agent 演练和沙盒世界生成铺平了道路。\n- **技术趋势标签**：#世界生成 #状态机图谱 #模拟环境 #EmergentGameplay\n- **可复用模式**：**因果规则图生成链**。世界生成不是堆砌资产，而是生成一套有依赖关系的“状态转移契约（State Transitions）”。\n- **疯狂发明家灵感**：\n  1. **一个小实验**：让 LLM 输出一份包含 5 个互相依赖的逻辑物品与世界状态图（例如：水受热变蒸汽 -> 蒸汽推活塞 -> 活塞切断电路），自动编译成可运行的 Python 状态机。\n  2. **一个中型项目**：**“无限机制解谜生成器”**——在 Godot 或网页端，每次进入都由 LLM 生成一套全新物理/交互逻辑规则（不同于传统扫雷或推箱子），玩家和求解 Agent 一起摸索规则。\n  3. **一个艺术/游戏/叙事方向**：Minecraft 生态规则自演化模组。系统不只生成地形，每隔一段时间由 LLM 改变世界的微观物理规则（如重力判定、火焰蔓延因果链），玩家必须阅读遗迹中的“法则羊皮纸”来理解当前世界规律。\n- **对我项目的启发**：在做 Minecraft 或生成式游戏系统时，先用 spec 定义“因果规则拓扑”，比先做模型或贴图更具系统级游戏性。\n- **今天是否值得深入研究**：是\n- **建议行动**：收藏\n\n---\n\n## 4. context-mode: 本地无头检索，把工具海量日志彻底踢出 Context Window\n- **来源**：GitHub Trending (候选 7)\n- **链接**：https://github.com/mksglu/context-mode\n- **一句话解释**：一个本地插件，把所有命令行与工具输出拦截并存入本地 SQLite FTS5 全文索引，Agent 只保留上下文指针和查询接口，节省 99% 的 token。\n- **它为什么重要**：极为工程化且立竿见影。编码 Agent 运行一次 `pytest` 或 `grep` 往往会向上下文倾倒几千行无用日志导致“上下文腐烂（Context Rot）”，这个工具用传统的 FTS5 做了最优雅的物理隔离。\n- **技术趋势标签**：#Agent基础设施 #ContextEngineering #SQLiteFTS5 #极简架构\n- **可复用模式**：**外部感知下沉（Subconscious Buffering）**。环境产生的数据不直接进入智能体工作记忆，而是进入带全文检索的外部黑盒，Agent 只通过简短摘要和搜索指令主动调阅细节。\n- **疯狂发明家灵感**：\n  1. **一个小实验**：为你自己的本地脚本写一个 30 行的 Wrapper：拦截 Terminal 输出存入 SQLite，给大模型只返回一行 `Exit 0. 200 lines output indexed. Search key: xxx`。\n  2. **一个中型项目**：**“Agent 潜意识调试器”**——一个可视化的无头黑盒，展示 Agent 运行过程中产生的数十万字未直接进入 Context 的“感觉原始流”，并高亮被它检索调用的那 1%。\n  3. **一个艺术/游戏/叙事方向**：一个叙事游戏中的探案机器人，它拥有“照相式记忆”，但不能把所有细节挂在嘴边。玩家需要像给 SQLite 发起查询一样，向它询问特定关键词，它才会激活对应感官片段的回忆。\n- **对我项目的启发**：开发 LLM 工具链或 spec-driven agent 时，不要让工具的原生文本污染上下文。把“工具输出”当成“本地只读搜索引擎”，可以让小型廉价模型（如 Haiku / Qwen）发挥出顶级旗舰的推理耐久度。\n- **今天是否值得深入研究**：是\n- **建议行动**：试用（直接装进你的日常 Claude Code 或 CLI 工作流）\n\n---\n\n## 今日模式总结\n\n1. **环境与状态虚拟化（State Virtualization）**：智能体开发正从“单次 Prompt-Action 调用”走向“具有分支、回滚、快照能力的虚拟沙盒”。无论是 ToolVisor 的推测执行，还是 MetaEnv 的复杂规则生成，关键都在于**可回溯的状态机**。\n2. **上下文脱水与索引下沉（Context Decoupling）**：解决长上下文问题的最好方法不是扩大窗口，而是把原始噪点留在本地存储（如 SQLite FTS5），只把“符号指针”和“检索能力”交给模型。\n3. **跨模态参数干预（Weight Intervention）**：模型不仅能写代码，开始能够直接把网络权重当成可读写的数据结构（WSP）。这对混合架构与自适应小模型玩法打开了新维度。\n\n---\n\n## 今日可做小实验：Subconscious Terminal Proxy（Agent 潜意识终端代理）\n\n一个极简但能立刻优化你所有 Agent 体验的实验，2 小时内搞定。\n\n- **项目名**：`subconscious-cli`\n- **输入**：一段通常会让上下文爆炸的命令（例如 `git log -p -n 20` 或 `pip list`）。\n- **输出**：命令被静默执行，完整输出存入本地 SQLite，仅向 Agent 终端返回 1 行元数据及一条可在需要时追问的特定查询指令。\n- **技术栈**：Python, `sqlite3` (内置 FTS5 模块), `subprocess`\n- **第一步怎么做**：\n  1. 打开 Python，建立一个单文件脚本 `proxy.py`。\n  2. 创建内存/本地 SQLite 数据库，建立虚拟表：`CREATE VIRTUAL TABLE logs USING fts5(cmd, output);`。\n  3. 用 `subprocess.run(..., capture_output=True)` 捕获执行结果并 `INSERT` 到表中。\n  4. 控制台只打印：\n     ```text\n     [Executed: git log] Output: 842 lines. Status: SUCCESS.\n     To inspect, invoke: proxy.py --search \"<keyword>\"\n     ```\n  5. 把它作为一个自定义 tool 丢给你常用的 Agent（或 Cursor/Claude CLI），观察 token 消耗和模型推理专注度的变化。",
+  "gemini_success": true,
+  "telegram_sent": false,
+  "telegram_status": "failed",
+  "telegram_reason": "401 Client Error: Unauthorized for url: https://api.telegram.org/bot8650722899:AAHUD-aqNDB7NwiPiGq3R22MVp77Cr_5GEQ/sendMessage"
+}
