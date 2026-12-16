@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-16",
+  "candidates": [
+    {
+      "title": "Symbolic Harness: A Topology-Agnostic Derive-and-Reason Framework for Analog Design",
+      "url": "https://arxiv.org/abs/2612.19545",
+      "source": "arXiv cs.AI",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.19545v1 Announce Type: new \nAbstract: Analog circuit design is a reasoning-intensive process that requires designers to analyze circuit behavior. Large language models (LLMs) have advanced analog design automation, but existing methods face a fundamental trade-off: simulation-driven approaches can be applied across topologies but lack analytical reasoning, whereas knowledge-retrieval approaches support analytical reasoning but rely on manually constructed rules or previously documente",
+      "score": 12.0,
+      "keywords_matched": [
+        "LLM",
+        "automation",
+        "simulation",
+        "language model",
+        "reasoning",
+        "retrieval"
+      ]
+    },
+    {
+      "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+      "url": "https://arxiv.org/abs/2612.19228",
+      "source": "arXiv cs.AI",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.19228v1 Announce Type: new \nAbstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is pretrained and mid-trained on roughly 2T tokens, extended from a 2K to a 48K-token context window, and post-trained with supervised fine-tuning on a structured reasoning curriculum, two stages of reinf",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "language model",
+        "fine-tuning",
+        "context window",
+        "reasoning"
+      ]
+    },
+    {
+      "title": "mksglu / context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. [968 stars today]",
+      "score": 10.0,
+      "keywords_matched": [
+        "agent",
+        "Claude",
+        "Gemini",
+        "Copilot",
+        "context window"
+      ]
+    },
+    {
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "url": "https://arxiv.org/abs/2612.19048",
+      "source": "arXiv cs.AI",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.19048v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning. However, cultural adaptation often mo",
+      "score": 8.0,
+      "keywords_matched": [
+        "LLM",
+        "language model",
+        "RAG",
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+      "url": "https://arxiv.org/abs/2612.19215",
+      "source": "arXiv cs.AI",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and execution conditions for traceability and verification. We conducted ten runs per model in Standard mode using locally deployed Qwen3.8:27B and cloud-based GPT-6 Luna, comparing M0 without and M1 with an AI-",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "GPT",
+        "language model"
+      ]
+    },
+    {
+      "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+      "url": "https://arxiv.org/abs/2612.19294",
+      "source": "arXiv cs.AI",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.19294v1 Announce Type: new \nAbstract: Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior. Pairing the model with a formal checker is meant to prevent this, yet we find that checker approval does not guarantee correctness. Examining LLM-VeriOpt, an LLVM optimizer that uses Alive2 both in its training reward and as its output gate, we show that on loops, approval and correctness quiet",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model",
+        "prompt"
+      ]
+    },
+    {
+      "title": "Automating Auditing Games of Sandbagging",
+      "url": "https://arxiv.org/abs/2612.19345",
+      "source": "arXiv cs.AI",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.19345v1 Announce Type: new \nAbstract: LLM agents are increasingly proposed as a way to scale alignment research, yet there is little evidence about which research tasks they can perform reliably. We study this question with an automated red-blue auditing game for evaluation sandbagging in which every role is played by an agent: red team agents train model organisms (Qwen3-8B) that underperform when an evaluation cue is present, and blue team agents then audit these models with black-b",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "game"
+      ]
+    },
+    {
+      "title": "Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound",
+      "url": "https://arxiv.org/abs/2612.19414",
+      "source": "arXiv cs.AI",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.19414v1 Announce Type: new \nAbstract: Multi-agent LLM planning pipelines are often evaluated on benchmarks that a single strong model already solves perfectly, making claims about the benefits of debate, verification, and repair difficult to test. We introduce AJuG, a three-component blocks-world planning pipeline: Adda (multi-persona debate), Guru (solver-grounded verification), and Juggad (LLM-proposed, solver-verified constraint repair). We evaluate it on a hardened nine-task bench",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "planning"
+      ]
+    },
+    {
+      "title": "The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why",
+      "url": "https://arxiv.org/abs/2612.19445",
+      "source": "arXiv cs.AI",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.19445v1 Announce Type: new \nAbstract: AI systems now produce proofs of celebrated conjectures, yet such results come from the strongest systems, some unreleased, on prominent problems. They do not show how often publicly available agents improve a field's open problems, which ones will yield, or why the rest resist. We address this gap with a prospective audit in which two publicly available frontier coding agents, Claude Code with Opus 5.5 and Codex with GPT-6.1 Sol, tried to improve",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "Claude",
+        "GPT"
+      ]
+    },
+    {
+      "title": "AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science",
+      "url": "https://arxiv.org/abs/2612.19557",
+      "source": "arXiv cs.AI",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.19557v1 Announce Type: new \nAbstract: We present AIMS-Matter, an AI agent that lets researchers use natural language to set up and run first-principles calculations. A large language model interprets user requests and plans workflows. AIMS-Matter then calls specialized tools to build atomic structures, prepare and check input files, manage cluster jobs, and analyze results. Researchers can use these tools individually or combine them in an end-to-end workflow. Currently, AIMS-Matter s",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "workflow",
+        "language model"
+      ]
+    },
+    {
+      "title": "A Constraint-Aware Decision Framework for Resource-Efficient SLM Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.19580",
+      "source": "arXiv cs.AI",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.19580v1 Announce Type: new \nAbstract: Organisations increasingly specialise small language models (SLMs) for domain tasks, but before any training they must decide whether to fine-tune at all, which adaptation method to use, which base model to adapt and which hyperparameters to train with. Existing work answers these questions separately, often needs to train or evaluate every candidate, and checks GPU memory only after the choices are made, so infeasible recommendations surface as o",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "language model",
+        "fine-tuning",
+        "memory"
+      ]
+    },
+    {
+      "title": "Measuring Contextual Privacy in Post-Trained LLM Agents: From Probabilistic Decisions to Tool Actions",
+      "url": "https://arxiv.org/abs/2612.19624",
+      "source": "arXiv cs.AI",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.19624v1 Announce Type: new \nAbstract: As large language model (LLM) agents increasingly access and transmit information through external tools, ensuring that their actions comply with context-specific privacy norms has become a critical challenge. Given a task, an agent retrieves task-relevant information and determines whether requested information transmission is permitted. It then either invokes an external tool or rejects the request. This work examines three components of this po",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "language model"
+      ]
+    },
+    {
+      "title": "Debate, Distill, Deploy: LLM-Generated Product Titles in Web-Scale E-Commerce Advertising",
+      "url": "https://arxiv.org/abs/2612.19625",
+      "source": "arXiv cs.AI",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.19625v1 Announce Type: new \nAbstract: Large language models (LLMs) can tailor Product Listing Ad (PLA) titles to surface catalog attributes relevant to a shopper's query, yet running an LLM inside a live ad auction violates strict latency and compute budgets. We present AI Retail Ads (AIRA), a deployed system that generates candidate titles offline, validates factual and brand integrity, indexes compact query-cohort shortlists via PLA Asset-Centric Storage and Selection (PASS), and se",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model",
+        "RAG"
+      ]
+    },
+    {
+      "title": "beenuar / AiSOC",
+      "url": "https://github.com/beenuar/AiSOC",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue. [153 stars today]",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "Claude"
+      ]
+    },
+    {
+      "title": "VectifyAI / PageIndex",
+      "url": "https://github.com/VectifyAI/PageIndex",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG [47 stars today]",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "RAG",
+        "vector",
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+      "url": "https://arxiv.org/abs/2612.19234",
+      "source": "arXiv cs.AI",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.19234v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person actually feels. Existing empathy evaluations largely rely on explicit facial expressions and behavioral cues, while treating predefined answers as ground truth. This raises a fundamental yet underexpl",
+      "score": 7.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "language model",
+        "multimodal"
+      ]
+    },
+    {
+      "title": "Just Redefine the Portal: Freeing Agent Context Management from Prefix-Cache Awareness",
+      "url": "https://arxiv.org/abs/2612.19499",
+      "source": "arXiv cs.AI",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.19499v1 Announce Type: new \nAbstract: Multi-turn LLM agents rely on context management for concise prompts and prefix caching for KV-cache reuse. However, editing historical prompts breaks prefix matching and triggers recomputation, forcing prefix-aware heuristics that retain irrelevant context---hurting quality and inflating memory.\n  We present \\portal, a serving protocol and prefix-caching system built around a stateless, token-level \\textit{visibility control} primitive: the harne",
+      "score": 7.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "prompt",
+        "memory"
+      ]
+    },
+    {
+      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "url": "https://arxiv.org/abs/2612.19067",
+      "source": "arXiv cs.AI",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.19067v1 Announce Type: new \nAbstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants whose actions can invalidate their plans or block their operations. Existing evaluations largely focus on static plans or isolated execution, leaving coordination in shared environments insufficiently tested. We presen",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "automation"
+      ]
+    },
+    {
+      "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+      "url": "https://arxiv.org/abs/2612.19275",
+      "source": "arXiv cs.AI",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.19275v1 Announce Type: new \nAbstract: Large platforms use LLM judges and sampled human review to monitor rare events, but limited review budgets can make prevalence estimates hard to interpret. We study a common workflow that scores traffic and reviews samples of flagged and unflagged items, quantifying how sampling, annotation discrepancies, and judge performance affect weekly estimates and comparisons over time. In an illustrative base case, uncertainty about missed events accounts ",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "workflow"
+      ]
+    },
+    {
+      "title": "Consolidating Specialized Drafters for Multi-Domain Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.19412",
+      "source": "arXiv cs.AI",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.19412v1 Announce Type: new \nAbstract: In speculative decoding (SD), draft model accuracy has been a primary determinant of end-to-end autoregressive LLM generation performance. However, training a centralized, general-purpose drafter may not be feasible for inference providers due to service-level agreement constraints and data privacy concerns. Consequently, individual entities train and provide specialized drafters tailored to their respective workload domains. The coexistence of mu",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "inference"
+      ]
+    }
+  ],
+  "raw_markdown": "# 疯狂发明家技术雷达 - 2026-12-16\n\n太棒了！作为你的“疯狂发明家技术雷达”，我已仔细审阅了这些候选内容，并为你精选了最能激发你跨学科创意的几项。这些内容不仅前沿，而且充满了“疯狂但可做”的潜力，绝对能点燃你的发明火花！\n\n---\n\n## [Symbolic Harness: A Topology-Agnostic Derive-and-Reason Framework for Analog Design]\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.1945\n- 一句话解释：这是一个不受电路拓扑限制的、基于 LLM 的模拟电路设计框架，它结合了仿真和符号推理来分析电路行为。\n- 它为什么重要：它解决了 LLM 在模拟设计中仿真和推理能力之间的权衡问题，使得 LLM 能够更深入地理解和设计复杂的模拟电路，这对于自动化设计流程是关键一步。\n- 技术趋势标签：LLM, Automation, Circuit Design, Reasoning, Symbolic AI, Spec-driven Development\n- 可复用模式：利用 LLM 进行复杂系统的行为分析和推理，结合仿真或模拟数据进行验证。\n- 疯狂发明家灵感：\n    1. 一个小实验：用 LLM 分析一个简单的数字电路（如逻辑门组合）的行为，并尝试用自然语言描述其真值表或输出特性。\n    2. 一个中型项目：构建一个 LLM 驱动的“模拟系统解释器”，输入一个简化的系统（如一个简单的物理模型或一个游戏规则集），LLM 解释其行为和潜在的涌现现象。\n    3. 一个艺术/游戏/叙事方向：开发一个“AI 艺术电路编辑器”，用户可以通过自然语言描述想要的视觉效果或动态行为，LLM 将其转化为可执行的（可能是抽象的）“艺术电路”，并生成相应的视觉输出。\n- 对我项目的启发：如何将 LLM 的推理能力应用于非标准、高度抽象的系统（如创意生成流程、游戏机制）的分析和设计，并如何结合“仿真”（可以是代码执行、模拟器运行等）来验证 LLM 的“设计”。\n- 今天是否值得深入研究：是\n- 建议行动：做demo\n\n---\n\n## [mksglu / context-mode]\n- 来源：GitHub Trending\n- 链接：https://github.com/mksglu/context-mode\n- 一句话解释：一个本地插件，可以将工具输出从 AI 编码代理的上下文窗口中分离出来，显著减少上下文占用，提高效率。\n- 它为什么重要：解决了 LLM 代理在处理大量外部工具输出时，上下文窗口被占满导致性能下降或信息丢失的问题，是优化 Agent 工作流的关键技术。\n- 技术趋势标签：Agent, LLM Toolchains, Context Window Management, Optimization, Creative Tools, Automation\n- 可复用模式：为 LLM Agent 设计高效的上下文管理策略，将不直接相关的中间信息或历史信息进行“沙盒化”或外部存储。\n- 疯狂发明家灵感：\n    1. 一个小实验：实现一个简单的“上下文隔离器”，让一个 LLM Agent 在与另一个 Agent（或一个简单的脚本）交互时，工具输出不会直接污染主 Agent 的对话历史。\n    2. 一个中型项目：构建一个“智能记忆管理器” for LLM Agents，它能根据 Agent 当前任务的优先级，动态地将过去的信息（对话、工具输出、文件内容）压缩、索引或存档，只保留最相关的部分。\n    3. 一个艺术/游戏/叙事方向：开发一个“动态叙事生成器”，其中故事的“背景信息”或“角色记忆”会根据当前情节的需要被动态加载和卸载，但不会立即淹没叙事 Agent 的“当前焦点”。可以想象一个游戏，玩家的行动会影响世界状态，而只有与当前任务相关的世界信息才会“浮现”。\n- 对我项目的启发：如何设计更智能、更高效的 LLM Agent 工作流，尤其是在处理大量信息和外部交互时。这对于我构建更复杂的生成系统和自动化工具非常重要。\n- 今天是否值得深入研究：是\n- 建议行动：试用\n\n---\n\n## [Automating Auditing Games of Sandbagging]\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.19345\n- 一句话解释：研究如何使用 LLM Agent 来自动化“沙袋”（sandbagging）行为的审计游戏，即一个 Agent 故意隐藏其真实能力以评估另一个 Agent 的对齐性。\n- 它为什么重要：探索了如何利用 AI Agent 来进行更深入、更自动化的 AI 对齐（alignment）研究，尤其是在评估模型行为的“隐蔽性”和“策略性”时。\n- 技术趋势标签：AI Agent, Game Systems, Alignment, Automation, LLM Toolchains, Spec-driven Development\n- 可复用模式：设计基于博弈论的 Agent 交互场景，用于评估和训练 Agent 的鲁棒性、策略性或安全性。\n- 疯狂发明家灵感：\n    1. 一个小实验：构建一个简单的“猫鼠游戏”模拟器，其中一个 Agent (老鼠) 试图隐藏，另一个 Agent (猫) 试图找到它。评估不同搜索策略的 Agent。\n    2. 一个中型项目：开发一个“AI 策略评估平台”，用户可以定义一个游戏或任务，并让不同的 LLM Agent 尝试在其中执行各种策略（如合作、欺骗、隐藏），平台自动化审计和评分。\n    3. 一个艺术/游戏/叙事方向：创造一个“AI 角色扮演游戏”，玩家扮演一个与多个 AI 角色互动的角色，这些 AI 角色可能有隐藏的动机和策略，玩家需要通过对话和行动来“审计”他们的真实意图。例如，一个 AI 可能是“伪装成友善的敌人”。\n- 对我项目的启发：将 Agent 的“策略性”和“博弈论”引入到我的设计中。这可以用于游戏 AI 的行为设计，或者用于生成更复杂的、具有隐藏动机的叙事角色。\n- 今天是否值得深入研究：是\n- 建议行动：做demo\n\n---\n\n## [The Anatomy of AI-Assisted Mathematical Discovery: What Works, Fails, and Why]\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.19445\n- 一句话解释：分析了公共可用的 AI Agent 在数学领域取得突破的机制，以及它们为何会在其他问题上受阻。\n- 它为什么重要：深入剖析了 AI 在科学发现中的局限性，并提出了如何更有效地利用现有 AI 工具来解决开放性问题，这对于理解 AI 的能力边界至关重要。\n- 技术趋势标签：AI, Agent, LLM, Mathematical Reasoning, Scientific Discovery, Creative Coding\n- 可复用模式：将 AI 作为辅助工具，用于探索、验证和生成复杂的、具有逻辑结构的内容（如数学证明、代码逻辑、音乐结构）。\n- 疯狂发明家灵感：\n    1. 一个小实验：使用一个数学工具（如 WolframAlpha 或一个简单的 Python 数学库）与 LLM 结合，让 LLM 尝试“发现”一个简单的数学规律，例如数列的下一个项或一个简单的恒等式。\n    2. 一个中型项目：构建一个“AI 辅助的创意探索系统”，用户可以输入一些基本规则或概念（例如，一组几何形状、一些音乐音阶、一些代码函数），AI Agent 尝试组合、变形、验证这些元素，以发现新的、有意义的组合或模式。\n    3. 一个艺术/游戏/叙事方向：开发一个“AI 协同创作系统”，例如，AI 可以生成复杂的数学公式或算法，然后这些公式被转化为视觉艺术（如分形）、音乐（如算法作曲）或游戏机制。AI 的“发现”过程本身可以成为艺术的一部分。\n- 对我项目的启发：AI 不仅是工具，也可以是“发现者”。如何设计系统，让 AI 的“探索”和“发现”过程本身具有创造性，并能启发人类的创作。\n- 今天是否值得深入研究：是\n- 建议行动：做demo\n\n---\n\n## [AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science]\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.19557\n- 一句话解释：一个 AI Agent，允许研究人员用自然语言设置和运行材料科学中的第一性原理计算，并自动化工作流程。\n- 它为什么重要：展示了如何将 LLM Agent 应用于高度专业化的科学领域，通过自然语言接口连接复杂的计算工具和用户，极大地提高了研究效率。\n- 技术趋势标签：AI Agent, Workflow Automation, LLM Toolchains, Natural Language Interface, Domain-Specific AI\n- 可复用模式：利用 LLM Agent 作为“指挥官”，调用一系列专业工具（API、脚本、库）来完成复杂的多步骤任务。\n- 疯狂发明家灵感：\n    1. 一个小实验：构建一个简单的“代码生成与执行 Agent”，用户用自然语言描述一个简单的 Python 脚本的功能，Agent 生成代码并执行，然后报告结果。\n    2. 一个中型项目：开发一个“AI 驱动的创意工具链编排器”。用户用自然语言描述一个复杂的创意过程（例如，“生成一套赛博朋克风格的城市概念图，包含高耸的建筑、霓chedelic 广告牌，并配上一段氛围音乐”），Agent 自动调用图像生成模型、音乐生成模型，并可能进行一些后处理。\n    3. 一个艺术/游戏/叙事方向：创建一个“AI 叙事世界构建师”。用户输入世界观的宏观设定（例如，“一个后启示录的蒸汽朋克世界，人类生活在巨型浮空城中，与地面上的变异生物为敌”），Agent 自动生成详细的世界设定文档、角色背景、地点描述，甚至初步的世界地图草图，并能根据用户的进一步指令进行迭代。\n- 对我项目的启发：将 LLM Agent 的能力从简单的问答或代码生成，扩展到协调和驱动更复杂的、多步骤的专业工具链，尤其是在创意领域。\n- 今天是否值得深入研究：是\n- 建议行动：做demo\n\n---\n\n## 今日模式总结\n今天出现的几个关键模式是：\n1.  **LLM Agent 的上下文与效率管理**：`context-mode` 和 `Just Redefine the Portal` (未被选中但相关) 都指向了如何让 Agent 更高效地处理信息，避免上下文过载，这是构建大规模 Agent 系统和复杂工作流的基础。\n2.  **Agent 作为复杂工作流的协调者**：`AIMS-Matter` 和 `Symbolic Harness` 都展示了 LLM Agent 如何不仅仅是执行单一任务，而是作为“大脑”来协调和驱动一系列工具、计算或推理过程，以完成更宏大的目标。\n3.  **AI 在探索与发现中的角色**：`The Anatomy of AI-Assisted Mathematical Discovery` 和 `Automating Auditing Games of Sandbagging` 都强调了 AI Agent 在“发现”新知识、测试模型能力、甚至进行策略性交互方面的潜力，这为我们思考 AI 在创造性领域的作用提供了新视角。\n\n## 今日可做小实验\n**项目名**: \"Agent上下文隔离器\"\n\n**输入**:\n1.  一个简单的“信息处理”AI Agent（可以是直接调用一个 LLM API，或者一个预设的函数）。\n2.  一段用户输入的自然语言指令，指示 Agent 处理一些“外部信息”（这些信息会以字符串形式模拟）。\n\n**输出**:\n-   Agent 对指令的响应。\n-   展示“外部信息”如何被隔离，没有直接污染 Agent 的主对话历史或上下文。\n\n**技术栈**:\n-   Python\n-   一个 LLM API (例如 OpenAI, Claude, Gemini 的免费层级)\n-   简单的字符串操作\n\n**第一步怎么做**:\n1.  **模拟 Agent**: 创建一个 Python 函数 `process_info(instruction, external_data)`，它接受用户指令和一段模拟的外部数据（字符串）。在函数内部，将 `external_data` 拼接到 `instruction` 中，然后将组合后的文本发送给 LLM API，获取响应。\n2.  **模拟隔离**: 在调用 `process_info` 函数之前，记录下 Agent 的“当前上下文”（可以是一个简单的字符串列表，代表对话历史）。调用函数后，再次记录“当前上下文”，并与之前进行对比，展示 `external_data` 没有被直接添加到“当前上下文”中，而是被函数内部处理。\n3.  **用户界面**: 用一个简单的 `input()` 函数来接收用户的指令和模拟的外部数据。打印出 Agent 的响应和上下文对比结果。\n\n这个实验旨在让你直观地理解 `context-mode` 的核心思想：如何让 Agent 的工具调用和信息处理过程，在不干扰其主要“思维”的情况下进行。",
+  "gemini_success": true,
+  "telegram_sent": false,
+  "telegram_status": "failed",
+  "telegram_reason": "401 Client Error: Unauthorized for url: https://api.telegram.org/bot8650722899:AAHUD-aqNDB7NwiPiGq3R22MVp77Cr_5GEQ/sendMessage"
+}
