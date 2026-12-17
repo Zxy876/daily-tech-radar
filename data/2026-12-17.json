@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-17",
+  "candidates": [
+    {
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "url": "https://arxiv.org/abs/2612.22966",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.22966v1 Announce Type: new \nAbstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather",
+      "score": 14.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "language model",
+        "RAG",
+        "prompt",
+        "retrieval"
+      ]
+    },
+    {
+      "title": "promptfoo / promptfoo",
+      "url": "https://github.com/promptfoo/promptfoo",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic. [52 stars today]",
+      "score": 14.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "Claude",
+        "Gemini",
+        "GPT",
+        "RAG",
+        "prompt"
+      ]
+    },
+    {
+      "title": "VeriMA: Memory-Enhanced LLM Agents for Verilog Code Generation",
+      "url": "https://arxiv.org/abs/2612.23601",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.23601v1 Announce Type: new \nAbstract: LLM-based Verilog code generation has shown promise in reducing manual hardware design effort, but current agent-based systems still struggle with complex Register-Transfer Level (RTL) tasks. Simulation feedback is often routed as raw failure information, repairs are weakly grounded in signal behavior, and iterative debugging can revisit ineffective edits. We propose VeriMA, a memory-enhanced multi-agent framework for RTL generation built around r",
+      "score": 12.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "simulation",
+        "code generation",
+        "memory"
+      ]
+    },
+    {
+      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+      "url": "https://arxiv.org/abs/2612.22994",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.22994v1 Announce Type: new \nAbstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expressed in natural language (NL) into formal representations and a symbolic solver to reason over these representations. However, even when individual NL statements are faithfully formalized, their semantically related ex",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "neural",
+        "language model",
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention",
+      "url": "https://arxiv.org/abs/2612.23088",
+      "source": "arXiv cs.LG",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.23088v1 Announce Type: new \nAbstract: Large language models (LLMs) increasingly serve as general-purpose reasoning engines, yet they remain unreliable on graph computation tasks whose inputs are discrete, permutation-equivalent, and algorithmic. We propose TRACER, a post-training framework that turns LLMs into native graph computational solvers. Our central thesis is that graph computation failures arise from mismatches within the Transformer computation itself: token order obscures g",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "transformer",
+        "language model",
+        "reasoning"
+      ]
+    },
+    {
+      "title": "TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making",
+      "url": "https://arxiv.org/abs/2612.23566",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.23566v1 Announce Type: new \nAbstract: Autonomous financial trading aims to make market-informed decisions that generate returns, imposing two competing requirements on large language model (LLM)-based agents: adapting to the external market dynamism of each trading day while preserving internal logic fidelity in how specialist analyses are combined. Existing methods either rely on predefined workflows, which limits their adaptability to dynamic market conditions, or employ flexible mu",
+      "score": 9.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "workflow",
+        "language model",
+        "autonomous"
+      ]
+    },
+    {
+      "title": "NeMo Safe Synthesizer: Multimodal Synthetic Time Series Generation for Sensitive Data",
+      "url": "https://arxiv.org/abs/2612.23422",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.23422v1 Announce Type: new \nAbstract: Sequential datasets that combine structured events and natural language support industrial forecasting, workflow modeling, and agentic AI, but sensitive content often prevents their reuse. We present NeMo Safe Synthesizer, an open-source library for generating ordered mixed-type records under a shared schema. It jointly models numeric, categorical, and free-form text fields, preserves within-entity order, and supports training and generation in cu",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "workflow",
+        "multimodal"
+      ]
+    },
+    {
+      "title": "MANTA: Medical Answers, Natively from Text And images",
+      "url": "https://arxiv.org/abs/2612.23439",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.23439v1 Announce Type: new \nAbstract: Medical AI systems routinely face decisions over a closed set of answers, such as whether an abnormal finding is present or which diagnosis fits a case. Generative language models, however, answer such questions in free text that must be parsed, and they lack the calibrated confidence needed to handle uncertain cases. We address both limitations with MANTA, a family of multimodal decision models. MANTA takes a case (text, images, or both) with its",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "language model",
+        "multimodal",
+        "generative"
+      ]
+    },
+    {
+      "title": "How Far Can Associative Learning Take a Pretrained Language Model?",
+      "url": "https://arxiv.org/abs/2612.23547",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.23547v1 Announce Type: new \nAbstract: Recent in-place inference-time training methods on Large Language Models (LLMs) have demonstrated improved long-context reading comprehension and basic fact recall. These inference-time training methods update the MLP's incoming weights as soon as its activations are computed, learning by strengthening associations between concepts in the text, rather than through prediction error. This raises the question: how far can associative learning take an",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model",
+        "inference"
+      ]
+    },
+    {
+      "title": "How Far Must Gradients Travel in Fast-Weight Language Models?",
+      "url": "https://arxiv.org/abs/2612.23341",
+      "source": "arXiv cs.LG",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.23341v1 Announce Type: new \nAbstract: Linear-time fast-weight language models compress context into a fixed $O(1)$ inference state, yet standard training backpropagates across all $L$ tokens, incurring $O(L)$ activation memory or multi-pass checkpointing. We ask how far temporal gradients must travel when exact forward memory crosses $C$-token chunks while backward gradients stop at chunk boundaries via \\texttt{stop\\_gradient}. Under this decoupled regime (\\textbf{DUCK}: \\textbf{D}eco",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "language model",
+        "inference",
+        "memory"
+      ]
+    },
+    {
+      "title": "beenuar / AiSOC",
+      "url": "https://github.com/beenuar/AiSOC",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue. [54 stars today]",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "Claude"
+      ]
+    },
+    {
+      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+      "url": "https://arxiv.org/abs/2612.22981",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.22981v1 Announce Type: new \nAbstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot observations, keyboard-and-mouse control, and native outcome verificatio",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "game"
+      ]
+    },
+    {
+      "title": "Seeing Between the Lines: Measuring Visual Similarity from Text Alone",
+      "url": "https://arxiv.org/abs/2612.23330",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.23330v1 Announce Type: new \nAbstract: Multimodal embedding models align images with their textual descriptions, suggesting that they should also capture visual similarity between texts. Surprisingly, we show that this is often not the case: existing models struggle to distinguish visually consequential changes from textually specific but perceptually minor details. We formalize this capability as a new task, visual similarity between texts, and introduce VISTA (Visual Similarity from ",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "multimodal",
+        "embedding"
+      ]
+    },
+    {
+      "title": "Understanding LLM Failures in Cyberbullying Detection and Participant-Role Classification",
+      "url": "https://arxiv.org/abs/2612.23378",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.23378v1 Announce Type: new \nAbstract: Reliable cyberbullying analysis requires not only detecting harmful interactions but also identifying each participant's role. We evaluate large language models (LLMs) on these tasks by comparing model-generated annotations with human annotations of Instagram conversations under a multi-role classification scheme. Our accountability-oriented evaluation combines quantitative mismatch analysis, qualitative failure analysis, model-reported certainty,",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model"
+      ]
+    },
+    {
+      "title": "Using Metareasoning for Strategy Guidance during Troubleshooting",
+      "url": "https://arxiv.org/abs/2612.23505",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.23505v1 Announce Type: new \nAbstract: Troubleshooting, the ability to identify and repair faults, is an essential capability of intelligent agents. Existing SoA computational approaches focus on single strategies selected to match the fault class when it is known a priori. To address novel faults, when the class is unknown beforehand, an agent must consider multiple strategies, but selecting the right one is challenging given the unknowns. Inspired by human troubleshooters, we look to",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
+      "url": "https://arxiv.org/abs/2612.23541",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.23541v1 Announce Type: new \nAbstract: Frontier AI companies are increasingly using AI agents to conduct research, run experiments, and train new models. As AI agents take on more research and engineering work, human auditors face a growing volume of increasingly complex records, including agentic traces of model reasoning, tool calls, and environment outputs. Meanwhile, the rapid pace of AI development means that audit findings can quickly become outdated. How can independent oversigh",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "reasoning"
+      ]
+    },
+    {
+      "title": "UniMS: Unified Bidirectional Modeling of Molecules and Mass Spectra",
+      "url": "https://arxiv.org/abs/2612.23572",
+      "source": "arXiv cs.AI",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.23572v1 Announce Type: new \nAbstract: Identifying unknown small molecules from tandem mass spectra and predicting spectra from molecular structures are complementary tasks with conflicting representation requirements: identification benefits from robustness to changing experimental conditions, whereas simulation must capture how collision energy and ionization chemistry alter fragmentation. Existing approaches typically train separate specialist models--often chaining external formula",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "simulation",
+        "RAG"
+      ]
+    },
+    {
+      "title": "Asymmetric 2D Transform-Coding Autoencoders for Low-Compute LLM Weight Compression",
+      "url": "https://arxiv.org/abs/2612.23087",
+      "source": "arXiv cs.LG",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.23087v1 Announce Type: new \nAbstract: Compressing the weights of Large Language Models (LLMs) with learned autoencoders promises a single tiny shared codec instead of per-layer codebooks or heavy matrix factorizations. However, we identify two barriers that limit naive weight autoencoders: (1) continuous dimensionality-reducing bottlenecks (2x latent reduction in FP16) hit an information-theoretic approx 3.01 dB Signal-to-Noise Ratio (SNR) ceiling because trained LLM weight tiles are ",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model"
+      ]
+    },
+    {
+      "title": "B-PAC: Training Ten Million Logic Gates Without Real Numbers",
+      "url": "https://arxiv.org/abs/2612.23184",
+      "source": "arXiv cs.LG",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.23184v1 Announce Type: new \nAbstract: Logic gate networks run fast at inference with multiplier-free bitwise operations, yet training them typically relies on floating-point optimization. Continuous relaxations can require tens of gigabytes of memory at million-gate scale, whereas many existing discrete $\\{0, 1\\}$ methods either use a single gate primitive or have been demonstrated only on circuits with a few thousand gates. We present \\textbf{\\method}\\anon{\\codefootnote}{} (\\textbf{B",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "inference",
+        "memory"
+      ]
+    },
+    {
+      "title": "CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining",
+      "url": "https://arxiv.org/abs/2612.23219",
+      "source": "arXiv cs.LG",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.23219v1 Announce Type: new \nAbstract: Alpha mining aims to discover valuable predictive signals from financial markets, yet the high dimensionality, time-varying volatility, heavy-tailed, and low signal-to-noise ratio of markets make it challenging to find profitable alphas that remain effective beyond the period in which they are discovered. Existing LLM-based methods either orchestrate frozen, typically proprietary LLMs in multi-agent frameworks, accumulating experience in external ",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM"
+      ]
+    }
+  ],
+  "raw_markdown": "# 疯狂发明家技术雷达 - 2026-12-17\n\n> ⚠️ AI 分析失败：HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)\n\n## 今日候选内容（原始抓取，未经 AI 分析）\n\n### An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.22966\n- 摘要：arXiv:2612.22966v1 Announce Type: new \nAbstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational\n- 关键词：AI, agent, LLM, language model, RAG, prompt, retrieval\n\n### promptfoo / promptfoo\n- 来源：GitHub Trending TypeScript\n- 链接：https://github.com/promptfoo/promptfoo\n- 摘要：Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropi\n- 关键词：AI, agent, Claude, Gemini, GPT, RAG, prompt\n\n### VeriMA: Memory-Enhanced LLM Agents for Verilog Code Generation\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.23601\n- 摘要：arXiv:2612.23601v1 Announce Type: new \nAbstract: LLM-based Verilog code generation has shown promise in reducing manual hardware design effort, but current agent-based systems still struggle with complex Register-Transfer Level (RTL) tasks. Simulatio\n- 关键词：AI, agent, LLM, simulation, code generation, memory\n\n### Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.22994\n- 摘要：arXiv:2612.22994v1 Announce Type: new \nAbstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM\n- 关键词：AI, LLM, neural, language model, reasoning\n\n### Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention\n- 来源：arXiv cs.LG\n- 链接：https://arxiv.org/abs/2612.23088\n- 摘要：arXiv:2612.23088v1 Announce Type: new \nAbstract: Large language models (LLMs) increasingly serve as general-purpose reasoning engines, yet they remain unreliable on graph computation tasks whose inputs are discrete, permutation-equivalent, and algori\n- 关键词：AI, LLM, transformer, language model, reasoning\n\n### TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.23566\n- 摘要：arXiv:2612.23566v1 Announce Type: new \nAbstract: Autonomous financial trading aims to make market-informed decisions that generate returns, imposing two competing requirements on large language model (LLM)-based agents: adapting to the external marke\n- 关键词：AI, agent, LLM, workflow, language model, autonomous\n\n### NeMo Safe Synthesizer: Multimodal Synthetic Time Series Generation for Sensitive Data\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.23422\n- 摘要：arXiv:2612.23422v1 Announce Type: new \nAbstract: Sequential datasets that combine structured events and natural language support industrial forecasting, workflow modeling, and agentic AI, but sensitive content often prevents their reuse. We present N\n- 关键词：AI, agent, workflow, multimodal\n\n### MANTA: Medical Answers, Natively from Text And images\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.23439\n- 摘要：arXiv:2612.23439v1 Announce Type: new \nAbstract: Medical AI systems routinely face decisions over a closed set of answers, such as whether an abnormal finding is present or which diagnosis fits a case. Generative language models, however, answer such\n- 关键词：AI, language model, multimodal, generative\n\n### How Far Can Associative Learning Take a Pretrained Language Model?\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.23547\n- 摘要：arXiv:2612.23547v1 Announce Type: new \nAbstract: Recent in-place inference-time training methods on Large Language Models (LLMs) have demonstrated improved long-context reading comprehension and basic fact recall. These inference-time training method\n- 关键词：AI, LLM, language model, inference\n\n### How Far Must Gradients Travel in Fast-Weight Language Models?\n- 来源：arXiv cs.LG\n- 链接：https://arxiv.org/abs/2612.23341\n- 摘要：arXiv:2612.23341v1 Announce Type: new \nAbstract: Linear-time fast-weight language models compress context into a fixed $O(1)$ inference state, yet standard training backpropagates across all $L$ tokens, incurring $O(L)$ activation memory or multi-pas\n- 关键词：AI, language model, inference, memory\n\n### beenuar / AiSOC\n- 来源：GitHub Trending Python\n- 链接：https://github.com/beenuar/AiSOC\n- 摘要：Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cur\n- 关键词：AI, agent, LLM, Claude\n\n### Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.22981\n- 摘要：arXiv:2612.22981v1 Announce Type: new \nAbstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the d\n- 关键词：AI, agent, game\n\n### Seeing Between the Lines: Measuring Visual Similarity from Text Alone\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.23330\n- 摘要：arXiv:2612.23330v1 Announce Type: new \nAbstract: Multimodal embedding models align images with their textual descriptions, suggesting that they should also capture visual similarity between texts. Surprisingly, we show that this is often not the case\n- 关键词：AI, multimodal, embedding\n\n### Understanding LLM Failures in Cyberbullying Detection and Participant-Role Classification\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.23378\n- 摘要：arXiv:2612.23378v1 Announce Type: new \nAbstract: Reliable cyberbullying analysis requires not only detecting harmful interactions but also identifying each participant's role. We evaluate large language models (LLMs) on these tasks by comparing model\n- 关键词：AI, LLM, language model\n\n### Using Metareasoning for Strategy Guidance during Troubleshooting\n- 来源：arXiv cs.AI\n- 链接：https://arxiv.org/abs/2612.23505\n- 摘要：arXiv:2612.23505v1 Announce Type: new \nAbstract: Troubleshooting, the ability to identify and repair faults, is an essential capability of intelligent agents. Existing SoA computational approaches focus on single strategies selected to match the faul\n- 关键词：AI, agent, reasoning\n\n---\n\n> 请配置 `GEMINI_API_KEY` 后重新运行以获取完整分析。",
+  "gemini_success": false,
+  "telegram_sent": false,
+  "telegram_status": "failed",
+  "telegram_reason": "401 Client Error: Unauthorized for url: https://api.telegram.org/bot8650722899:AAHUD-aqNDB7NwiPiGq3R22MVp77Cr_5GEQ/sendMessage"
+}
