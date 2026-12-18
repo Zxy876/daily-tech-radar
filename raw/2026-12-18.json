@@ -1,0 +1,293 @@
+[
+  {
+    "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+    "url": "https://arxiv.org/abs/2612.25247",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.25247v1 Announce Type: new \nAbstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requirements. Although existing TCAD agents have established an initial paradigm for natural-language-driven device optimization using large language models, their heavy reliance on domain-specific fine-tuning and fixed prompting workflows makes preliminary data preparation laborious. With the rapid develop",
+    "score": 14.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "workflow",
+      "automation",
+      "language model",
+      "fine-tuning",
+      "prompt"
+    ]
+  },
+  {
+    "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+    "url": "https://arxiv.org/abs/2612.25217",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.25217v1 Announce Type: new \nAbstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical performance. Here we present AIDE, an autonomous multi-agent framework in which large language models and vision-language models drive an end-to-end reasoning-simulation-optimization loop, coupling finite-e",
+    "score": 12.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "simulation",
+      "language model",
+      "autonomous",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+    "url": "https://arxiv.org/abs/2612.25152",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.25152v1 Announce Type: new \nAbstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and distribute the resulting reasoning subtasks across a multi-agent system. However, the effectiveness of this divide-and-conquer strategy depends critically on graph partitioning and ta",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "language model",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "Can LLMs Plan Without PDDL Post-Training?",
+    "url": "https://arxiv.org/abs/2612.25471",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.25471v1 Announce Type: new \nAbstract: In the last few years, large language models (LLMs) have improved their capabilities in PDDL planning. The main driver of this improvement is the so-called post-training of reasoning models: LLMs trained with chain-of-thought supervision and reinforcement learning as a later stage of their training. Previous work has often suggested that these improvements come from memorization or heavy exposure to PDDL tasks during training. However, very little",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "language model",
+      "reasoning",
+      "planning"
+    ]
+  },
+  {
+    "title": "CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers",
+    "url": "https://arxiv.org/abs/2612.25814",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.25814v1 Announce Type: new \nAbstract: Diffusion Transformers (DiTs) with full spatiotemporal attention achieve high-fidelity video and audiovisual generation, yet quadratic cost overlong token sequences dominates inference latency. Because attention weights concentrate on a small fraction of critical tokens, sparse attentionaccelerates generation by skipping negligible query-key pairs. Existing video DiT methods primarily select coarse token blocks; because criticaltokens are scattere",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "transformer",
+      "diffusion",
+      "multimodal",
+      "inference"
+    ]
+  },
+  {
+    "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
+    "url": "https://arxiv.org/abs/2612.25837",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.25837v1 Announce Type: new \nAbstract: A robot that handles objects needs some working knowledge of how they behave, and most language systems were not built for that. We ask whether an off-the-shelf large language model (LLM), given the right scaffolding, can act as a physical reasoning engine for robotics without any specialized training. We built a 200-case benchmark covering ten physics domains from manipulation and locomotion, and specified nine agent architectures, of which seven",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "language model",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems",
+    "url": "https://arxiv.org/abs/2612.26013",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.26013v1 Announce Type: new \nAbstract: In large language model (LLM)-based multi-agent systems, early errors propagate across turns before task failure. Failure attribution identifies the responsible agent (WHO) for the earliest decisive error and its fault step (WHEN). However, existing methods require repeated LLM queries, ground-truth task answers, task re-execution, LLM fine-tuning, or internal access without modeling observable step transitions. In this work, we propose ModCue, a ",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "language model",
+      "fine-tuning"
+    ]
+  },
+  {
+    "title": "Calibrating Agentic LLMs for Clinical Prediction",
+    "url": "https://arxiv.org/abs/2612.25160",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.25160v1 Announce Type: new \nAbstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk) remains largely unknown. This gap limits their use in high-stakes medical settings, where well-calibrated risk estimates are essential for guiding",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "language model"
+    ]
+  },
+  {
+    "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+    "url": "https://arxiv.org/abs/2612.25198",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.25198v1 Announce Type: new \nAbstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchical rubrics, but creating them is expensive and difficult to scale. A rubric-generation agent could automate this process, yet its quality would ordinarily depend on a manually designed prompt and workf",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "workflow",
+      "prompt"
+    ]
+  },
+  {
+    "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
+    "url": "https://arxiv.org/abs/2612.25402",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.25402v1 Announce Type: new \nAbstract: Legal article retrieval remains challenging because users often describe legal problems using informal and context-dependent language, whereas legal statutes rely on formal and abstract terminology. Existing retrieval approaches mainly focus on textual similarity and struggle to bridge the gap between user expressions, statutory language, and practical legal knowledge. This study proposes Collaborative Legal Agent Retrieval via term Expansion and ",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "memory",
+      "retrieval"
+    ]
+  },
+  {
+    "title": "Aligning scientific language-model agents at methodological decision points",
+    "url": "https://arxiv.org/abs/2612.25625",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.25625v1 Announce Type: new \nAbstract: Scientific agents built from large language models (LLMs) can run a workflow without error and report a plausible result even when the method they chose is not the one scientific best practice calls for, resulting in grossly incorrect reported values and scientific misinterpretations by the agent. We show that this misalignment grows with realistic use. In particular, superficially valid but scientifically ill-suited approaches can overshadow the ",
+    "score": 8.0,
+    "keywords_matched": [
+      "agent",
+      "LLM",
+      "workflow",
+      "language model"
+    ]
+  },
+  {
+    "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+    "url": "https://arxiv.org/abs/2612.25663",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.25663v1 Announce Type: new \nAbstract: Automated harness optimization is a central research direction in the recursive self-improvement (RSI) of large language model (LLM) agents, aiming to improve agent capabilities through iterative harness modifications without updating model weights. In practice, however, Agent RSI must balance multiple competing objectives, including task utility, safety, token consumption, and tool-call cost. This raises two fundamental questions: (1) Can existin",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "language model"
+    ]
+  },
+  {
+    "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+    "url": "https://arxiv.org/abs/2612.25928",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.25928v1 Announce Type: new \nAbstract: In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We introduce Codar-Bio-Bench, a benchmark of 20 studies on public datasets (0.39 MB-16.4 GB). Agents choose and execute an analysis in a sandbox, then submit a report, figures, and source tables. A multimodal judge assesses t",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "autonomous",
+      "multimodal"
+    ]
+  },
+  {
+    "title": "BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents",
+    "url": "https://arxiv.org/abs/2612.26032",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.26032v1 Announce Type: new \nAbstract: On-device mobile GUI agents promise to operate smartphone apps for users without the privacy, cost, and availability concerns of cloud-hosted models. Yet today's agents, built on small vision-language models (VLMs), remain slow: with NPU acceleration on a flagship smartphone, we measure 26.1-32.5 seconds for two-step tasks and up to 95.2 seconds for more complex ones, at least 79.6% of which is model inference. The bottleneck lies in the VLM infer",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "language model",
+      "inference"
+    ]
+  },
+  {
+    "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+    "url": "https://arxiv.org/abs/2612.26079",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.26079v1 Announce Type: new \nAbstract: Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchmarks either test passive perception without manipulation or entangle basic actions with domain knowledge, long-horizon planning, and robot embodiments, leaving basic action abilities largely undiagnosed. Grounded in early-childhood pl",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "reasoning",
+      "planning"
+    ]
+  },
+  {
+    "title": "How Fine-Grained Audience Profiling Shapes LLM Audience Simulation: A Study of Chinese Cultural Short Videos",
+    "url": "https://arxiv.org/abs/2612.25202",
+    "source": "arXiv cs.HC",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.25202v1 Announce Type: new \nAbstract: Short videos have become an important medium for disseminating Chinese culture, yet evaluating their communication effectiveness has long relied on human-subject testing, which is often costly. Focusing on Chinese cultural short videos, this study draws on evaluations from human audiences to examine how fine-grained audience profiles affect the performance of large language models (LLMs) in audience simulation. Five LLMs are compared across multip",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "simulation",
+      "language model"
+    ]
+  },
+  {
+    "title": "Wearable haptic feedback for medical and combat medic training: a critical review of sensing, actuation and validation",
+    "url": "https://arxiv.org/abs/2612.25393",
+    "source": "arXiv cs.HC",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.25393v1 Announce Type: new \nAbstract: Wearable haptic interfaces offer a potential means of supplementing visual medical simulation with task-relevant touch cues, yet advances in flexible sensors and actuators do not establish that these systems reproduce clinically meaningful sensations or improve procedural skill transfer. This critical narrative review integrates selected literature on tactile and force sensing, wearable actuation, virtual reality training and physiological signal ",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "simulation",
+      "narrative",
+      "procedural"
+    ]
+  },
+  {
+    "title": "An Email-Based Marine Data-Science Agent",
+    "url": "https://arxiv.org/abs/2612.26727",
+    "source": "arXiv cs.HC",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.26727v1 Announce Type: cross \nAbstract: Agents built on large language models (LLMs) can find data, write and run code, and produce figures and reports, but there are concerns about data security, intellectual property, and the correctness of the results. Open marine data avoid some of these concerns and hence may offer a low-risk testbed. Here we report on a seven-week pilot of a marine data-science agent that researchers used by plain email, with a focus on the technical setup and i",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "language model"
+    ]
+  },
+  {
+    "title": "Zaneris / passenger",
+    "url": "https://github.com/Zaneris/passenger",
+    "source": "GitHub Trending",
+    "published_at": null,
+    "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use. [386 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "game",
+      "memory"
+    ]
+  },
+  {
+    "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
+    "url": "https://arxiv.org/abs/2612.25603",
+    "source": "arXiv cs.AI",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.25603v1 Announce Type: new \nAbstract: Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and evaluate models. Beyond configuring fine-tuning, there are critical machine learning methodological design decisions that existing low-code solutions do not ",
+    "score": 7.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "language model",
+      "fine-tuning"
+    ]
+  }
+]
