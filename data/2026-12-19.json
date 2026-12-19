@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-19",
+  "candidates": [
+    {
+      "title": "0x4m4 / hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. [654 stars today]",
+      "score": 16.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "Claude",
+        "Copilot",
+        "automation",
+        "GPT",
+        "autonomous"
+      ]
+    },
+    {
+      "title": "Uncovering the Agentic Cost of Low-Rank Compression",
+      "url": "https://arxiv.org/abs/2612.27611",
+      "source": "arXiv cs.AI",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.27611v1 Announce Type: new \nAbstract: Low-rank factorization reduces the per-call computation and memory required by large language model (LLM) agents, but its effects on agentic capabilities remain poorly understood. We introduce LACE to systematically evaluate how low-rank factorization affects five agentic capabilities---workflow generation, tool use, complex instruction following, long-context understanding, and interactive real-world application. Experiments with several low-rank",
+      "score": 14.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "workflow",
+        "language model",
+        "tool use",
+        "memory"
+      ]
+    },
+    {
+      "title": "Decision-Process Cards: Rethinking How RL Claims Are Reported",
+      "url": "https://arxiv.org/abs/2612.27947",
+      "source": "arXiv cs.AI",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.27947v1 Announce Type: new \nAbstract: Reinforcement learning (RL) is widely used in large language model (LLM) post- training, reasoning, and agent research. Yet reward gains alone do not identify the decision process being improved. The same terms can refer to fixed-data preference fitting, learned-reward optimization, verifiable-reward RL, inference-time search, tool-mediated control, or deployed policy adaptation, each supporting different scientific conclusions. We argue that pape",
+      "score": 12.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "language model",
+        "inference",
+        "reasoning"
+      ]
+    },
+    {
+      "title": "langgenius / dify",
+      "url": "https://github.com/langgenius/dify",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. [69 stars today]",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "workflow",
+        "RAG",
+        "self-hosted"
+      ]
+    },
+    {
+      "title": "PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents",
+      "url": "https://arxiv.org/abs/2612.27692",
+      "source": "arXiv cs.AI",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.27692v1 Announce Type: new \nAbstract: Large language models (LLMs) have enabled automating end-to-end data-science pipelines, yet robust solutions still require aligning modeling choices with the data, the evaluation metrics, and task-specific challenges. Existing agents often lack explicit diagnostic mechanisms; instead, they rely on parametric memory or external resources that are weakly tied to the problem. This often results in generic or misaligned designs. To bridge this gap, we",
+      "score": 8.0,
+      "keywords_matched": [
+        "agent",
+        "LLM",
+        "language model",
+        "memory"
+      ]
+    },
+    {
+      "title": "Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression",
+      "url": "https://arxiv.org/abs/2612.27983",
+      "source": "arXiv cs.AI",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.27983v1 Announce Type: new \nAbstract: Smartphones, laptops, and embedded GPUs run LLM inference alongside other applications, including games, cameras, and computer vision pipelines, all of which compete for compute, memory, and thermal headroom. On a Galaxy S25 running Qwen2.5-1.5B with a commercial 3D game, the game's frame rate drops from 90 FPS to as low as 28 FPS, while LLM decode latency increases by 3.5x. Under severe memory pressure, the OS often terminates one of the processe",
+      "score": 8.0,
+      "keywords_matched": [
+        "LLM",
+        "game",
+        "inference",
+        "memory"
+      ]
+    },
+    {
+      "title": "Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions",
+      "url": "https://arxiv.org/abs/2612.27996",
+      "source": "arXiv cs.AI",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.27996v1 Announce Type: new \nAbstract: A developer driving a coding agent such as Claude Code from many terminals has dozens of long-lived sessions, each a JavaScript-runtime process that is rarely busy. We report a deployed design that manages their memory at the agent lifecycle layer, not primarily by kernel paging: a session's state lives in a transcript, so it can be shut down and resumed in seconds, and what the OS lacks is the signal that its main process is parked until a human ",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "Claude",
+        "memory"
+      ]
+    },
+    {
+      "title": "Do LLMs Need a Domain? Learning Action Models for Generalized Planning",
+      "url": "https://arxiv.org/abs/2612.28069",
+      "source": "arXiv cs.AI",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.28069v1 Announce Type: new \nAbstract: In generalized planning, one program generates plans for many instances in a domain. Prior work shows that large language models (LLMs) can synthesize such programs from a few training problems and a hand-written PDDL domain model. The model describes the actions to the LLM, and a validator checks candidate plans against it. Writing such a model requires expert knowledge of the dynamics, but solutions to training problems may be recorded as trajec",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model",
+        "planning"
+      ]
+    },
+    {
+      "title": "RootReasoner: Root Cause Analysis with Self-Rectified LLMs",
+      "url": "https://arxiv.org/abs/2612.28117",
+      "source": "arXiv cs.AI",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.28117v1 Announce Type: new \nAbstract: Despite significant advances in reasoning capabilities, large language models (LLMs) still struggle to reason over heterogeneous multi-source telemetry streams and integrate diagnostic evidence across long temporal horizons in root cause analysis (RCA). Consequently, LLMs often lack the reliable reasoning processes necessary for accurate failure diagnosis. While a straightforward solution is to use large-scale, fine-grained, human-annotated reason",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model",
+        "reasoning"
+      ]
+    },
+    {
+      "title": "WeLA: Everything as Evidence for Local Personal Agents",
+      "url": "https://arxiv.org/abs/2612.28175",
+      "source": "arXiv cs.AI",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.28175v1 Announce Type: new \nAbstract: Long-term personal data offers rich opportunities for personalized assistance, yet trustworthy local analysis remains difficult: relevant evidence is scattered across heterogeneous sources and timelines, while on-device agents operate with bounded context and memory. Existing retrieval, memory, and context-management methods offer complementary mechanisms, yet jointly supporting record-level provenance, prior-evidence recovery, and cross-source co",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "memory",
+        "retrieval"
+      ]
+    },
+    {
+      "title": "Reliable Activation Steering under Sampling",
+      "url": "https://arxiv.org/abs/2612.27282",
+      "source": "arXiv cs.AI",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.27282v1 Announce Type: new \nAbstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from static data and evaluates them on a single response per prompt. Such evaluations can conceal tail risks, as even rare failures can affect many users at deployment scale. In this work, we evaluate six steering methods and ",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "language model",
+        "prompt"
+      ]
+    },
+    {
+      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "url": "https://arxiv.org/abs/2612.27408",
+      "source": "arXiv cs.AI",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.27408v1 Announce Type: new \nAbstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose EviMem (Empirically Informed Experience Memory), a fram",
+      "score": 6.0,
+      "keywords_matched": [
+        "agent",
+        "LLM",
+        "memory"
+      ]
+    },
+    {
+      "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
+      "url": "https://arxiv.org/abs/2612.27557",
+      "source": "arXiv cs.AI",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.27557v1 Announce Type: new \nAbstract: Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep cells as they turn. So far, each new agent model has required adapting the algorithms by hand. In this paper, we present Refit, which automates this adaptation: given an implementation of a MAPF algorithm with one decision function left open and code that models the agents, a large language model (L",
+      "score": 6.0,
+      "keywords_matched": [
+        "agent",
+        "LLM",
+        "language model"
+      ]
+    },
+    {
+      "title": "VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention",
+      "url": "https://arxiv.org/abs/2612.27839",
+      "source": "arXiv cs.AI",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.27839v1 Announce Type: new \nAbstract: Long-horizon LLM agents increasingly reuse experience from prior interactions to guide later decisions. Prior work has explored conditional guidance, selective reminders, and utility-aware memory selection. However, even relevant and verified memories may not warrant intervention; applying them unnecessarily can incur additional costs without improving the current decision. In this paper, we propose VERGE-Mem, a unified framework that reframes mem",
+      "score": 6.0,
+      "keywords_matched": [
+        "agent",
+        "LLM",
+        "memory"
+      ]
+    },
+    {
+      "title": "Composable and Exact Context Parallelism for Million-Token LLM Training",
+      "url": "https://arxiv.org/abs/2612.28227",
+      "source": "arXiv cs.AI",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.28227v1 Announce Type: new \nAbstract: Training large language models on sequences of one million tokens is now routine, but the blocks that process them are not: a single model may alternate between softmax attention, block-sparse attention driven by a learned indexer, linear attention with a chunked delta rule, a vision tower, and lookup tables holding tens of billions of parameters. Context parallelism (CP) is what makes such sequences fit. Different modules, however, require differ",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model"
+      ]
+    },
+    {
+      "title": "YishenTu / claudian",
+      "url": "https://github.com/YishenTu/claudian",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault. [9 stars today]",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "Claude"
+      ]
+    },
+    {
+      "title": "awslabs / aidlc-workflows",
+      "url": "https://github.com/awslabs/aidlc-workflows",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents [18 stars today]",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "workflow"
+      ]
+    },
+    {
+      "title": "shanraisshan / claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect [1,184 stars today]",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "Claude"
+      ]
+    },
+    {
+      "title": "FlexNM: Adaptive Sparse Planes for Semi-structured LLM Compression",
+      "url": "https://arxiv.org/abs/2612.28182",
+      "source": "arXiv cs.AI",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "description": "arXiv:2612.28182v1 Announce Type: new \nAbstract: Large language models incur substantial storage and computational costs. Semi-structured N:Msparsity offers an effective trade-off between compression and efficient execution, yet most existing training-free N:M methods optimize weight selection only within local groups under predefined sparsity patterns. This local formulation overlooks model-wide capacity heterogeneity and the potential importance of weights pruned by local masks. We propose Fle",
+      "score": 5.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "language model",
+        "RAG"
+      ]
+    },
+    {
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "Hacker News",
+      "published_at": "Fri, 18 Dec 2026 16:33:12 +0000",
+      "description": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 598 # Comments: 480",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "Gemini"
+      ]
+    }
+  ],
+  "raw_markdown": "# 疯狂发明家技术雷达 - 2026-12-19\n\n为你筛选出今日最有灵感价值的 5 项技术研究与开源项目。它们涵盖了从 **Agent 运行时架构、游戏与本地 LLM 的算力争夺、底层神经操控，到游戏动作规划与创作工具 HCI**。\n\n---\n\n## 1. Agent Concurrency Beyond Paging: Claude Code 进程舰队的生命周期内存管理\n- **来源**：arXiv cs.AI\n- **链接**：https://arxiv.org/abs/2612.27996\n- **一句话解释**：通过将 Agent 状态序列化为只读 Transcript，实现多终端/大规模编码 Agent 的“休眠-唤醒”生命周期管理，摆脱对系统内核内存分页的依赖。\n- **它为什么重要**：随着 spec-driven 开发普及，一个开发者未来会同时挂起 20-50 个专注于不同子任务的 Agent。该研究解决了“一堆闲置 Node.js/Python 进程吃爆内存”的核心架构瓶颈。\n- **技术趋势标签**：Agent Runtime / 内存管理 / Spec-driven Workflow / Claude Code\n- **可复用模式**：**转录本即状态（Transcript-as-State）**。不持久化进程运行时，只持久化结构化上下文日志，用时秒级热重构。\n- **疯狂发明家灵感**：\n  1. **一个小实验**：写一个 CLI 守护脚本，监控终端里的 Claude Code / 类似 CLI Agent，超过 5 分钟无动作自动导出上下文到 JSON 并 `SIGKILL` 进程，收到新输入时以 `--resume` 重新拉起。\n  2. **一个中型项目**：**\"Agent 停机坪\" (Agent Dock)** —— 一个专为 Spec-driven 开发设计的可视化 TUI/GUI，支持并发挂起 50 个微型 Agent，卡片形式监控其“心跳-睡眠-思考-就绪”状态。\n  3. **一个艺术/游戏/叙事方向**：**休眠 NPC 宇宙**。开放世界中数千个村庄 NPC 平时皆为冻结的 Markdown 叙事转录本，仅在玩家视线接近或产生事件共振时“唤醒成 Agent 实例”，实现近乎零成本的动态社会生态。\n- **对我项目的启发**：对构建个人自动化管线有直接借鉴意义——不要试图常驻所有 Agent 服务，用结构化规范（Spec）与事件流转录驱动按需启动。\n- **今天是否值得深入研究**：是\n- **建议行动**：做demo\n\n---\n\n## 2. Do LLMs Need a Domain? 学习面向广义规划的动作模型\n- **来源**：arXiv cs.AI\n- **链接**：https://arxiv.org/abs/2612.28069\n- **一句话解释**：让 LLM 从极少量示例中反向合成出经典规划语言（PDDL）的动作模型，无需人类手写游戏或系统世界的底层状态转移规则。\n- **它为什么重要**：弥合了“概率型 LLM”与“严谨状态机/游戏引擎逻辑”之间的断层。这是从自然语言直接编译为可验证游戏规则的关键跳板。\n- **技术趋势标签**：Neuro-Symbolic / PDDL / 游戏规则生成 / 规划系统\n- **可复用模式**：**示例观测 -> 形式化动作模型合成 -> 确定性规划器执行验证**。\n- **疯狂发明家灵感**：\n  1. **一个小实验**：给 LLM 输入三个“Minecraft 合成公式日志”，让它自动提取并输出标准 PDDL 的 Precondition 和 Effect，用简易 Python 求解器验证逻辑自洽性。\n  2. **一个中型项目**：**\"自然语言游戏机制编译器\"**。游戏设计师用白话写几条交互案例，系统自动生成对应的状态机规格说明（Spec）与测试断言，直接插入游戏循环。\n  3. **一个艺术/游戏/叙事方向**：**自演化魔法体系解密游戏**。NPC 行为遵循一套隐藏的 PDDL 规则，玩家通过自然语言和环境互动试探规则，模型在后台逆向重构玩家推断的“世界法则”。\n- **对我项目的启发**：适合用于 Minecraft 或沙盒游戏中的动态任务生成与 NPC 逻辑约束，避免 LLM 在游戏系统里胡言乱语（幻觉），强制其通过符号化验证器。\n- **今天是否值得深入研究**：是\n- **建议行动**：收藏\n\n---\n\n## 3. Reliable Activation Steering under Sampling: 采样状态下的神经激活引导\n- **来源**：arXiv cs.AI\n- **链接**：https://arxiv.org/abs/2612.27282\n- **一句话解释**：无需微调权重或堆砌长 Prompt，在模型前向传播的残差流中动态叠加“概念控制向量”，且保证在随机采样下依然稳定不跑偏。\n- **它为什么重要**：提示词工程正在触碰天花板。通过“Representation Engineering（表征工程）”，你可以像拧收音机旋钮一样，精确且低延迟地调节模型的“幻觉度”、“讽刺度”、“幽默感”或“代码严谨度”。\n- **技术趋势标签**：HCI / 表征工程 / Activation Steering / Creative AI\n- **可复用模式**：**残差流动态干预（Residual Stream Injection）**，把高维语义抽象成可连续插值的滑动条。\n- **疯狂发明家灵感**：\n  1. **一个小实验**：用开源 0.5B/1.5B 小模型（如 Qwen2.5），提取“理性/疯狂”两个 Prompt 的隐藏层均值差向量，生成文本时注入，观察滑块拉动时的文风突变。\n  2. **一个中型项目**：**\"创意写作神经调音台\"**。一个 Web 界面，左边是实时流式输出，右边是 4 个物理旋钮（赛博朋克味、抽象度、直白度、悲伤度），旋钮直接映射到底层 Activation Steering 强度。\n  3. **一个艺术/游戏/叙事方向**：**精神状态可观测的 NPC**。NPC 的理智值（Sanity）不是一个写在提示词里的数字，而是直接绑定到其神经激活层；受到克苏鲁刺激后，NPC 文本输出的语法解构与词汇污染完全由潜空间偏移物理呈现。\n- **对我项目的启发**：为交互界面设计提供了全新的“非 Prompt 式”控制维度。这是 HCI 与深度学习内部机制结合的绝佳切入点。\n- **今天是否值得深入研究**：是\n- **建议行动**：试用\n\n---\n\n## 4. Contention-Aware On-Device LLM Inference: 边缘算力争夺与 KV Cache 动态压缩\n- **来源**：arXiv cs.AI\n- **链接**：https://arxiv.org/abs/2612.27983\n- **一句话解释**：揭示了端侧（手机/嵌入式设备）跑 3D 游戏同时跑本地 LLM 时的算力与内存带宽冲突（帧率暴跌），并提出了基于质量预测的动态 KV 缓存压缩方案。\n- **它为什么重要**：端侧游戏 AI（如具有本地思维的开放世界 NPC、离线伴侣游戏）面临的真实死穴不是模型不够聪明，而是“AI 一思考，游戏就掉帧”。\n- **技术趋势标签**：Game Engine + AI / 端侧计算 / KV Cache / 实时图形协同\n- **可复用模式**：**游戏帧率感知的动态精度降级（Frame-Budgeted Inference）**：渲染负载高时牺牲语义感知精度，渲染平缓时恢复满血思考。\n- **疯狂发明家灵感**：\n  1. **一个小实验**：写一个 Unity/Godot 脚本，检测当前帧时间（Delta Time）；当丢帧严重时，通过 API 动态命令本地 Ollama/Llama.cpp 截断 context-window 或限制生成 token 速率。\n  2. **一个中型项目**：**\"Game-LLM 资源仲裁器\"**。为 WebGPU/原生游戏打造的轻量代理中间件，根据玩家当前是在激烈战斗还是站桩对话，动态分配 GPU Compute Pass 与 LLM Inference 的显存占用配额。\n  3. **一个艺术/游戏/叙事方向**：**把“算力不足”设计成游戏核心机制**。一个赛博朋克侦探游戏，当现场敌人增多、爆炸粒子乱飞时，你脑内的 AI 植入体（本地小模型）开始出现推理迟钝、思维碎片化，迫使玩家为了获得清晰推理而必须先清理物理威胁。\n- **对我项目的启发**：在做游戏系统集成时，绝不能把 LLM 当作黑盒 Web API，必须考虑帧周期（Frame Budget）与端侧资源共享。\n- **今天是否值得深入研究**：否（先记下概念模式）\n- **建议行动**：收藏\n\n---\n\n## 5. YishenTu / claudian: 把 Claude Code 植入 Obsidian 的工作台\n- **来源**：GitHub Trending TypeScript\n- **链接**：https://github.com/YishenTu/claudian\n- **一句话解释**：一个直接把 Claude Code 和代码 Agent 原生接入 Obsidian 本地知识库的插件，让 Agent 直接基于双链笔记与本地文件系统协作。\n- **它为什么重要**：展示了“知识库即工作区（Vault as Workspace）”的交互演进。写作、规范制定（Spec）、代码编写不再割裂在不同窗口，Obsidian 正在从静态第二大脑演进为 Agent 编排控制台。\n- **技术趋势标签**：HCI / Creative Tool / Obsidian / Claude Code / Spec-driven\n- **可复用模式**：**双向文件系统共振**——Agent 与人类共享同一套 Markdown 文档，自然语言笔记即是 Spec，也是 Agent 的产出与任务看板。\n- **疯狂发明家灵感**：\n  1. **一个小实验**：安装体验它，尝试在 Obsidian 里写一份简单的游戏系统 Spec，让 Agent 直接在同个仓库里生成对应的 P5.js 原型文件。\n  2. **一个中型项目**：**\"自组织叙事世界引擎\"**。在 Obsidian 内，每一页是一个世界设定或角色卡，后台 Agent 不断在笔记间建立逻辑检查，并在白板（Canvas）中生成可视化的状态依赖图与事件冲突警报。\n  3. **一个艺术/游戏/叙事方向**：**交互式生成剧本工坊**。舞台剧作者写设定，AI 在后台扮演不同角色的 Sub-agent，在笔记的双链跳转中自动演进剧情支线，生成剧场排练日志。\n- **对我项目的启发**：印证了“Markdown 是人机协作最佳公约数”。Spec-driven 系统的 UI 不一定是复杂的专属 Web App，借力现有富文本/知识图谱生态（Obsidian/VS Code）效率最高。\n- **今天是否值得深入研究**：是\n- **建议行动**：试用\n\n---\n\n## 今日模式总结\n\n1. **Transcript-first（转录本即状态）**：无论是以 Claudian 为代表的 Markdown 双链系统，还是应对大规模并发的 Claude Code 进程挂起，Agent 正逐步摆脱“重运行时”，走向以可读文本/转录本驱动的冷启动架构。\n2. **符号与神经的双向锚定（Neuro-Symbolic Anchoring）**：从表征层的“激活引导”控制文风，到规划层的“动作模型反向学习”生成 PDDL，开发者正在放弃纯粹靠 Prompt 抽卡的粗放模式，寻求确定性、可解释、可验证的交互手段。\n3. **资源感知型创意系统（Resource-aware Generative Systems）**：当生成式模型从云端下沉到本地终端与游戏循环（如 3D 游戏与端侧 LLM 的显存/带宽竞争），“计算预算与性能平衡”本身开始演化成一种新的设计语言和系统架构。\n\n---\n\n## 今日可做小实验：2 小时神经激活滑动条（Activation Steerer）\n\n用最底层的张量干预替代 Prompt，亲手摸一次 LLM 的“潜空间方向盘”。\n\n- **项目名**：`LatentMoodDial`（潜空间情绪旋钮）\n- **输入**：一段中立文本（例：“今天天气阴沉，我出门买了一杯咖啡。”）\n- **输出**：在不更改 Prompt 的前提下，通过注入提取向量，直接输出带有“极端狂躁”或“古怪哲学”特征的后续生成。\n- **技术栈**：Python, PyTorch, HuggingFace `transformers` (推荐超轻量模型：`Qwen/Qwen2.5-0.5B` 或 `meta-llama/Llama-3.2-1B`)\n- **第一步怎么做**：\n  1. 打开 Google Colab 或本地 Python 环境，加载 `Qwen2.5-0.5B`。\n  2. 构建两个正负样本 Prompt（例：“写一段极度充满阴谋论、疑神疑鬼的独白” vs “写一段客观、科学严谨的说明文”）。\n  3. 用 HuggingFace 的 `register_forward_hook` 抓取模型第 12 层的残差流输出，取两者的均值之差，得到一个固定的“阴谋论激活向量” `steering_vector`。\n  4. 给模型输入任意普通测试句，在前向推理 Hook 中加入：`hidden_states += alpha * steering_vector`（`alpha` 为可调参数，从 -2.0 到 +2.0）。\n  5. 打印不同 `alpha` 值下的生成结果，体验通过张量数学直接控制思维偏置的快感。",
+  "gemini_success": true,
+  "telegram_sent": false,
+  "telegram_status": "failed",
+  "telegram_reason": "401 Client Error: Unauthorized for url: https://api.telegram.org/bot8650722899:AAHUD-aqNDB7NwiPiGq3R22MVp77Cr_5GEQ/sendMessage"
+}
