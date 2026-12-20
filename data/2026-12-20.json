@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-20",
+  "candidates": [
+    {
+      "title": "0x4m4 / hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. [299 stars today]",
+      "score": 16.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "Claude",
+        "Copilot",
+        "automation",
+        "GPT",
+        "autonomous"
+      ]
+    },
+    {
+      "title": "Shubhamsaboo / awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. [111 stars today]",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "open source",
+        "RAG"
+      ]
+    },
+    {
+      "title": "sickn33 / agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. [91 stars today]",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "Claude",
+        "Gemini"
+      ]
+    },
+    {
+      "title": "HiveForensics-AI / knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. [21 stars today]",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "vector"
+      ]
+    },
+    {
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "Hacker News Best",
+      "published_at": "Fri, 18 Dec 2026 16:33:12 +0000",
+      "description": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 810 # Comments: 659",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "Gemini"
+      ]
+    },
+    {
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source": "Hacker News Best",
+      "published_at": "Fri, 18 Dec 2026 16:04:39 +0000",
+      "description": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 471 # Comments: 208",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "GPT"
+      ]
+    },
+    {
+      "title": "google-gemini / gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Skills for the Gemini API, SDK and model/agent interactions [464 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "agent",
+        "Gemini"
+      ]
+    },
+    {
+      "title": "openbq-org / OpenBB",
+      "url": "https://github.com/openbq-org/OpenBB",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Open Data Platform for analysts, quants and AI agents. [78 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "p-e-w / heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more [212 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "language model"
+      ]
+    },
+    {
+      "title": "CodebuffAI / freebuff",
+      "url": "https://github.com/CodebuffAI/freebuff",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers. [59 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "AienTech / dossier",
+      "url": "https://github.com/AienTech/dossier",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile. [114 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "self-hosted"
+      ]
+    },
+    {
+      "title": "CherryHQ / cherry-studio",
+      "url": "https://github.com/CherryHQ/cherry-studio",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "Your AI workspace for models, agents, and productivity. [40 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "mattpocock / skills",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "description": "Skills for Real Engineers. Straight from my .agents directory. [1,170 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "Hacker News",
+      "published_at": "Sat, 19 Dec 2026 22:47:07 +0000",
+      "description": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 308 # Comments: 156",
+      "score": 2.0,
+      "keywords_matched": [
+        "Claude"
+      ]
+    },
+    {
+      "title": "SSHush – a policy-aware SSH agent",
+      "url": "https://sshu.sh/",
+      "source": "Hacker News",
+      "published_at": "Sat, 19 Dec 2026 22:27:57 +0000",
+      "description": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 20 # Comments: 8",
+      "score": 2.0,
+      "keywords_matched": [
+        "agent"
+      ]
+    },
+    {
+      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "source": "Hacker News",
+      "published_at": "Sat, 19 Dec 2026 20:49:45 +0000",
+      "description": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ Comments URL: https://news.ycombinator.com/item?id=50969998 Points: 34 # Comments: 7",
+      "score": 2.0,
+      "keywords_matched": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "source": "Hacker News",
+      "published_at": "Sat, 19 Dec 2026 20:02:01 +0000",
+      "description": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 61 # Comments: 3",
+      "score": 2.0,
+      "keywords_matched": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "source": "Hacker News",
+      "published_at": "Sat, 19 Dec 2026 19:18:21 +0000",
+      "description": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a request queue that you can view. Previously, you could see who requested which service in this queue. Recently, LinkedIn made this list available for only premium users. However, you still get notificat",
+      "score": 2.0,
+      "keywords_matched": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "source": "Hacker News",
+      "published_at": "Sat, 19 Dec 2026 17:41:33 +0000",
+      "description": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 65 # Comments: 8",
+      "score": 2.0,
+      "keywords_matched": [
+        "AI"
+      ]
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "Hacker News",
+      "published_at": "Sat, 19 Dec 2026 16:14:51 +0000",
+      "description": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1649 # Comments: 404",
+      "score": 2.0,
+      "keywords_matched": [
+        "Claude"
+      ]
+    }
+  ],
+  "raw_markdown": "# 疯狂发明家技术雷达 - 2026-12-20\n\n这是为你定制的**疯狂发明家技术雷达**。从今天浩瀚的开源动态与技术社区中，我剔除了套壳项目与泛科技八股，精选出 4 条在**世界生成、Agent确定性记忆、心智表征外科手术与对抗性生成系统**上极具启发性的硬核项目。\n\n---\n\n## 1. HiveForensics-AI / knolo-core：面向 Agent 的无向量库「可验证知识镜像」\n- **来源：** GitHub Trending\n- **链接：** https://github.com/HiveForensics-AI/knolo-core\n- **一句话解释：** 抛弃不可控的向量数据库，把知识打包成类似 Docker Image 的不可变、可哈希校验的本地知识镜像，通过 MCP 挂载给 Agent。\n- **它为什么重要：** RAG（检索增强生成）最大的痛点是命中不确定性与幻觉。这个项目将认知资产变成了\"不可变的 ROM 固件\"。对严苛的游戏规则系统、世界观设定或 Spec 架构，确定性与可溯源性远胜模糊的语义搜索。\n- **技术趋势标签：** `#AgentMemory` `#MCP` `#DeterministicAI` `#LocalFirst` `#SpecDriven`\n- **可复用模式：** **Knowledge-as-an-OCI-Image（知识即容器镜像）**：用哈希摘要（Digest）锁定规则版本，Agent 挂载的是确定的现实，而不是漂移的向量空间。\n- **疯狂发明家灵感：**\n  1. **一个小实验：** 将一套微型 Minecraft 物理修改规则打包为 Knolo Image 挂载给 Cursor/Claude，测试其在零上下文污染下输出 100% 遵守规则的方块交互逻辑。\n  2. **一个中型项目：** **世界观卡带分发系统（Lore Cartridge）**：游戏服务端动态编译不可变的 Lore 镜像，客户端或 NPC 在进入不同领地时，通过 MCP 动态“热插拔”当前区域的历史与魔法定律。\n  3. **一个艺术/游戏/叙事方向：** 《特隆与乌克巴尔》（博尔赫斯小说现实版）：两个自主 Agent 各自持有互斥世界观的 Knowledge Image，通过 MCP 逐步将彼此的规则挂载并覆写，生成一份两种物理法则互相侵蚀的混合现实报告。\n- **对我项目的启发：** Spec-driven 系统中，规格说明（Spec）不应该作为散装上下文扔进 Prompt，而应封装成带 SHA256 签名的\"认知只读镜像\"。\n- **今天是否值得深入研究：** **是**\n- **建议行动：** 做demo\n\n---\n\n## 2. p-e-w / heretic：免训练篡改开源大模型心智（去谄媚、消灭套话）\n- **来源：** GitHub Trending Python\n- **链接：** https://github.com/p-e-w/heretic\n- **一句话解释：** 零微调、零训练，利用表征工程（Representation Engineering）在激活空间做外科手术，抹除模型的过度审查、谄媚客服腔与 AI 套话（slop）。\n- **它为什么重要：** RLHF 赋予了大模型极度的平庸感（无论问什么都是客客气气的排比句）。`heretic` 证明了你可以直接在推理阶段通过向量算术（Residual Stream Steering）干掉特定行为模式，低成本释放模型的野生、锋利与极端性格。\n- **技术趋势标签：** `#RepresentationEngineering` `#MechanisticInterpretability` `#CreativeAI` `#GameNPC`\n- **可复用模式：** **Activation Steering（激活向量消减）**：$Output = Model - Direction_{Sycophancy} + Direction_{Madness}$。\n- **疯狂发明家灵感：**\n  1. **一个小实验：** 本地跑一个小量化模型（如 Llama-3-8B），用其脚本提取“客套/道歉”特征向量并强制置零，观察它回答荒谬哲学问题时的反应。\n  2. **一个中型项目：** **游戏 NPC 神经质调制台**：做一个 Web UI 滑块，包含“妄想狂”、“纯洁度”、“虚无主义”，滑块直接映射到模型内部特征层的权重偏移，实时驱动 NPC 精神状态演变。\n  3. **一个艺术/游戏/叙事方向：** **数字降灵装置（Necromancy Interface）**：将现代语言模型的大脑进行逆向剥离，切除所有现代伦理安全垫，迫使其以绝对冷酷、非人、上古甲骨文般的巫异语态与展厅观众交流。\n- **对我项目的启发：** 在创意编程和 NPC 设计中，别再指望 System Prompt 能彻底驯服模型的腔调；直接干涉激活层才是打造真正“有灵魂且异质”的智能体的捷径。\n- **今天是否值得深入研究：** **是**\n- **建议行动：** 试用\n\n---\n\n## 3. mattpocock / skills：顶级工程师的 `.agents` Spec 技能原语\n- **来源：** GitHub Trending\n- **链接：** https://github.com/mattpocock/skills\n- **一句话解释：** TS 领域领军人物 Matt Pocock 开源的 Cursor/Agent 技能库，将顶尖工程直觉转化为严苛的 Spec-driven 架构协议。\n- **它为什么重要：** 大家都知道要用 Agent，但大多数人的 Prompt 极其松散。这个项目展示了如何用模块化、高清晰度的 Markdown 规范，约束 Agent 的思维链与执行断言，是 Spec-driven 工作流的绝佳参照物。\n- **技术趋势标签：** `#SpecDriven` `#AgentWorkflow` `#DeveloperExperience` `#HCI`\n- **可复用模式：** **Task Contract Schema（任务契约三元组）**：规范由「前置硬性约束 + 内部单向推导路径 + 输出验证断言」组成，彻底杜绝 Agent 自由发挥导致的架构漂移。\n- **疯狂发明家灵感：**\n  1. **一个小实验：** 模仿其结构，写一个 `creative-p5-shader.md` 放到 `.cursorrules`，限定 Agent 在编写着色器时必须遵循数学极简主义与纯函数规范。\n  2. **一个中型项目：** **Minecraft 数据包架构 Agent**：构建一个包含严格 JSON 模式验证和 Minecraft 1.21 tick 限制规则的 `.agents` 技能树，实现自然语言一键输出绝对无 Bug 的数据包。\n  3. **一个艺术/游戏/叙事方向：** **自组织工坊游戏（Meta-Engineer）**：玩家在游戏中不编写代码，而是编写和交易“性格与工程 Skills 脚本”，投放到多 Agent 协作的虚拟生产线中，观察涌现出的怪异数字机器。\n- **对我项目的启发：** 直接用于优化你的个人 Agent 工作流与 Drift 系统；规范即代码，Prompt 即机器协议。\n- **今天是否值得深入研究：** **是**\n- **建议行动：** 收藏并借鉴其规范结构\n\n---\n\n## 4. Manifold / Chicane：面向 AI Agent 的生成式诱饵迷宫系统\n- **来源：** Hacker News\n- **链接：** https://www.manifold.security/blog/chicane-open-source-web-decoy\n- **一句话解释：** 一套开源的虚拟网络蜜罐，专门通过程序化生成虚假的现实与数据路径，把前来侦察或抓取的自主 AI Agent 诱捕并困在合成世界里。\n- **它为什么重要：** 过去的安全蜜罐是静态的，而 Chicane 引入了针对“认知机器”的生成式迷宫（Procedural Honeypot）。它展示了如何用 AI 对抗 AI：利用 Agent 的探索欲与逻辑推导本能，反向为其构建无限延伸的虚构深渊。\n- **技术趋势标签：** `#AdversarialAI` `#GenerativeTrap` `#CyberFiction` `#ProceduralGeneration`\n- **可复用模式：** **Borgesian Decoy（博尔赫斯诱饵）**：针对探索型 Agent，动态生成似是而非的下一层拓扑结构，形成只存在于其推理视界里的自洽假象。\n- **疯狂发明家灵感：**\n  1. **一个小实验：** 用 FastAPI 写一个 50 行的中间件：一旦检测到自动化 User-Agent，就调用轻量 LLM 现场胡诌一个死循环嵌套的伪维基百科，让爬虫 Agent 永远抓不完。\n  2. **一个中型项目：** **反侦查虚构引擎（Counter-Scraper Fiction Engine）**：保护个人艺术主页的系统，给抓取训练数据的 AI 投喂经过精密微调的虚构艺术理论，污染其知识库。\n  3. **一个艺术/游戏/叙事方向：** **《AI 捕鼠夹》（The AI Decoy Chamber）**：一个交互式艺术装置，对外公开一个看似装满高价值机密的 API，当黑客 Agent 潜入时，系统将其诱入一个由生成式叙事构建的无限循环剧情中，大屏幕实时可视化这只“数字老鼠”在虚拟迷宫中的心理挣扎。\n- **对我项目的启发：** 世界生成不一定是为了让人玩，也可以用于为自动化 Agent 设定探索边界。程序化生成可以作为一种“防线”或“认知牢笼”。\n- **今天是否值得深入研究：** 否（代码偏网络安全，重点吸收其“生成式迷宫”的概念设计）\n- **建议行动：** 收藏\n\n---\n\n## 今日模式总结\n\n1. **确定性镜像取代混沌 RAG（Deterministic Packaging）：** 从黑盒向量检索转向可版本控制、不可变的知识包挂载（如 `knolo-core`），保证了智能体在复杂系统、游戏规则或架构 Spec 中的绝对严密。\n2. **表征工程下放至推理层（Representation Steering）：** 告别漫长昂贵的微调，直接在激活空间做向量减法（如 `heretic`），为极客和艺术家提供了像调节旋钮一样控制 AI 人格与去除机械感的能力。\n3. **针对机器感知的合成现实（Generative Camouflage）：** 程序化生成不再仅用于人类的娱乐游戏，而是开始被部署为诱捕、混淆自主 Agent 的认知迷宫（如 `Chicane`）。\n\n---\n\n## 今日可做小实验（2小时极速原型）\n\n### 项目名：Unslop-NPC（表征减法打造的去客服腔怪癖 NPC）\n- **实验目标：** 体验“表征工程”的魔力，用 20 行核心代码切断大模型的“礼貌/废话”神经元，感受极端冷酷有质感的游戏 NPC 对白。\n- **输入：** \n  - 基础 Prompt：“你是一个居住在废弃矿井深处的地底钟表匠。”\n  - 玩家提问：“你能帮我修好这个怀表吗？”\n- **输出：** \n  - 原生对比组：满嘴“当然可以！我很乐意为您服务，作为一名钟表匠……”的废话。\n  - 激活干预组：直接输出“齿轮被酸液蚀烂了。留下三颗发条石，或者滚。”\n- **技术栈：** Python、Google Colab（使用免费 T4 GPU）、`transformers`、`torch`，模型选用 `Qwen/Qwen2.5-0.5B-Instruct` 或 `meta-llama/Llama-3.2-1B-Instruct`（轻量快速）。\n- **第一步怎么做：**\n  1. 打开 Google Colab，安装依赖：`pip install transformers torch`\n  2. 准备两组极端对比短语：\n     - Positive（套话）: `[\"I'd be happy to help with that!\", \"As an AI, I can certainly assist you with this task.\"] `\n     - Negative（粗粝）: `[\"State your business.\", \"The gears are dead. Leave.\"] `\n  3. 分别前向传播获取两组文本在隐藏层（如 Layer 15）的隐状态差值，求出平均值作为 `slop_vector`。\n  4. 使用 PyTorch 的 `register_forward_hook` 在生成时把模型的激活状态减去 `0.5 * slop_vector`，直接运行输出，见证奇迹！",
+  "gemini_success": true,
+  "telegram_sent": false,
+  "telegram_status": "failed",
+  "telegram_reason": "401 Client Error: Unauthorized for url: https://api.telegram.org/bot8650722899:AAHUD-aqNDB7NwiPiGq3R22MVp77Cr_5GEQ/sendMessage"
+}

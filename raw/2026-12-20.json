@@ -1,0 +1,247 @@
+[
+  {
+    "title": "0x4m4 / hexstrike-ai",
+    "url": "https://github.com/0x4m4/hexstrike-ai",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. [299 stars today]",
+    "score": 16.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "Claude",
+      "Copilot",
+      "automation",
+      "GPT",
+      "autonomous"
+    ]
+  },
+  {
+    "title": "Shubhamsaboo / awesome-llm-apps",
+    "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. [111 stars today]",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "open source",
+      "RAG"
+    ]
+  },
+  {
+    "title": "sickn33 / agentic-awesome-skills",
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. [91 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "Claude",
+      "Gemini"
+    ]
+  },
+  {
+    "title": "HiveForensics-AI / knolo-core",
+    "url": "https://github.com/HiveForensics-AI/knolo-core",
+    "source": "GitHub Trending",
+    "published_at": null,
+    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. [21 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "vector"
+    ]
+  },
+  {
+    "title": "Gemini Helium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "source": "Hacker News Best",
+    "published_at": "Fri, 18 Dec 2026 16:33:12 +0000",
+    "description": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 810 # Comments: 659",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "Gemini"
+    ]
+  },
+  {
+    "title": "GPT‑Live‑1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "source": "Hacker News Best",
+    "published_at": "Fri, 18 Dec 2026 16:04:39 +0000",
+    "description": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 471 # Comments: 208",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "GPT"
+    ]
+  },
+  {
+    "title": "google-gemini / gemini-skills",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Skills for the Gemini API, SDK and model/agent interactions [464 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "agent",
+      "Gemini"
+    ]
+  },
+  {
+    "title": "openbq-org / OpenBB",
+    "url": "https://github.com/openbq-org/OpenBB",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Open Data Platform for analysts, quants and AI agents. [78 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "p-e-w / heretic",
+    "url": "https://github.com/p-e-w/heretic",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more [212 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "language model"
+    ]
+  },
+  {
+    "title": "CodebuffAI / freebuff",
+    "url": "https://github.com/CodebuffAI/freebuff",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers. [59 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "AienTech / dossier",
+    "url": "https://github.com/AienTech/dossier",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile. [114 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "self-hosted"
+    ]
+  },
+  {
+    "title": "CherryHQ / cherry-studio",
+    "url": "https://github.com/CherryHQ/cherry-studio",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "Your AI workspace for models, agents, and productivity. [40 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "mattpocock / skills",
+    "url": "https://github.com/mattpocock/skills",
+    "source": "GitHub Trending",
+    "published_at": null,
+    "description": "Skills for Real Engineers. Straight from my .agents directory. [1,170 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "Don't pay Claude API rates",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "source": "Hacker News",
+    "published_at": "Sat, 19 Dec 2026 22:47:07 +0000",
+    "description": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 308 # Comments: 156",
+    "score": 2.0,
+    "keywords_matched": [
+      "Claude"
+    ]
+  },
+  {
+    "title": "SSHush – a policy-aware SSH agent",
+    "url": "https://sshu.sh/",
+    "source": "Hacker News",
+    "published_at": "Sat, 19 Dec 2026 22:27:57 +0000",
+    "description": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 20 # Comments: 8",
+    "score": 2.0,
+    "keywords_matched": [
+      "agent"
+    ]
+  },
+  {
+    "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+    "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+    "source": "Hacker News",
+    "published_at": "Sat, 19 Dec 2026 20:49:45 +0000",
+    "description": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ Comments URL: https://news.ycombinator.com/item?id=50969998 Points: 34 # Comments: 7",
+    "score": 2.0,
+    "keywords_matched": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+    "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+    "source": "Hacker News",
+    "published_at": "Sat, 19 Dec 2026 20:02:01 +0000",
+    "description": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 61 # Comments: 3",
+    "score": 2.0,
+    "keywords_matched": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+    "url": "https://news.ycombinator.com/item?id=50968901",
+    "source": "Hacker News",
+    "published_at": "Sat, 19 Dec 2026 19:18:21 +0000",
+    "description": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a request queue that you can view. Previously, you could see who requested which service in this queue. Recently, LinkedIn made this list available for only premium users. However, you still get notificat",
+    "score": 2.0,
+    "keywords_matched": [
+      "AI"
+    ]
+  },
+  {
+    "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+    "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+    "source": "Hacker News",
+    "published_at": "Sat, 19 Dec 2026 17:41:33 +0000",
+    "description": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 65 # Comments: 8",
+    "score": 2.0,
+    "keywords_matched": [
+      "AI"
+    ]
+  },
+  {
+    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+    "url": "https://github.com/the-shop/mitnc",
+    "source": "Hacker News",
+    "published_at": "Sat, 19 Dec 2026 16:14:51 +0000",
+    "description": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1649 # Comments: 404",
+    "score": 2.0,
+    "keywords_matched": [
+      "Claude"
+    ]
+  }
+]
