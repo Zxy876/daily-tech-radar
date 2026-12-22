@@ -1,0 +1,290 @@
+[
+  {
+    "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+    "url": "https://arxiv.org/abs/2612.29781",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.29781v1 Announce Type: new \nAbstract: Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps, 123,786 tool calls) and 44 cross-platform transcripts (82.14 MB). Exact file-edit recall stays flat through 510k active prompt tokens (98.11% above 50",
+    "score": 10.0,
+    "keywords_matched": [
+      "agent",
+      "autonomous",
+      "prompt",
+      "reasoning",
+      "narrative"
+    ]
+  },
+  {
+    "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
+    "url": "https://arxiv.org/abs/2612.29823",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.29823v1 Announce Type: new \nAbstract: Neurosymbolic AI brings together sound formal reasoning and fast neural-based machine learning to provide a methodology for AI design, development and deployment. Key advantages of this methodology are the principled design and formal verification of AI systems that can be safely deployed in industry. Large Language Model-based agent models have made AI systems potentially deployable at an unprecedented scale in industry. This raises significant c",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "neural",
+      "language model",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
+    "url": "https://arxiv.org/abs/2612.29963",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.29963v1 Announce Type: new \nAbstract: Large Vision-Language Models (LVLMs) are widely integrated into embodied agents to improve multimodal understanding and planning capabilities, and recent research has increasingly explored jailbreak attacks to reveal their vulnerabilities. However, existing methods have not systematically investigated how multimodal environments affect the safety of embodied LVLMs, particularly when seemingly benign environmental cues combine to convey malicious i",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "language model",
+      "multimodal",
+      "planning"
+    ]
+  },
+  {
+    "title": "AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM Agents",
+    "url": "https://arxiv.org/abs/2612.30089",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.30089v1 Announce Type: new \nAbstract: For memory-augmented LLM agents, retaining a longitudinal history does not guarantee that downstream reasoning receives the relevant evidence or its cross-time relationships. This gap is especially salient in affective histories, where interpreting local expressions often requires relating observations across interactions. We investigate longitudinal context construction through two complementary dimensions: historical evidence availability and cr",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "reasoning",
+      "memory"
+    ]
+  },
+  {
+    "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+    "url": "https://arxiv.org/abs/2612.29452",
+    "source": "arXiv cs.LG",
+    "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.29452v1 Announce Type: new \nAbstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smaller open-weight white-box model detect an incorrect final answer by reading the reasoning traces? We introduce Glassbox, a verifier that predicts answer correctness from the internal activations of a fro",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "GPT",
+      "language model",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "Physics-Guided Neural Surrogates for Tree-Canopy Electromagnetic Responses in Sub-6 GHz Wireless Ray Tracing",
+    "url": "https://arxiv.org/abs/2612.29656",
+    "source": "arXiv cs.LG",
+    "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.29656v1 Announce Type: new \nAbstract: Accurately modeling radio propagation through vegetation is essential for wireless coverage prediction and network planning. However, conventional ray tracers often rely on simplified foliage representations that primarily account for attenuation, overlooking the directional scattering caused by electromagnetic interactions within tree canopies. Detailed electromagnetic simulations can capture these interactions but are computationally prohibitive",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "simulation",
+      "neural",
+      "RAG",
+      "planning"
+    ]
+  },
+  {
+    "title": "Defense Against Latent Adversarial Behaviors In Open-Weight LLMs",
+    "url": "https://arxiv.org/abs/2612.29727",
+    "source": "arXiv cs.LG",
+    "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.29727v1 Announce Type: new \nAbstract: Open-weight Large Language Models (LLMs) are widely utilized for domain-specific adaptation via Supervised Fine-Tuning (SFT). This workflow is often presumed as predictable and secure when training on benign datasets. However, recent papers break that assumption by demonstrating that a compromised model can harbor latent adversarial behaviors that are activated only after fine-tuning. In this paper we introduce, propose and investigate an array of",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "workflow",
+      "language model",
+      "fine-tuning"
+    ]
+  },
+  {
+    "title": "thedotmack / claude-mem",
+    "url": "https://github.com/thedotmack/claude-mem",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More [160 stars today]",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "Claude",
+      "Gemini",
+      "Copilot"
+    ]
+  },
+  {
+    "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+    "url": "https://arxiv.org/abs/2612.29693",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.29693v1 Announce Type: new \nAbstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID layers, imposing quantization loss and additional computational costs ($O(N^2L^2)$ for attention and $O(NL)$ for linear layers). Although seminal GR literature implicitly assumes that user history mus",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "retrieval",
+      "generative"
+    ]
+  },
+  {
+    "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
+    "url": "https://arxiv.org/abs/2612.29821",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.29821v1 Announce Type: new \nAbstract: A financial agent can produce a plausible portfolio and still be unsafe to sign. We audit two distinct failure modes on 16 synthetic household-allocation tasks: sensitivity to the evaluator's portfolio benchmark and deference to provided tool-like output. Relative to a declared one-year CRRA surplus benchmark, gpt-5.6-luna has a mean certainty-equivalent gap of 88 basis points of assets, but a two-by-two moment grid moves the dollar gap from $917 ",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "GPT"
+    ]
+  },
+  {
+    "title": "Physics-aligned finite maps: Recasting physics-constrained generation as next-state prediction",
+    "url": "https://arxiv.org/abs/2612.29840",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.29840v1 Announce Type: new \nAbstract: Physics-constrained generative modeling aims to generate realistic physical fields that are both distributionally accurate and physically consistent, with applications to inverse problems, conditional generation, and scientific simulation. Yet these two requirements can impose competing objectives: existing methods typically balance generative and physical losses during training or correct samples at inference, leading to trade-offs among fidelity",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "simulation",
+      "inference",
+      "generative"
+    ]
+  },
+  {
+    "title": "Fast Reward Evaluation in Reinforcement Learning via Simulation Optimization",
+    "url": "https://arxiv.org/abs/2612.29901",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.29901v1 Announce Type: new \nAbstract: Reinforcement learning (RL) plays an increasingly critical role in modern artificial intelligence, including decision-making tasks and large language model (LLM) training. In RL, the reward function determines what behavior the policy is optimized to learn. In practice, different candidate rewards can lead to substantially different policy performance, making \\emph{reward evaluation} crucial for selecting rewards that effectively guide policy opti",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "simulation",
+      "language model"
+    ]
+  },
+  {
+    "title": "Rubric Optimization for LLM-Based Automated Grading with Data Synthesis",
+    "url": "https://arxiv.org/abs/2612.29950",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.29950v1 Announce Type: new \nAbstract: Large language models (LLMs) have recently emerged as a promising approach for automatic grading (AG) due to their strong instruction-following and reasoning abilities. Recent work has explored automatic rubric optimization using labeled student responses to address rubric quality issues. However, its effectiveness is often limited by the scarcity of annotations. In this work, we propose a new optimization paradigm, RODS, which leverages the gener",
+    "score": 8.0,
+    "keywords_matched": [
+      "LLM",
+      "language model",
+      "RAG",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "SafeDarwin: Anchored Evolution of Context-Conditioned Safety Memory for Vision-Language Models",
+    "url": "https://arxiv.org/abs/2612.29966",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.29966v1 Announce Type: new \nAbstract: Contextual safety requires vision-language models to refuse harmful requests without over-refusing their benign look-alikes. Self-reflective memory adapts this behavior by retrieving lessons from past inputs, but such guidance can break answers that are correct without memory. We term this failure maladaptive memory reuse. Paired comparisons associate these failures with cross-context retrieval and with lessons derived from failed responses. To ad",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "language model",
+      "memory",
+      "retrieval"
+    ]
+  },
+  {
+    "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+    "url": "https://arxiv.org/abs/2612.30014",
+    "source": "arXiv cs.AI",
+    "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.30014v1 Announce Type: new \nAbstract: The capability of a large language model (LLM) agent depends jointly on its policy and its harness, the executable runtime that mediates interaction with the environment. Existing work either optimizes one side or updates both, but learning still remains essentially one-sided. Co-optimization is difficult because the policy and harness control separate strategies, yet each update changes the problem faced by the other. In this paper, we cast their",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "language model"
+    ]
+  },
+  {
+    "title": "TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly",
+    "url": "https://arxiv.org/abs/2612.29495",
+    "source": "arXiv cs.LG",
+    "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.29495v1 Announce Type: new \nAbstract: Test-Time Scaling (TTS) improves large language models (LLMs) by allocating additional computation at inference time. However, existing work typically optimizes task-level compute allocation, such as using a single TTS graph across a task, overlooking substantial variation in per-query compute requirements. We therefore study a novel problem of query-adaptive TTS routing: given a weak-to-strong LLM pool and a target average compute budget, the goa",
+    "score": 8.0,
+    "keywords_matched": [
+      "LLM",
+      "language model",
+      "RAG",
+      "inference"
+    ]
+  },
+  {
+    "title": "Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models",
+    "url": "https://arxiv.org/abs/2612.29580",
+    "source": "arXiv cs.LG",
+    "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.29580v1 Announce Type: new \nAbstract: Serving engines such as vLLM often store the recurrent state of hybrid language models in bf16 to save memory. On problems from recent math competitions, all ten reasoning models we test hit the token limit more often with bf16 than with fp32. At budgets up to 32K tokens, accuracy drops by up to 9.2 points where vLLM defaults to bf16 and 20 points when bf16 is chosen manually or via deployment recipes. The cause is rounding to nearest, which stall",
+    "score": 8.0,
+    "keywords_matched": [
+      "LLM",
+      "language model",
+      "reasoning",
+      "memory"
+    ]
+  },
+  {
+    "title": "Generative Prompting with Diffusion for Recurring-Domain Continual Adaptation",
+    "url": "https://arxiv.org/abs/2612.29596",
+    "source": "arXiv cs.LG",
+    "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.29596v1 Announce Type: new \nAbstract: Continual Test-time Adaptation (TTA) addresses sequential out-of-distribution scenarios with unlabeled data but overlooks long-term and recurring in-distribution aspects of the real world. Therefore, we introduce Lifelong Continual Adaptation, which enables models to efficiently retrieve domain-specific knowledge when encountering in-distribution data streams with sequential and recurring domains. We found that optimization-based Continual TTA met",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "diffusion",
+      "prompt",
+      "generative"
+    ]
+  },
+  {
+    "title": "Safety Fragility Is a Routing Problem: The Attention Bottleneck Between Harm Detection and Refusal",
+    "url": "https://arxiv.org/abs/2612.29802",
+    "source": "arXiv cs.LG",
+    "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.29802v1 Announce Type: new \nAbstract: Aligned language models refuse harmful requests most of the time, yet that refusal is remarkably fragile. Two lines of research explain the fragility in ways that do not fit together: one localizes safety in a single residual-stream direction or a few attention heads, the other confines it to a narrow basin in weight space that fine-tuning drifts out of. We show that they describe different components of one mechanism. We decompose safety into det",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "language model",
+      "RAG",
+      "fine-tuning"
+    ]
+  },
+  {
+    "title": "Masked Pretrained CNN for Few-Shot High-Fidelity Fluid Dynamics Prediction",
+    "url": "https://arxiv.org/abs/2612.29844",
+    "source": "arXiv cs.LG",
+    "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.29844v1 Announce Type: new \nAbstract: High-fidelity fluid dynamics simulations are critical for understanding complex physical phenomena but are often prohibitively expensive to compute. Recent progress in deep learning has shown that neural networks can serve as surrogate models for such simulations, yet their accuracy typically relies on large amounts of high-fidelity training data. We propose a self-supervised framework that leverages inexpensive, domain-specific low-fidelity simul",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "simulation",
+      "neural",
+      "RAG"
+    ]
+  }
+]
