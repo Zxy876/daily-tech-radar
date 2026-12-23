@@ -1,0 +1,292 @@
+[
+  {
+    "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
+    "url": "https://arxiv.org/abs/2612.31817",
+    "source": "arXiv cs.LG",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.31817v1 Announce Type: new \nAbstract: LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free weight updates based on internal activations to correct small synthetic bugs, yet it remained unclear whether they scale to multi-billion-parameter LLMs or yield a reusable algorithm. We evaluate autonomous weight-editing agents on 4B",
+    "score": 14.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "language model",
+      "autonomous",
+      "fine-tuning",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
+    "url": "https://arxiv.org/abs/2612.31832",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.31832v1 Announce Type: new \nAbstract: Large language model (LLM) agents can now write GPU kernels that beat vendor libraries on isolated benchmarks, but a kernel that is faster in its harness is not necessarily faster inside a serving engine. While building this system, we saw kernels that were 1.10 times faster in the harness cut end-to-end throughput by 55%, because one instruction form made the driver reserve 3 GiB of memory that would otherwise have held the KV cache. We present A",
+    "score": 12.0,
+    "keywords_matched": [
+      "agent",
+      "LLM",
+      "language model",
+      "autonomous",
+      "inference",
+      "memory"
+    ]
+  },
+  {
+    "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+    "url": "https://arxiv.org/abs/2612.31455",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.31455v1 Announce Type: new \nAbstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality dimensions, but aggregate scores can obscure capability-specific failures, while basic validity checks offer limited differentiation among stronger systems. We introduce DeskEval-",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "workflow",
+      "language model"
+    ]
+  },
+  {
+    "title": "Diana: Calibrating the Per-Token Null for Membership Inference on Fine-Tuned LLMs",
+    "url": "https://arxiv.org/abs/2612.31696",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.31696v1 Announce Type: new \nAbstract: Membership inference attacks on language models detect whether a specific text was included in the training data. Fine-tuning on a domain complicates this task: an increase in a token's log-probability over the pre-trained model, which we call its gain, may reflect domain-level learning rather than memorization of the target sequence itself, inflating false positives in reference-based attacks. We introduce Diana (Distribution-Informed Attacks wit",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "language model",
+      "fine-tuning",
+      "inference"
+    ]
+  },
+  {
+    "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+    "url": "https://arxiv.org/abs/2612.31967",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.31967v1 Announce Type: new \nAbstract: Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "autonomous",
+      "prompt",
+      "memory"
+    ]
+  },
+  {
+    "title": "Validating LLM Occupant Agents Against Measured Behavior, Load, and Dynamic-Pricing Demand Response",
+    "url": "https://arxiv.org/abs/2612.33173",
+    "source": "arXiv cs.HC",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.33173v1 Announce Type: new \nAbstract: Large language models (LLMs) offer a promising way to simulate occupant behavior, a long-standing challenge in building energy modeling. However, existing LLM occupant agents are grounded in small or hand-authored persona samples and are rarely validated against independently measured behavior and energy. This study validates an LLM occupant agent that separates routine from reasoning. The routine comes from the American Time Use Survey (ATUS), an",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "language model",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "AgentCore RL Toolkit: Scalable and Portable Reinforcement Learning for Long-Horizon LLM Agents",
+    "url": "https://arxiv.org/abs/2612.31645",
+    "source": "arXiv cs.LG",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.31645v1 Announce Type: new \nAbstract: Long-horizon large language model (LLM) agents need environments that preserve state during long I/O waits and provide strong isolation to prevent their actions from affecting other workloads. Amazon Bedrock AgentCore Runtime meets these needs through isolated, serverless microVM sessions, while scaling CPU to zero during I/O-only waits and reclaiming idle memory. To enable model customization for agents running on this execution foundation, we pr",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "language model",
+      "memory"
+    ]
+  },
+  {
+    "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+    "url": "https://arxiv.org/abs/2612.31537",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.31537v1 Announce Type: new \nAbstract: The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive behaviors. While Large Language Models (LLMs) offer conversational capabilities, their clinical deployment is limited by unreliable protocol adherence and privacy concerns. We introduce a Privacy-First Mul",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "language model"
+    ]
+  },
+  {
+    "title": "Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing",
+    "url": "https://arxiv.org/abs/2612.31632",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.31632v1 Announce Type: new \nAbstract: We compare 12 independently developed in-house artificial-intelligence (AI) agent services with a commercial platform assumed to provide shared connectors, permission-aware search and agent tooling, and then extend the comparison to portfolio sourcing with a shared internal foundation. Logged large-language-model (LLM) effort decompositions feed a paired six-year simulation of cost, rollout and discounted economic net value (DENV), which is not fi",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "simulation"
+    ]
+  },
+  {
+    "title": "Reinforcement Learning for AI Agents with Frozen LLMs",
+    "url": "https://arxiv.org/abs/2612.31743",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.31743v1 Announce Type: new \nAbstract: The growing use of large language model (LLM) based agents in practical applications has created a need for optimization methods that improve performance without expensive finetuning or access to model weights. Although reinforcement learning from human feedback (RLHF) has been effective for preference alignment, it typically requires substantial compute, high cost, and internal weight access, making it difficult to apply when models are accessed ",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "language model"
+    ]
+  },
+  {
+    "title": "Abstain When Reasoning Runs Long: Token-Budget Gating and Its Harm-Dependent Limits in Medical Question Answering",
+    "url": "https://arxiv.org/abs/2612.31769",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.31769v1 Announce Type: new \nAbstract: Reasoning language models frequently overcommit to wrong answers and spend more reasoning tokens before errors than before correct responses. We evaluated a serving-time gate that monitors token IDs mid-stream and abstains once reasoning exceeds a fixed budget across two open-weight architectures (DeepSeek-V4.1-Flash-1214 on vLLM; Qwen4-35B-A3B on Basalt) and 1,100 unique items spanning factual recall (AA-Omniscience, SimpleQA-Verified) and determ",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "language model",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "Prompt Injection That Survives Recovery in LLM Agents",
+    "url": "https://arxiv.org/abs/2612.31782",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.31782v1 Announce Type: new \nAbstract: Prompt injection is unlikely to be fully prevented, so agent deployments increasingly rely on detecting a compromise and then recovering from it, by clearing the conversation, asking the agent to repair its own actions, undoing logged tool calls, or restoring a snapshot. Existing evaluations of recovery assume an attacker who does not plan for cleanup. We study recovery-aware prompt injection, in which the attacker places harm where a given recove",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "prompt"
+    ]
+  },
+  {
+    "title": "Don't Let the Agent Peek: A Plan-Locked Statistical Guard for LLM Agents That Decide A/B Tests",
+    "url": "https://arxiv.org/abs/2612.31884",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.31884v1 Announce Type: new \nAbstract: LLM agents are starting to decide from experiment dashboards whether to ship the treatment of an A/B test. We simulate 630 online experiments day by day with known ground truth, in seven categories, four of them classic traps: stopping at a significant interim look, a sample ratio mismatch, a secondary metric significant by chance, and Simpson's paradox. With a plain prompt, four open LLMs (1.5-7B) shipped 45-100% of the traps, and a best-practice",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "prompt"
+    ]
+  },
+  {
+    "title": "Towards Scalable Discovery and Explanation of Sparse Neurons That Shape Model Behavior",
+    "url": "https://arxiv.org/abs/2612.31979",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.31979v1 Announce Type: new \nAbstract: Fine-tuning is widely used to adapt large language models to specific domains and downstream tasks. Yet even fine-tuning on seemingly benign data can induce unexpected behaviors in settings unrelated to the training task. Existing mechanistic approaches typically characterize these behavioral shifts using coarse layer-wise residual vectors or rely on costly sparse autoencoders trained separately for each checkpoint. An open question is whether the",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "language model",
+      "vector",
+      "fine-tuning"
+    ]
+  },
+  {
+    "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+    "url": "https://arxiv.org/abs/2612.32044",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.32044v1 Announce Type: new \nAbstract: Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their chang",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "language model",
+      "multimodal"
+    ]
+  },
+  {
+    "title": "Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents",
+    "url": "https://arxiv.org/abs/2612.32088",
+    "source": "arXiv cs.AI",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.32088v1 Announce Type: new \nAbstract: Self-improving agents usually rely on validation scores to decide which changes to keep. The same agent, however, can score very differently across repeated runs. In three runs of one ReAct agent on the same 100 questions, accuracy spans 7.7 percentage points, which makes it difficult to tell real improvements from favorable random variation. We study how this uncertainty affects learning from experience in multimodal agents. We decompose learning",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "multimodal",
+      "memory"
+    ]
+  },
+  {
+    "title": "looktap: A Compact Text Interface for LLM Agents to See and Operate Mobile Apps",
+    "url": "https://arxiv.org/abs/2612.31436",
+    "source": "arXiv cs.HC",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.31436v1 Announce Type: new \nAbstract: AI coding agents now write much of the code for mobile apps, but they rarely see the app they are building. Existing mobile automation tools were built for test scripts and human testers. When an agent drives them, they return large XML trees or full-size screenshots, need several calls per step, and take tens of seconds to start. Every call is another model round trip, and every kilobyte returned stays in the agent's context. We present looktap, ",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "automation"
+    ]
+  },
+  {
+    "title": "Remember Me, But Not Like That: Exploring User Expectations of Agent Memory in Design Collaboration Across Sessions",
+    "url": "https://arxiv.org/abs/2612.31810",
+    "source": "arXiv cs.HC",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.31810v1 Announce Type: new \nAbstract: As design collaboration with LLM-based agents continues across sessions, agent memory is increasingly important for carrying forward users' work practices and preferences. However, information accumulated in memory can be accurate without matching what users want remembered, which may hinder sustained collaboration. We developed Memento, a technology probe that lets users compare the memories the agent retained with what they wanted remembered and",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "memory"
+    ]
+  },
+  {
+    "title": "Diffusion Generative Retrieval of Ordered Slates",
+    "url": "https://arxiv.org/abs/2612.31790",
+    "source": "arXiv cs.LG",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.31790v1 Announce Type: new \nAbstract: In generative retrieval, the model memorizes the index in its own parameters. In this setting, the recommender stores the catalog in its weights and emits each item directly as a tuple of semantic ID tokens, without an inference time candidate pool. Diffusion is a natural decoder when the entries of a list are chosen jointly. Most earlier diffusion approaches in generative retrieval operate along the identifier levels of a single item and assemble",
+    "score": 8.0,
+    "keywords_matched": [
+      "diffusion",
+      "inference",
+      "retrieval",
+      "generative"
+    ]
+  },
+  {
+    "title": "sickn33 / agentic-awesome-skills",
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. [828 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "Claude",
+      "Gemini"
+    ]
+  }
+]
