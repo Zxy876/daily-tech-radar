@@ -1,0 +1,256 @@
+[
+  {
+    "title": "mlflow / mlflow",
+    "url": "https://github.com/mlflow/mlflow",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. [14 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "open source"
+    ]
+  },
+  {
+    "title": "sickn33 / agentic-awesome-skills",
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. [546 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "Claude",
+      "Gemini"
+    ]
+  },
+  {
+    "title": "beenuar / AiSOC",
+    "url": "https://github.com/beenuar/AiSOC",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue. [64 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "Claude"
+    ]
+  },
+  {
+    "title": "anthropics / claude-code",
+    "url": "https://github.com/anthropics/claude-code",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. [138 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "Claude",
+      "workflow"
+    ]
+  },
+  {
+    "title": "vllm-project / vllm",
+    "url": "https://github.com/vllm-project/vllm",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs [55 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "LLM",
+      "inference",
+      "memory"
+    ]
+  },
+  {
+    "title": "n8n-io / n8n",
+    "url": "https://github.com/n8n-io/n8n",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. [139 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "workflow",
+      "automation"
+    ]
+  },
+  {
+    "title": "earendil-works / pi",
+    "url": "https://github.com/earendil-works/pi",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI [526 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM"
+    ]
+  },
+  {
+    "title": "alibaba / open-code-review",
+    "url": "https://github.com/alibaba/open-code-review",
+    "source": "GitHub Trending",
+    "published_at": null,
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. [414 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM"
+    ]
+  },
+  {
+    "title": "huggingface / transformers",
+    "url": "https://github.com/huggingface/transformers",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. [59 stars today]",
+    "score": 5.0,
+    "keywords_matched": [
+      "AI",
+      "transformer",
+      "multimodal",
+      "inference"
+    ]
+  },
+  {
+    "title": "Ironies of Automation [pdf]",
+    "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+    "source": "Hacker News",
+    "published_at": "Wed, 23 Dec 2026 21:53:41 +0000",
+    "description": "Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf Comments URL: https://news.ycombinator.com/item?id=51029408 Points: 37 # Comments: 6",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "automation"
+    ]
+  },
+  {
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "source": "Hacker News",
+    "published_at": "Wed, 23 Dec 2026 19:56:25 +0000",
+    "description": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 108 # Comments: 58",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "source": "Hacker News Best",
+    "published_at": "Wed, 23 Dec 2026 13:19:20 +0000",
+    "description": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html Comments URL: https://news.ycombinator.com/item?id=51022703 Points: 566 # Comments: 185",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "Claude"
+    ]
+  },
+  {
+    "title": "Google got Gemini back to the frontier",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "source": "Hacker News Best",
+    "published_at": "Tue, 22 Dec 2026 19:47:35 +0000",
+    "description": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 479 # Comments: 250",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "Gemini"
+    ]
+  },
+  {
+    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "source": "Hacker News Best",
+    "published_at": "Tue, 22 Dec 2026 06:05:14 +0000",
+    "description": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442 Points: 1741 # Comments: 521",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "Claude"
+    ]
+  },
+  {
+    "title": "NVIDIA / NOCA",
+    "url": "https://github.com/NVIDIA/NOCA",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. [2,957 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "agent",
+      "workflow"
+    ]
+  },
+  {
+    "title": "deepspeedai / DeepSpeed",
+    "url": "https://github.com/deepspeedai/DeepSpeed",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective. [6 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "inference"
+    ]
+  },
+  {
+    "title": "apache / airflow",
+    "url": "https://github.com/apache/airflow",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows [19 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "workflow"
+    ]
+  },
+  {
+    "title": "langchain-ai / deepagents",
+    "url": "https://github.com/langchain-ai/deepagents",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "The batteries-included agent harness. [36 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "appwrite / appwrite",
+    "url": "https://github.com/appwrite/appwrite",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more [34 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "agent",
+      "RAG"
+    ]
+  },
+  {
+    "title": "nrwl / nx",
+    "url": "https://github.com/nrwl/nx",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "The Monorepo Platform that amplifies both developers and AI agents. Nx optimizes your builds, scales your CI, and fixes failed PRs automatically. Ship in half the time. [0 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  }
+]
