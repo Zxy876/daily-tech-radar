@@ -1,0 +1,290 @@
+[
+  {
+    "title": "promptfoo / promptfoo",
+    "url": "https://github.com/promptfoo/promptfoo",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic. [36 stars today]",
+    "score": 14.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "Claude",
+      "Gemini",
+      "GPT",
+      "RAG",
+      "prompt"
+    ]
+  },
+  {
+    "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+    "url": "https://arxiv.org/abs/2612.39780",
+    "source": "arXiv cs.AI",
+    "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.39780v1 Announce Type: new \nAbstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward pas",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "neural",
+      "language model"
+    ]
+  },
+  {
+    "title": "Agentic AI in Project Management",
+    "url": "https://arxiv.org/abs/2612.40131",
+    "source": "arXiv cs.AI",
+    "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.40131v1 Announce Type: new \nAbstract: The rapid integration of Artificial Intelligence (AI) into organizational workflows is inducing a structural transformation in Project Management (PM), shifting operational paradigms from statistical forecasting and prompt-driven content synthesis toward bounded autonomous execution. However, the extant literature frequently mixes commercial product nomenclature with underlying computational architectures, obscuring critical distinctions in autono",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "workflow",
+      "autonomous",
+      "prompt"
+    ]
+  },
+  {
+    "title": "Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images",
+    "url": "https://arxiv.org/abs/2612.40152",
+    "source": "arXiv cs.AI",
+    "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.40152v1 Announce Type: new \nAbstract: Chain-of-thought (CoT) reasoning has advanced the problem-solving capabilities of large language models, yet its benefits for multimodal models remain mixed, particularly in visual spatial reasoning. In this work, we show that image quality is a key factor in understanding this discrepancy. Across five benchmarks, nine image degradation types, three severity levels and seven multimodal large language models, CoT better preserves accuracy than dire",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "LLM",
+      "language model",
+      "multimodal",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "Improving Attacks on Agents with Adversarial Decision Support",
+    "url": "https://arxiv.org/abs/2612.40277",
+    "source": "arXiv cs.AI",
+    "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.40277v1 Announce Type: new \nAbstract: LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for example, execute unsafe code or leak private information), a red team attacker must coordinate adversarial prompts with environment information to create prompt injections; for example, a target agent may be vulnerable to manipulation via an email inbo",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "autonomous",
+      "prompt"
+    ]
+  },
+  {
+    "title": "Continuous Compliance and Automated Assurance for Agentic AI Systems",
+    "url": "https://arxiv.org/abs/2612.40308",
+    "source": "arXiv cs.AI",
+    "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.40308v1 Announce Type: new \nAbstract: Agentic AI systems, which use language models to plan, invoke tools, and perform actions with delegated authority, evolve faster than conventional audit and certification cycles. Changes to models, prompts, tools, and retrieval corpora can invalidate previous compliance evidence, leaving periods in which compliance is asserted without adequate support. This paper examines the limitations of point-in-time assurance for agentic systems and proposes ",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "language model",
+      "prompt",
+      "retrieval"
+    ]
+  },
+  {
+    "title": "GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs",
+    "url": "https://arxiv.org/abs/2612.40315",
+    "source": "arXiv cs.LG",
+    "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.40315v1 Announce Type: new \nAbstract: Diffusion language models denoise a whole canvas of positions at once, and the largest open ones are mixture-of-experts, which puts almost all of their weight in the expert tensors. In DiffusionGemma-26B-A4B they hold 90.4% of the text parameters and 45.7 of its 50.5 GB, so the experts are the memory bottleneck and thus quantising them is critical for model compression. That compression pays off up to a certain point. A roofline over the positions",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "diffusion",
+      "language model",
+      "RAG",
+      "memory"
+    ]
+  },
+  {
+    "title": "cheaper-inference / OmniRoute",
+    "url": "https://github.com/cheaper-inference/OmniRoute",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot. [332 stars today]",
+    "score": 10.0,
+    "keywords_matched": [
+      "AI",
+      "Claude",
+      "Copilot",
+      "open source",
+      "inference"
+    ]
+  },
+  {
+    "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+    "url": "https://arxiv.org/abs/2612.39837",
+    "source": "arXiv cs.AI",
+    "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.39837v1 Announce Type: new \nAbstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its agentic value from physics rather than from model scale, and we test this by presenting MateriAl, a virtual characterization engineer for short fiber-reinforced composites. MateriAl p",
+    "score": 8.0,
+    "keywords_matched": [
+      "agent",
+      "simulation",
+      "language model",
+      "retrieval"
+    ]
+  },
+  {
+    "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+    "url": "https://arxiv.org/abs/2612.39907",
+    "source": "arXiv cs.AI",
+    "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.39907v1 Announce Type: new \nAbstract: Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that makes this distinction explicit. A planner specifies operations and their dependencies, while an executor grounds tool arguments in observations as they become available. A frozen reviewer compares the",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "workflow",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "Recorded scores allow activation-based safety monitors to be maintained across language model updates",
+    "url": "https://arxiv.org/abs/2612.40172",
+    "source": "arXiv cs.AI",
+    "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.40172v1 Announce Type: new \nAbstract: Activation-based safety monitors use a language model's hidden states to assign each prompt a harmfulness score. Because fine-tuning and editing can alter these representations, deployed monitors may require adaptation. Prior studies explored retraining with labeled prompts and activation realignment using the original model or its stored activations. We introduce Archive Porting (ArcPort), which uses logged prompts and their scores, without the o",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "language model",
+      "fine-tuning",
+      "prompt"
+    ]
+  },
+  {
+    "title": "From Model Performance to Clinical Value in Medical Artificial Intelligence",
+    "url": "https://arxiv.org/abs/2612.40391",
+    "source": "arXiv cs.AI",
+    "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.40391v1 Announce Type: new \nAbstract: Medical artificial intelligence encompasses predictive, generative, agentic, embodied, and drug-discovery systems with distinct outputs and clinical implications. We propose a claim-matched evaluation framework linking AI outputs and intended uses to five evidence dimensions: technical validity, external validity, workflow validity, clinical or experimental utility, and lifecycle validity. By distinguishing benchmark performance from real-world va",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "workflow",
+      "generative"
+    ]
+  },
+  {
+    "title": "MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference",
+    "url": "https://arxiv.org/abs/2612.39913",
+    "source": "arXiv cs.LG",
+    "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.39913v1 Announce Type: new \nAbstract: Masked diffusion models (MDMs) offer a promising alternative to autoregressive language models by enabling parallel token generation. Recent self-correction techniques, such as remasking, can improve generation quality, but their behavior under parallel token updates still remains poorly understood. In particular, the induced transition kernels can deviate from the desired sampling dynamics, undermining the motivation of diffusion-based generation",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "diffusion",
+      "language model",
+      "inference"
+    ]
+  },
+  {
+    "title": "Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning",
+    "url": "https://arxiv.org/abs/2612.40043",
+    "source": "arXiv cs.LG",
+    "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.40043v1 Announce Type: new \nAbstract: In multimodal tabular learning, image and text columns are encoded with pretrained encoders, and the embeddings are then passed to a tabular head. Recent work has shown that fine-tuning the encoders on the target often improves performance. However, fine-tuning the encoder on the same set as the downstream tabular head introduces a distribution shift: the encoder overfits the training labels, so the head is fit on embeddings that are more predicti",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "multimodal",
+      "embedding",
+      "fine-tuning"
+    ]
+  },
+  {
+    "title": "Godwit: Burning Model Weights for KV Cache During a Single Generation",
+    "url": "https://arxiv.org/abs/2612.40182",
+    "source": "arXiv cs.LG",
+    "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.40182v1 Announce Type: new \nAbstract: A language model that holds its weights fixed has a hard horizon: once the weights $W$ and the growing key-value (KV) cache fill the device memory $M$, generation stops. We study Godwit Endurance Inference (GEI), in which a model with nested sub-configurations burns its own weights during a single generation, downward only, and hands the freed memory to the KV cache. We formulate the problem as finite-horizon control under the constraint $W(c_t)+K",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "language model",
+      "inference",
+      "memory"
+    ]
+  },
+  {
+    "title": "future-agi / future-agi",
+    "url": "https://github.com/future-agi/future-agi",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0. [906 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "simulation"
+    ]
+  },
+  {
+    "title": "mlflow / mlflow",
+    "url": "https://github.com/mlflow/mlflow",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. [299 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "open source"
+    ]
+  },
+  {
+    "title": "yushui2022 / Moltskin-Browser",
+    "url": "https://github.com/yushui2022/Moltskin-Browser",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). [370 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "Claude",
+      "GPT"
+    ]
+  },
+  {
+    "title": "Safe Automated Research",
+    "url": "https://arxiv.org/abs/2612.39815",
+    "source": "arXiv cs.AI",
+    "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.39815v1 Announce Type: new \nAbstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research cap",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "automation",
+      "reasoning"
+    ]
+  },
+  {
+    "title": "Design and Analysis of Nano Medical Foundation Models",
+    "url": "https://arxiv.org/abs/2612.39824",
+    "source": "arXiv cs.AI",
+    "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "description": "arXiv:2612.39824v1 Announce Type: new \nAbstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based generalization. A synthetic dataset of approximately 31",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "workflow",
+      "language model"
+    ]
+  }
+]
