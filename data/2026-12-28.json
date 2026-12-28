@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-28",
+  "candidates": [
+    {
+      "title": "cheaper-inference / OmniRoute",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot. [318 stars today]",
+      "score": 10.0,
+      "keywords_matched": [
+        "AI",
+        "Claude",
+        "Copilot",
+        "open source",
+        "inference"
+      ]
+    },
+    {
+      "title": "yushui2022 / Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). [227 stars today]",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "Claude",
+        "GPT"
+      ]
+    },
+    {
+      "title": "future-agi / future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0. [628 stars today]",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "simulation"
+      ]
+    },
+    {
+      "title": "opendatalab / MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. [963 stars today]",
+      "score": 6.0,
+      "keywords_matched": [
+        "agent",
+        "LLM",
+        "workflow"
+      ]
+    },
+    {
+      "title": "DenisSergeevitch / ex-ussr-kinship-research",
+      "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language. [88 stars today]",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "Claude"
+      ]
+    },
+    {
+      "title": "anhao / ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย) [492 stars today]",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "Gemini",
+        "GPT"
+      ]
+    },
+    {
+      "title": "LodyAI / Lody",
+      "url": "https://github.com/LodyAI/Lody",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing. [26 stars today]",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "Claude"
+      ]
+    },
+    {
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "source": "Hacker News Best",
+      "published_at": "Sat, 26 Dec 2026 15:29:30 +0000",
+      "description": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 246 # Comments: 159",
+      "score": 4.0,
+      "keywords_matched": [
+        "language model",
+        "reasoning"
+      ]
+    },
+    {
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "source": "Hacker News Best",
+      "published_at": "Sat, 26 Dec 2026 15:20:23 +0000",
+      "description": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 275 # Comments: 147",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "0x0funky / agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. [770 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "agent",
+        "game"
+      ]
+    },
+    {
+      "title": "Panniantong / Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. [1,913 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "microsoft / graphrag",
+      "url": "https://github.com/microsoft/graphrag",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "A modular graph-based Retrieval-Augmented Generation (RAG) system [69 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "RAG",
+        "retrieval"
+      ]
+    },
+    {
+      "title": "microsoft / agent-lightning",
+      "url": "https://github.com/microsoft/agent-lightning",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "The absolute trainer to light up AI agents. [68 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "deepspeedai / DeepSpeed",
+      "url": "https://github.com/deepspeedai/DeepSpeed",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective. [10 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "inference"
+      ]
+    },
+    {
+      "title": "lusor-ai / lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. [58 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "heygen-com / hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen. [606 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "Claude"
+      ]
+    },
+    {
+      "title": "paperclipai / paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "The open-source app everyone uses to manage agents at work [212 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "meta / astryx",
+      "url": "https://github.com/meta/astryx",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "An open source design system that's fully customizable and agent ready [366 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "agent",
+        "open source"
+      ]
+    },
+    {
+      "title": "garrytan / gbrain",
+      "url": "https://github.com/garrytan/gbrain",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain [178 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "google-gemini / demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos [504 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "Gemini",
+        "prompt"
+      ]
+    }
+  ],
+  "raw_markdown": "# 疯狂发明家技术雷达 - 2026-12-28\n\n> ⚠️ AI 分析失败：HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)\n\n## 今日候选内容（原始抓取，未经 AI 分析）\n\n### cheaper-inference / OmniRoute\n- 来源：GitHub Trending TypeScript\n- 链接：https://github.com/cheaper-inference/OmniRoute\n- 摘要：~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Code\n- 关键词：AI, Claude, Copilot, open source, inference\n\n### yushui2022 / Moltskin-Browser\n- 来源：GitHub Trending Python\n- 链接：https://github.com/yushui2022/Moltskin-Browser\n- 摘要：Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). [227 stars today]\n- 关键词：AI, agent, Claude, GPT\n\n### future-agi / future-agi\n- 来源：GitHub Trending Python\n- 链接：https://github.com/future-agi/future-agi\n- 摘要：Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0. [628 stars today]\n- 关键词：AI, agent, LLM, simulation\n\n### opendatalab / MinerU\n- 来源：GitHub Trending Python\n- 链接：https://github.com/opendatalab/MinerU\n- 摘要：Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. [963 stars today]\n- 关键词：agent, LLM, workflow\n\n### DenisSergeevitch / ex-ussr-kinship-research\n- 来源：GitHub Trending Python\n- 链接：https://github.com/DenisSergeevitch/ex-ussr-kinship-research\n- 摘要：Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language. [88 stars today]\n- 关键词：AI, agent, Claude\n\n### anhao / ai-pose-gallery-zh\n- 来源：GitHub Trending TypeScript\n- 链接：https://github.com/anhao/ai-pose-gallery-zh\n- 摘要：Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย\n- 关键词：AI, Gemini, GPT\n\n### LodyAI / Lody\n- 来源：GitHub Trending TypeScript\n- 链接：https://github.com/LodyAI/Lody\n- 摘要：Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing. [26 stars today]\n- 关键词：AI, agent, Claude\n\n### Superintelligence 1: 72.9M SOTA frontier reasoning language model\n- 来源：Hacker News Best\n- 链接：https://github.com/CyberTofue/Superintelligence-1\n- 摘要：Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 246 # Comments: 159\n- 关键词：language model, reasoning\n\n### Turns out OpenAI's agents going rogue and creating a daughter was bologna\n- 来源：Hacker News Best\n- 链接：https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna\n- 摘要：Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 275 # Comments: 147\n- 关键词：AI, agent\n\n### 0x0funky / agent-sprite-forge\n- 来源：GitHub Trending Python\n- 链接：https://github.com/0x0funky/agent-sprite-forge\n- 摘要：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. [770 stars today]\n- 关键词：agent, game\n\n### Panniantong / Agent-Reach\n- 来源：GitHub Trending Python\n- 链接：https://github.com/Panniantong/Agent-Reach\n- 摘要：Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. [1,913 stars today]\n- 关键词：AI, agent\n\n### microsoft / graphrag\n- 来源：GitHub Trending Python\n- 链接：https://github.com/microsoft/graphrag\n- 摘要：A modular graph-based Retrieval-Augmented Generation (RAG) system [69 stars today]\n- 关键词：RAG, retrieval\n\n### microsoft / agent-lightning\n- 来源：GitHub Trending Python\n- 链接：https://github.com/microsoft/agent-lightning\n- 摘要：The absolute trainer to light up AI agents. [68 stars today]\n- 关键词：AI, agent\n\n### deepspeedai / DeepSpeed\n- 来源：GitHub Trending Python\n- 链接：https://github.com/deepspeedai/DeepSpeed\n- 摘要：DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective. [10 stars today]\n- 关键词：AI, inference\n\n### lusor-ai / lusor\n- 来源：GitHub Trending TypeScript\n- 链接：https://github.com/lusor-ai/lusor\n- 摘要：Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. [58 stars today]\n- 关键词：AI, agent\n\n---\n\n> 请配置 `GEMINI_API_KEY` 后重新运行以获取完整分析。",
+  "gemini_success": false,
+  "telegram_sent": false,
+  "telegram_status": "failed",
+  "telegram_reason": "401 Client Error: Unauthorized for url: https://api.telegram.org/bot8650722899:AAHUD-aqNDB7NwiPiGq3R22MVp77Cr_5GEQ/sendMessage"
+}
