@@ -1,0 +1,263 @@
+[
+  {
+    "title": "0x4m4 / hexstrike-ai",
+    "url": "https://github.com/0x4m4/hexstrike-ai",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. [161 stars today]",
+    "score": 16.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "LLM",
+      "Claude",
+      "Copilot",
+      "automation",
+      "GPT",
+      "autonomous"
+    ]
+  },
+  {
+    "title": "ruvnet / ruflo",
+    "url": "https://github.com/ruvnet/ruflo",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated [94 stars today]",
+    "score": 16.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "Claude",
+      "workflow",
+      "autonomous",
+      "RAG",
+      "vector",
+      "memory"
+    ]
+  },
+  {
+    "title": "yushui2022 / Moltskin-Browser",
+    "url": "https://github.com/yushui2022/Moltskin-Browser",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). [480 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "Claude",
+      "GPT"
+    ]
+  },
+  {
+    "title": "langfuse / langfuse",
+    "url": "https://github.com/langfuse/langfuse",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud. [43 stars today]",
+    "score": 8.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "open source",
+      "prompt"
+    ]
+  },
+  {
+    "title": "opendatalab / MinerU",
+    "url": "https://github.com/opendatalab/MinerU",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. [1,025 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "agent",
+      "LLM",
+      "workflow"
+    ]
+  },
+  {
+    "title": "ComposioHQ / awesome-claude-skills",
+    "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows [62 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "Claude",
+      "workflow"
+    ]
+  },
+  {
+    "title": "anhao / ai-pose-gallery-zh",
+    "url": "https://github.com/anhao/ai-pose-gallery-zh",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย) [377 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "Gemini",
+      "GPT"
+    ]
+  },
+  {
+    "title": "thisnick / agent-wechat",
+    "url": "https://github.com/thisnick/agent-wechat",
+    "source": "GitHub Trending",
+    "published_at": null,
+    "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端 [1,877 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "AI",
+      "agent",
+      "open source"
+    ]
+  },
+  {
+    "title": "infiniflow / ragflow",
+    "url": "https://github.com/infiniflow/ragflow",
+    "source": "GitHub Trending",
+    "published_at": null,
+    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. [280 stars today]",
+    "score": 6.0,
+    "keywords_matched": [
+      "agent",
+      "RAG",
+      "retrieval"
+    ]
+  },
+  {
+    "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+    "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+    "source": "Hacker News",
+    "published_at": "Tue, 29 Dec 2026 17:06:32 +0000",
+    "description": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 142 # Comments: 15",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "game"
+    ]
+  },
+  {
+    "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+    "url": "https://john-leitch.github.io/win31.html",
+    "source": "Hacker News",
+    "published_at": "Tue, 29 Dec 2026 15:16:26 +0000",
+    "description": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work. It's still rough around the edges, so don't use it in production, but it's good for a game of Solitaire. Comments URL: https://news.ycombinator.com/item?id=51104864 Points: 49 # Comments: 14",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "game"
+    ]
+  },
+  {
+    "title": "Every \"rogue AI\" incident was prompted to go rogue",
+    "url": "https://emeraldbook.org/news/dec-2526-2/",
+    "source": "Hacker News Best",
+    "published_at": "Tue, 29 Dec 2026 04:13:21 +0000",
+    "description": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 457 # Comments: 230",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "prompt"
+    ]
+  },
+  {
+    "title": "SomebodyGPT – Humans Replace AI",
+    "url": "https://somebodygpt.com/",
+    "source": "Hacker News Best",
+    "published_at": "Mon, 28 Dec 2026 12:39:41 +0000",
+    "description": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 398 # Comments: 181",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "GPT"
+    ]
+  },
+  {
+    "title": "0x0funky / agent-sprite-forge",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. [2,086 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "agent",
+      "game"
+    ]
+  },
+  {
+    "title": "Panniantong / Agent-Reach",
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. [1,676 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "bytedance / deer-flow",
+    "url": "https://github.com/bytedance/deer-flow",
+    "source": "GitHub Trending Python",
+    "published_at": null,
+    "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. [401 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "agent",
+      "RAG"
+    ]
+  },
+  {
+    "title": "shinyobjectz / raea",
+    "url": "https://github.com/shinyobjectz/raea",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows. [295 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "game"
+    ]
+  },
+  {
+    "title": "lusor-ai / lusor",
+    "url": "https://github.com/lusor-ai/lusor",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. [662 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "Bennettxai / FounderOS",
+    "url": "https://github.com/Bennettxai/FounderOS",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard. [179 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "agent"
+    ]
+  },
+  {
+    "title": "heygen-com / hyperframes",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "source": "GitHub Trending TypeScript",
+    "published_at": null,
+    "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen. [722 stars today]",
+    "score": 4.0,
+    "keywords_matched": [
+      "AI",
+      "Claude"
+    ]
+  }
+]
