@@ -1,0 +1,263 @@
+{
+  "date": "2027-01-01",
+  "candidates": [
+    {
+      "title": "ruvnet / ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated [130 stars today]",
+      "score": 16.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "Claude",
+        "workflow",
+        "autonomous",
+        "RAG",
+        "vector",
+        "memory"
+      ]
+    },
+    {
+      "title": "yushui2022 / Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). [503 stars today]",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "Claude",
+        "GPT"
+      ]
+    },
+    {
+      "title": "headroomlabs-ai / headroom",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server. [54 stars today]",
+      "score": 8.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "LLM",
+        "RAG"
+      ]
+    },
+    {
+      "title": "opendatalab / MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. [968 stars today]",
+      "score": 6.0,
+      "keywords_matched": [
+        "agent",
+        "LLM",
+        "workflow"
+      ]
+    },
+    {
+      "title": "unslothai / unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. [336 stars today]",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "LLM",
+        "diffusion"
+      ]
+    },
+    {
+      "title": "hatchet-dev / hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows [35 stars today]",
+      "score": 6.0,
+      "keywords_matched": [
+        "AI",
+        "agent",
+        "workflow"
+      ]
+    },
+    {
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "source": "Hacker News",
+      "published_at": "Thu, 31 Dec 2026 23:58:38 +0000",
+      "description": "Over the past month, many Anthropic decisions have completely changed how I see the company: - An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that \"The elite who are in control do not need to be human\" ( https://x.com/mgrczyk/status/2136614860826067238 ). Anthropic's communications head said the first post was not OK ( https://x.com/edwinarbus/status/2137292865768436062 ). - Anthropic ran an undisclosed t",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "Claude"
+      ]
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "Hacker News",
+      "published_at": "Thu, 31 Dec 2026 16:22:24 +0000",
+      "description": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Comments URL: https://news.ycombinator.com/item?id=51134890 Points: 620 # Comments: 532",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "Claude"
+      ]
+    },
+    {
+      "title": "0x0funky / agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. [1,260 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "agent",
+        "game"
+      ]
+    },
+    {
+      "title": "bytedance / deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. [376 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "agent",
+        "RAG"
+      ]
+    },
+    {
+      "title": "MakazhanAlpamys / Soup",
+      "url": "https://github.com/MakazhanAlpamys/Soup",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU. [27 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "LLM"
+      ]
+    },
+    {
+      "title": "ZhuLinsen / daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs. [196 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "LLM"
+      ]
+    },
+    {
+      "title": "mvanhorn / last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "source": "GitHub Trending Python",
+      "published_at": null,
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. [178 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "KeygraphHQ / shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. [207 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "vector"
+      ]
+    },
+    {
+      "title": "shinyobjectz / raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows. [318 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "game"
+      ]
+    },
+    {
+      "title": "Bennettxai / FounderOS",
+      "url": "https://github.com/Bennettxai/FounderOS",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard. [216 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "l0ng-ai / openidea",
+      "url": "https://github.com/l0ng-ai/openidea",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux. [220 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "nocobase / nocobase",
+      "url": "https://github.com/nocobase/nocobase",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "NocoBase is the open-source foundation for building business software with AI. With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably. [21 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    },
+    {
+      "title": "nexu-io / openmotion",
+      "url": "https://github.com/nexu-io/openmotion",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy. [103 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "agent",
+        "Claude"
+      ]
+    },
+    {
+      "title": "mastra-ai / mastra",
+      "url": "https://github.com/mastra-ai/mastra",
+      "source": "GitHub Trending TypeScript",
+      "published_at": null,
+      "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents. [14 stars today]",
+      "score": 4.0,
+      "keywords_matched": [
+        "AI",
+        "agent"
+      ]
+    }
+  ],
+  "raw_markdown": "# 疯狂发明家技术雷达 - 2027-01-01\n\n这里是为你筛选的 **5 项最契合“设计/艺术 + CS”跨界实验的技术信号**。今天重点浮现的趋势是：**代码即渲染（Code-as-Canvas）、Spec-driven 视觉生成（以 Markdown 规约驱动动效与精灵），以及长程复杂状态的极端压缩**。\n\n---\n\n## 1. shinyobjectz / raea\n- **来源**：GitHub Trending TypeScript\n- **链接**：https://github.com/shinyobjectz/raea\n- **一句话解释**：用自然语言在本地 GPU 上驱动 Three.js 与 Solid.js，实时合成 3D 场景、动态图形与微型游戏的本地渲染引擎。\n- **它为什么重要**：它跳过了传统 Stable Diffusion 等“光栅像素幻觉”，直接让 AI 生成 **代码级、矢量级、可交互的 3D/Three.js 资产**。对于做创意编程（Creative Coding）和程序化生成的人来说，这是可调试、可实时改参的活体系统。\n- **技术趋势标签**：#CreativeCoding #ThreeJS #Generative3D #LocalGPU #WebGPU\n- **可复用模式**：**“Prompt -> 状态机/参数集 -> Three.js 实时渲染树”** 的代码直出管线，而非黑盒视频生成。\n- **疯狂发明家灵感**：\n  1. *一个小实验*：做一个由声音输入控制的 Shader 雕塑，让 Agent 根据麦克风环境音的频谱特征，实时热重载 Three.js 几何体形变。\n  2. *一个中型项目*：**“LLM 建筑沙盒”**——输入一条世界观设定，Agent 自动搭建由 Three.js 构成的无尽程序化低模展厅，支持第一人称漫游与物理碰撞。\n  3. *一个艺术/游戏/叙事方向*：**“活体数字遗迹”**。一个由日记驱动的 3D 浮岛系统，每天 Agent 解析你写下的文字，在网页里“长”出一块特定地貌和发光植被，越悲伤地形越崎岖，越平静水面越宽阔。\n- **对我项目的启发**：在构建你的世界生成或可交互 Agent 容器时，不要只想着渲染文本或 2D 像素，直接把 Three.js 节点树暴露给 Agent 作为操作画布。\n- **今天是否值得深入研究**：是\n- **建议行动**：做demo\n\n---\n\n## 2. 0x0funky / agent-sprite-forge\n- **来源**：GitHub Trending Python\n- **链接**：https://github.com/0x0funky/agent-sprite-forge\n- **一句话解释**：专为 Agent 打造的游戏资产全流水线技能集，从单个指令自动生成 2D 角色、帧动画、瓦片地图，直到装配出可在浏览器运行的游戏。\n- **它为什么重要**：以往 AI 生成游戏美术是一堆碎片图，需要人工切图、拼贴、写控制器。该项目把**“美术资产规范（Sprite Sheet/Tilemap）”**与**“可运行逻辑代码”**绑定成 Agent 的原生 Action，是极佳的端到端生成范例。\n- **技术趋势标签**：#GameDev #SpriteGeneration #AgentSkills #ProceduralContent\n- **可复用模式**：**结构化资产清单规约**——Agent 生成的不是单张图，而是带元数据（帧率、碰撞体积、状态机标签）的复合资产包。\n- **疯狂发明家灵感**：\n  1. *一个小实验*：给它一段宝可梦风格的宠物描述，让它自动生成包含 4 方向行走、待机、受击 3 组动画的精灵图表并打包成 JSON。\n  2. *一个中型项目*：**“即兴地牢发生器”**。基于玩家聊天室对话，后台 Agent 每隔 5 分钟拉取最新槽点，生成对应的像素怪物 BOSS、特殊掉落物及对战网页。\n  3. *一个艺术/游戏/叙事方向*：**“自叙事像素生态球”**。在屏幕角落挂一个小窗口，两个 AI 角色在其中生活、演化，自动生成它们建造的小屋瓦片和工具外观，玩家只能通过扔纸条（文字）干预生态。\n- **对我项目的启发**：非常适合结合 Minecraft 或像素沙盒项目。将“生成资产”抽象为 Agent 标准工具包（Tool Call），让 Agent 自行决定何时扩充游戏道具库。\n- **今天是否值得深入研究**：是\n- **建议行动**：试用\n\n---\n\n## 3. nexu-io / openmotion\n- **来源**：GitHub Trending TypeScript\n- **链接**：https://github.com/nexu-io/openmotion\n- **一句话解释**：开源 Agent 视频动效工作台，通过结构化的 `Motion.md` 规约驱动动画逻辑与视频合成。\n- **它为什么重要**：**Spec-driven Development 的典范实践！** 它没有用繁琐的 GUI 节点树，而是把复杂的动效和视频时间轴抽象为人类与 LLM 都能轻松读写的 `Motion.md`。Agent 只要编辑 Markdown，就能精准控制图层动效与节奏。\n- **技术趋势标签**：#SpecDriven #MotionDesign #MarkdownAsCode #VideoAutomation\n- **可复用模式**：**“文档即时间轴（Markdown-driven Timeline）”**。用标准 Markdown 描述时间区间、转场效果、样式规约，降低 Agent 输出多媒体内容的幻觉率。\n- **疯狂发明家灵感**：\n  1. *一个小实验*：写一个极简的 10 行 `Motion.md`，写个脚本调用 Claude Code 自动微调其缓动曲线（Easing）和节奏，观察成片变化。\n  2. *一个中型项目*：**“学术 Paper 自动动图发生器”**。输入一段算法公式描述，Agent 自动撰写 `Motion.md` 并渲染出用于推特传播的几何几何变换解释动画。\n  3. *一个艺术/游戏/叙事方向*：**“动态文字诗（Concrete Poetry Engine）”**。把叙事文本的时间轴与情绪强度绑定，Agent 输出诗歌的同时生成文字破碎、下坠、凝结的动效视频，实现生成式动态排印学（Generative Typography）。\n- **对我项目的启发**：你关注的 spec-driven 概念在视觉领域有了具象载体。思考你的设计工具：**能否把游戏世界状态、关卡设计或 UI 界面也规范成某种 `.spec.md` 让 Agent 自行维护？**\n- **今天是否值得深入研究**：是\n- **建议行动**：收藏\n\n---\n\n## 4. headroomlabs-ai / headroom\n- **来源**：GitHub Trending Python\n- **链接**：https://github.com/headroomlabs-ai/headroom\n- **一句话解释**：专为 Agent 优化的前置上下文压缩中间件，可作为 MCP 服务运行，在工具调用输出、JSON 和 RAG 送入 LLM 前砍掉 60-95% 的 Token。\n- **它为什么重要**：构建大型游戏系统、世界生成模拟或复杂工作流时，最大的绊脚石是“环境状态数据太庞大”（例如整个 Minecraft 局部区块的方块数据，或一个长篇叙事的实体关系图）。它提供了一种在 LLM 前置代理层进行语义瘦身的机制。\n- **技术趋势标签**：#ContextCompression #MCP #AgentPerformance #TokenEfficiency\n- **可复用模式**：**结构敏感型透明代理（Semantic Proxy Layer）**。在 Agent 与环境工具之间插入无损/低损压缩协议，保持高信息密度。\n- **疯狂发明家灵感**：\n  1. *一个小实验*：抓取一个 10,000 行的复杂游戏存档 JSON，通过 Headroom 的压缩规则过滤，测试同一提示词下 LLM 决策准确率是否维持 100%。\n  2. *一个中型项目*：**“巨型叙事状态剪枝器”**。挂载在长篇叙事 Agent 上，持续压缩几万字的 NPC 历史状态与世界记忆，仅保留强因果关系链，让 Agent 拥有百小时不崩塌的长期上下文。\n  3. *一个艺术/游戏/叙事方向*：**“高压缩态赛博考古学”**。故意让多个 Agent 在被极端压缩的信息通道（类似于丢包无线电）中进行沟通与世界重建，观察低带宽引发的语言突变与荒诞叙事（AI 版本的传话筒游戏）。\n- **对我项目的启发**：做 Agent workflow 时，往往为了防爆上下文而妥协系统复杂度。这种预处理模式提醒我们：**在数据喂给模型之前，先用确定性算法做语法层/结构层压缩。**\n- **今天是否值得深入研究**：是\n- **建议行动**：试用\n\n---\n\n## 5. bytedance / deer-flow\n- **来源**：GitHub Trending Python\n- **链接**：https://github.com/bytedance/deer-flow\n- **一句话解释**：开源的长周期超长任务 Agent 框架，集成沙箱、动态记忆、消息网关与子代理树，专门解决跨数分钟到数小时的深层任务。\n- **它为什么重要**：一般的 Agent 只能完成问答或单步操作，而真正的生成式系统（如程序化生成一整套包含逻辑、资产、文档的微型游戏）需要**长时间离线演化**。它的沙箱和消息网关架构非常适合拿来做“自主进化的虚拟生态”。\n- **技术趋势标签**：#LongHorizon #SuperAgent #Sandbox #MultiAgentMesh\n- **可复用模式**：**分层沙箱任务编排（Hierarchical Sandbox Orchestration）**。高层级负责战略拆解，底层在受控沙箱中执行长时间编译、模拟和试错。\n- **疯狂发明家灵感**：\n  1. *一个小实验*：丢给它一个“设计一个三连消小游戏规则”的目标，让它在无干预下自主编写规则、写单元测试、跑跑看并输出游戏说明文档。\n  2. *一个中型项目*：**“夜间造物工厂”**。睡前输入一句话“为我做一个关于深海发光水母的交互网页”，Agent 自主耗时 2 小时：搜索水母生物学资料、编写 Three.js 游动着色器、测试调试，醒来即可在本地运行。\n  3. *一个艺术/游戏/叙事方向*：**“黑盒社会模拟试验”**。放进沙箱里运行 8 小时，让 5 个子 Agent 扮演不同阶层的村落居民进行长时间资源交换与法律起草，生成一本数百页的“虚构文明编年史”。\n- **对我项目的启发**：别局限于“即时对话”，把 Agent 看作**后台离线工人**。配合 spec-driven 思路，你定义规格边界，让长程 Agent 在后台自己跑沙箱去试错与修补。\n- **今天是否值得深入研究**：是\n- **建议行动**：收藏\n\n---\n\n## 今日模式总结\n\n1. **Spec-driven Visuals（文档即视觉）**：从 `openmotion` 的 `Motion.md` 到 `raea` 的代码直出渲染，创作工具正从“界面拖拽”全面转向“可被 Agent 理解的规格文本”，文本即代码，代码即渲染。\n2. **Context Middlewares（上下文瘦身中间件）**：随着我们往 Agent 里灌入更多游戏状态和复杂 JSON，像 `headroom` 这类专注于在入口处榨干冗余 Token 的专用代理层，正成为复杂 Agent 系统不可或缺的基础设施。\n3. **From Conversational to Long-Horizon（从闲聊走向沙箱长程作业）**：工具链开始支持数小时级的离线推理与沙箱试错，这为“自动生成完整游戏/世界”提供了工程可能性。\n\n---\n\n## 今日可做小实验（2小时极速原型）\n\n### 项目名：**Spec-to-Sprite: 纯文本规约驱动的像素动画热重载沙盒**\n\n- **目标**：不画一笔，只通过让 Agent 修改一份 `.spec.json` 文件，在网页上实时生成、拆解并播放一个带待机和攻击动作的 2D 像素小人。\n- **输入**：一段简短角色描述（如：“一个背着发光电池的赛博朋克流浪猫，待机时尾巴晃动，攻击时从嘴里吐出蓝色电弧”）。\n- **输出**：一个本地运行的 HTML/Canvas 页面，左边显示动画规格 JSON，右边实时预览 32x32 循环像素动画，支持切换动作。\n- **技术栈**：Node.js / Vite + 简易 HTML5 Canvas + Claude API（或本地小模型）+ 一个免费的像素网格渲染逻辑。\n- **第一步怎么做**：\n  1. 新建本地目录，用 Vite 起一个最简前端工程。\n  2. 在前端写一个 100 行以内的 Canvas 渲染脚本：接收一个形如 `frames: [ [32x32 颜色数组], ... ]` 的 JSON 规格并在 Canvas 上按 8fps 循环刷新。\n  3. 写一个极简 Node 脚本，调用 Claude 将你的角色描述直接转化为该 JSON 规格并写入本地，前端热重载直接看效果。体验**“以 Spec 为介质的代码生成手感”**。",
+  "gemini_success": true,
+  "telegram_sent": false,
+  "telegram_status": "failed",
+  "telegram_reason": "401 Client Error: Unauthorized for url: https://api.telegram.org/bot8650722899:AAHUD-aqNDB7NwiPiGq3R22MVp77Cr_5GEQ/sendMessage"
+}
